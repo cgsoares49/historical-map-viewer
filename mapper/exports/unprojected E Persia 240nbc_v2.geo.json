@@ -1,0 +1,9 @@
+{
+  "north": 42.5,
+  "south": 22.5,
+  "west": 50.0,
+  "east": 77.0,
+  "width": 1080,
+  "height": 800,
+  "pxPerDeg": 40.0
+}
