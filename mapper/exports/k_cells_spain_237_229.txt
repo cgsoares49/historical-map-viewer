@@ -1,0 +1,25 @@
+K13101 (existing text kept, references added):
+(-237 to -229) Hamilcar conquers mush of S and SE Spain and founds Akra Leuke (Alicante) and wins at least 2 battles with Celtiberians. (NCAH VIII.2 pp 23-4: Hamilcar sailed to Gades in 237 and spent nine years, to 229, conquering or reconquering S and SE Spain; Polyb. 2.1.6-8 gives no detail; Diod. 25.10.1-4: defeats Iberians, Tartessians and some Celts and enrols 3,000 survivors, routs an army of 50,000 and releases 10,000 prisoners, founds the large city Akra Leuke, besieges Helike and dies fleeing the Orissi through a river; Akra Leuke is usually placed at Alicante and Helike at Elche, but Sumner 1967 puts them in the Castulo area on the upper Baetis) (CAH VII.24 pp 786-7: he landed at Gades in 237 with only Gades and perhaps Malaca, Sexi and Abdera behind him; fought Tartessians (Andalusia), Celts and Iberians; the 'Celts' are the Celtiberian mercenaries of the Turdetani, 50,000 under Istolatius and Indortes, whose leaders he executed; then the east coast: reduced the Iberians north of C. Palos and pushed the frontier to C. Nao, building a bulwark on the hill of Alicante; drowned in the river at the siege of Helice (Elche) in the winter of 229/8; Roman embassy 231) (CAH VII.24 p 780: Akra Leuke, later Lucentum (Alicante), perhaps an older Massiliote colony).
+
+K13102 (existing text kept, references added; the person is Hasdrubal, not Hamilcar):
+(-237 to -229) Hasdrubal (Hamilcar?) recalled to Carthage, to help crush a Numidian revolt (?). (NCAH VIII.2 p 27 with n. 16: on one occasion after 237 Hasdrubal, Hamilcar's son-in-law and admiral, was sent back to Carthage to crush a Numidian uprising, Diod. 25.10.3; NCAH VIII.2 p 21: the annalistic tradition of a joint Hamilcar-Hanno campaign against the Numidians followed by Hamilcar leading his army to Spain without authority is rejected as anti-Barcid, Appian Hisp. 4-5, Diod. 25.8) (not in CAH VII.24).
+
+K13111 "(-237) Hamilcar Barca takes an army to S Spain (Gades)..." (existing text kept, references added):
+(-237) Hamilcar Barca takes an army to S Spain (Gades), evidently the only city still under Carthaginian control, taking with him his son-in-law Hasdrubal and his son, Hannibal. (NCAH VIII.2 p 23) (CAH VII.24 p 786: Gades and at most three other Phoenician colonies on the south coast, Malaca, Sexi and Abdera).
+
+(Notes, not for the cells: the 'Celtiberians' of K13101 are CAH's name for the Celt mercenaries of the Tartessians (CAH VII.24 p 787, citing Livy 34.17 for 195 BC); NCAH names them Celts. Sources date only Gades (237), the Roman embassy (231) and Hamilcar's death (winter 229/8); every other year is a guess.)
+
+======================================================================
+PER-YEAR K CELLS for the six depictions (user decision 2026-12-04: these six, two separate campaigns). The range cells K13101 / K13102 above stay as the (-237 to -229) statements; years below are GUESSES except -237 (Gades), -231 (embassy) and the winter of 229/8.
+
+(-236) (guess) Hamilcar's first campaign in the south: he defeats the Tartessians (the Turdetani of Andalusia) and their Celtiberian mercenaries and enrols 3,000 of the captured Celts in his own army (Diod. 25.10.1; NCAH VIII.2 p 23) (CAH VII.24 pp 786-7: Tartessians = Andalusia; the 'Celts' are the Celtiberian mercenaries of the Turdetani). The year within -237 to -229 is a guess.
+
+(-234) (guess) Hamilcar routs the great army of 50,000 (the Tartessians with their Celtiberian mercenaries under Istolatius and Indortes); the captured commander is tortured and 10,000 prisoners are released (Diod. 25.10; NCAH VIII.2 p 23), the leaders put to death with great cruelty (CAH VII.24 p 787); Andalusia now belongs to Carthage. The year is a guess.
+
+(-233) (guess) Hasdrubal, Hamilcar's son-in-law and admiral, is sent back to Carthage by sea and crushes a Numidian uprising (Diod. 25.10.3; NCAH VIII.2 p 27 n. 16: 'on one occasion after 237'). The year is a guess.
+
+(-232) (guess) Hamilcar transfers operations to the east coast, reduces the Iberians north of C. Palos and pushes the frontier to C. Nao, building a bulwark on the hill of Alicante, the Akra Leuke of Diodorus (NCAH VIII.2 pp 23-4; Sumner 1967 would put Akra Leuke in the Castulo area) (CAH VII.24 pp 780, 787: Akra Leuke, later Lucentum, perhaps an older Massiliote colony). The year is a guess.
+
+(-231) Rome sends an embassy to Hamilcar, who replies that he is fighting the Iberians to raise the money to pay Rome the rest of the war indemnity (Dio Cassius, via NCAH VIII.2 p 24; CAH VII.24 p 787). [not depictable: leave unbolded]
+
+(-229) (winter 229/8) Hamilcar is besieging Helike (Elche; Helice on the Vinalapo) when the king of the Orissi (Oretani, near Castulo) advances to relieve it; he is tricked and routed and drowns in the river saving his sons Hannibal and Hasdrubal (Diod. 25.10; NCAH VIII.2 p 23) (CAH VII.24 p 787: drowned in the river, winter of 229/8).

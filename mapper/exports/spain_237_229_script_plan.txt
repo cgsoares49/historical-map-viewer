@@ -1,0 +1,13 @@
+SPAIN / HAMILCAR (-237 to -229) -- SCRIPT PLAN (user decision 2026-12-04: six depictions; campaigns 2 and 3 stay separate). Years other than -237 and the winter of 229/8 are GUESSES. Do ONE YEAR AT A TIME.
+Colours (admins, existing): 'Carthage - Naval expedition of Hamilcar Barca' offset 63; 'Carthage - Army of Hamilcar Barca' offset 64. Hasdrubal (son-in-law): existing 'Carthage - Naval expedition of Hasdrubal' 59 / 'Army of Hasdrubal' 60 belong to the First Punic War Hasdrubal -> name decision needed. Cities in list: Gadir/Gades (125/350), Mastia/Cartagena (125/355), Carthage (125/010); NOT in list: Alicante/Akra Leuke, Elche/Helike, Castulo, Corduba, Hispalis.
+
+ #  year   start..end        file (digin)     what                                                              tiles                               shape notes / reuse
+ 1  -237   -237.7..-237.4    carthage0237_1   naval exp Carthage -> Gades (Hamilcar, Hannibal, Hasdrubal)       125/10 125/5 125/0 125/355 125/350  ~1,700 km, ~106 d at 16 km/d; search existing Carthaginian/western-Med naval shapes first; ports guessed
+ 2  -236   -236.7..-236.5    carthage0236_1   army Gades -> up the Baetis (Tartessians + Celt mercenaries)      125/350 125/355                     ~250 km; battle site not given (guess near Corduba/Baetis)
+ 3  -234   -234.7..-234.5    carthage0234_1   army -> E Andalusia, the 50,000 routed (Istolatius, Indortes)     125/355                             site not given; Tartessos interior -> Carthage at -234.5 (partition by user)
+ 6  -233   -233.7..-233.4    carthage0233_1   naval Spain/Gades -> Carthage (Hasdrubal) = REVERSED RERUN of #1  as #1                                reuse
+        -233.4..-233.2    carthage0233_2   army Carthage -> Numidia (Numidian uprising, place not given)     125/10 (+125/5)                     search Mercenary War / Hanno interior shapes first
+ 4  -232   -232.7..-232.5    carthage0232_1   army -> east coast: N of C. Palos to C. Nao, Alicante bulwark     125/355 125/0                       Palos 37.63N -0.69W, Nao 38.73N 0.23E, Alicante ~38.35N -0.49W; new Carthaginian area
+ 5  -229   -229.2..-229.0    carthage0229_1   Helike (Elche) siege; Orissi army Castulo -> Helice; Hamilcar drowns 125/355                           needs Orissi colour + city rows; death marker?
+K cells: see k_cells_spain_237_229.txt (existing K13101 / K13102 / K13111 with refs + six per-year cells + the unbolded -231 embassy).
+Open decisions (one at a time): year placements; name of the conquered territory (e.g. 'Carthage - Spain'?); Hasdrubal's army name; city rows (Alicante etc.); Orissi polity/offset.
