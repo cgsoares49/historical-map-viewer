@@ -1,7 +1,7 @@
-5182	3/12/2026	POLBND	125/110	525	4	114.6852	36.5095	114.7037	36.3914	-275.5	-242.5			exp zhao_wei	freehand sort of per Histodome
-5472	8/6/2026	POLBND	125/110	542	4	113.2747	36.721	113.068	36.8493	-358.5	-262.5	-260.5	-236.5		split from #484
-5491	9/9/2026	POLBND	125/110	551	4	113.2747	36.721	113.4103	36.6938	-246.5	-236.5			exp qin_zhao 8	freehand sort of per Histodome
-5492	9/9/2026	POLBND	125/110	552	11	113.05	37.3983	113.5465	37.6414	-850.1	-770.7	-246.5	-236.5	(exp qin_zhao)	split from #72
-5493	9/9/2026	POLBND	125/110	553	7	113.05	37.3983	113.068	36.8493	-248.5	-236.5			(qin_zhao)	split from #543
-5506	9/13/2026	POLBND	125/110	555	4	114.3921	36.2131	114.18	36.2483	-275.5	-236.5			(qin_exp qin)	split from #525
-5530	9/23/2026	POLBND	125/110	563	5	114.7117	36.2845	114.3921	36.2131	-275.5	-236.5			(zhao_exp zhao)	split from #525
+5182	2026-03-12	POLBND	125/110	525	4	114.6852	36.5095	114.7037	36.3914	-275.5	-242.5			exp zhao_wei	freehand sort of per Histodome			split 9/13/26 for exp Qin: #525 => 525, 555				split 9/23/26 for exp Zhao: #525 => 525, 563	split 12/11/26 for Qin's gains from Zhao: #525 => 525, 660															
+5472	2026-08-06	POLBND	125/110	542	4	113.2747	36.721	113.068	36.8493	-358.5	-262.5	-260.5	-236.5		split from #484		split 8/31/26 got exp Qin: #542 => 542, 544																					
+5491	2026-09-09	POLBND	125/110	551	4	113.2747	36.721	113.4103	36.6938	-246.5	-236.5			exp qin_zhao 8	freehand sort of per Histodome	split 12/11/26 for Qin's gains from Zhao: #551 => 551, 658, 659																						
+5492	2026-09-09	POLBND	125/110	552	11	113.05	37.3983	113.5465	37.6414	-850.1	-770.7	-246.5	-236.5	(exp qin_zhao)	split from #72	split 12/11/26 for Qin's gains from Zhao: #552 => 552, 657																						
+5493	2026-09-09	POLBND	125/110	553	7	113.05	37.3983	113.068	36.8493	-248.5	-236.5			(qin_zhao)	split from #543																							
+5506	2026-09-13	POLBND	125/110	555	4	114.3921	36.2131	114.18	36.2483	-275.5	-236.5			(qin_exp qin)	split from #525																							
+5530	2026-09-23	POLBND	125/110	563	5	114.7117	36.2845	114.3921	36.2131	-275.5	-236.5			(zhao_exp zhao)	split from #525																							

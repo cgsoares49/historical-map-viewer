@@ -24,9 +24,28 @@ new=[row(6260,TODAY,657,'(exp qin_zhao)','split from #552'),
      row(6264,TODAY,661,'qin takes Yanyu district from zhao (-236.5)','freehand per Histodome'),
      row(6265,TODAY,662,'qin takes Ye district from zhao (-236.5)','freehand per Histodome')]
 parents=[]
+wf=openpyxl.load_workbook(os.environ['TEMP']+'/ai.xlsx',read_only=True,data_only=False)['borders']
+frows=list(wf.iter_rows(values_only=True))
+NOTE={525:"#525 => 525, 660",551:"#551 => 551, 658, 659",552:"#552 => 552, 657"}
+def cell(v):
+    if v is None: return ''
+    if isinstance(v,datetime.datetime): return v.strftime('%Y-%m-%d')
+    if isinstance(v,float): return g5(v)
+    return str(v)
 for p in (525,542,551,552,553,555,563):
-    r=by[p]; rr=[f(r[0]),d(r[1]),'POLBND','125/110',str(p)]+[str(x) for x in geo(p)]+win(p)+[f(r[14]),f(r[15])]
-    parents.append(rr); print('sheet row of #%d: %d'%(p,[i for i,x in enumerate(rows,1) if x is r][0]),'(A %s)'%f(r[0]))
+    i=[k for k,x in enumerate(rows) if x[3]=='125/110' and x[2]=='POLBND' and x[4]==p][0]
+    r=list(rows[i]); fr=frows[i]
+    assert not any(isinstance(x,str) and x.startswith('=') for x in fr), ('formula in row',p)
+    r+= [None]*(39-len(r))
+    g=geo(p); r[5]=g[0]; r[6],r[7],r[8],r[9]=[float(x) for x in g[1:]]
+    w=win(p)
+    for k in range(4): r[10+k]=float(w[k]) if w[k]!='' else None
+    if p in NOTE:
+        j=16
+        while r[j] is not None: j+=1
+        if p==525: j=max(j,23)
+        r[j]="split 12/11/26 for Qin's gains from Zhao: "+NOTE[p]; print('#%d note in column index %d'%(p,j))
+    parents.append([cell(x) for x in r]); print('sheet row of #%d: %d (A %s)'%(p,i+1,cell(r[0])))
 open(MP+'/exports/borders_sheet_edits_zhao236_new.tsv','wb').write(('\r\n'.join('\t'.join(x) for x in new)+'\r\n').encode())
 open(MP+'/exports/borders_sheet_edits_zhao236_parents.tsv','wb').write(('\r\n'.join('\t'.join(x) for x in parents)+'\r\n').encode())
 for x in new+parents: print('\t'.join(x))
