@@ -1,0 +1,48 @@
+﻿n,chinese,translation,type,x,y,city_dot_x,city_dot_y,certainty,note
+1,獯鬻,Xunyu,people,1211,540,,,sure,northern people; later linked to the Xiongnu
+2,畎夷,Quanyi,people,1164,636,,,sure,western Yi; later linked to the Quanrong
+3,羌,Qiang,people,825,641,,,sure,western herding people
+4,氐,Di,people,955,905,,,likely,western people
+5,褒,Bao,clan-state,1130,891,,,sure,upper Han River (Hanzhong)
+6,有扈氏,Youhu clan,clan-state,1219,814,,,sure,fought Yu's son Qi at Gan
+7,邰,Tai,clan-state,1193,818,,,likely,"home of Hou Ji, Zhou ancestor"
+8,商,Shang,clan-state,1515,515,,,sure,predynastic Shang
+9,有易氏,Youyi clan,clan-state,1619,456,,,sure,north of the lower Yellow River
+10,河伯氏,Hebo clan,clan-state,1633,499,,,sure,"""Lord of the River"" clan"
+11,有鬲氏,Youge clan,clan-state,1640,554,,,sure,鬲 is read Ge here
+12,有穷氏,Youqiong clan,clan-state,1647,571,,,sure,people of the archer Yi
+13,寒,Han,clan-state,1794,593,,,sure,state of Han Zhuo
+14,季则,Jize (Ji Ce),clan-state,1755,607,,,likely,Zuozhuan 季萴: early holder of the Qi area
+15,莱夷,Lai Yi,people,1867,559,,,sure,Shandong peninsula
+16,有施氏,Youshi clan,clan-state,1751,682,,,sure,clan of Mo Xi
+17,东夷,Dong Yi,people (region),1794,681,,,sure,"""Eastern Yi"", spread north-south"
+18,徐,Xu,clan-state,1778,836,,,sure,"Xu people, north of the Huai"
+19,淮夷,Huai Yi,people,1804,877,,,sure,Yi of the Huai River
+20,观,Guan,clan-state,1575,681,,,likely,Xia-era state on the Yellow River
+21,昆吾,Kunwu,clan-state,1570,699,,,sure,powerful ally of Xia
+22,顾,Gu,clan-state,1609,695,,,sure,later destroyed by Tang
+23,仍,Reng,clan-state,1669,715,,,sure,"有仍氏, near Jining"
+24,薛,Xue,clan-state,1701,738,,,sure,near Tengzhou
+25,缗,Min,clan-state,1648,730,,,likely,"有缗氏, near Jinxiang"
+26,费,Bi,clan-state,1660,742,,,sure,费 is read Bi as a place name
+27,三朡,Sanzong,clan-state,1610,731,,,likely,later destroyed by Tang
+28,莘,Shen,clan-state,1606,748,,,sure,有莘氏
+29,葛,Ge,clan-state,1598,772,,,sure,Tang's first conquest
+30,虞,Yu,clan-state,1633,773,,,sure,descendants of Shun (not Yu the Great)
+31,大彭,Dapeng,clan-state,1706,782,,,sure,near Xuzhou
+32,邳,Pi,clan-state,1748,782,,,likely,near Pizhou
+33,夏,Xia,dynasty (polity),1387,770,,,sure,the dynasty itself; darker yellow is its core
+34,平阳,Pingyang,city,1375,697,1373,687,sure,traditional capital of Yao
+35,皮氏,Pishi,clan / town,1337,720,,,likely,near Hejin
+36,董,Dong,clan-state,1375,726,,,sure,southern Shanxi
+37,安邑,Anyi,city,1341,750,1364,749,sure,"Xia capital, near Xiaxian"
+38,温,Wen,clan-state,1465,755,,,sure,north bank of the Yellow River
+39,斟鄩氏,Zhenxun clan,clan-state,1474,776,,,sure,near Luoyang (Erlitou area)
+40,洛,Luo,clan-state,1433,782,,,sure,named for the Luo River
+41,阳城,Yangcheng,city,1483,800,1481,792,sure,"Yu's capital, near Dengfeng"
+42,崇,Chong,clan-state,1421,810,,,sure,"fief of Gun, Yu's father"
+43,吕,Lü,clan-state,1446,897,,,sure,near Nanyang
+44,英氏,Ying clan,clan-state,1666,974,,,sure,Huai region
+45,六,Lu,clan-state,1695,956,,,sure,六 is read Lu here; Lu'an
+46,南巢氏,Nanchao clan,clan-state,1747,993,,,sure,near Lake Chao
+47,三苗,Sanmiao,people,1626,1075,,,sure,middle Yangzi
