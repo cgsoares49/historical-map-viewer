@@ -5,10 +5,10 @@ All filters are optional and combine (AND). Writes a .geojson plus a .csv
 beside it (the CSV holds every column except the full shape, which is cut off
 after 60 characters -- handy for sorting/filtering in Excel).
 
-  python filter_dataset.py dataset.geojsonl --out roman.geojson --source-run "Roman Republic"
-  python filter_dataset.py dataset.geojsonl --out year235.geojson --from-year -235 --to-year -235 --type POLITY
-  python filter_dataset.py dataset.geojsonl --out italy.geojson --bbox 6 36 19 47 --from-year -300 --to-year -200
-  python filter_dataset.py dataset.geojsonl --out one.geojson --name "Lucanians"
+  python filter_dataset.py --out roman.geojson --source-run "Roman Republic"
+  python filter_dataset.py --out year235.geojson --from-year -235 --to-year -235 --type POLITY
+  python filter_dataset.py --out italy.geojson --bbox 6 36 19 47 --from-year -300 --to-year -200
+  python filter_dataset.py --out one.geojson --name "Lucanians"
 
   --name        exact Name of a row (repeatable)
   --type        POLITY | TRANSIENT | TRIBAL_AREA | CITY (repeatable)
@@ -25,7 +25,7 @@ import os
 
 from shapely.geometry import shape
 
-from geojson_io import iter_features
+from geojson_io import iter_features, find_data
 
 COLS = ['Index', 'Name', 'FromYear', 'ToYear', 'Area', 'Length', 'Type', 'References', 'MemberOf',
         'FullPath', 'Region', 'Subregion', 'ColorR', 'ColorG', 'ColorB', 'Generated',
@@ -48,7 +48,7 @@ def keep(ft, a):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('file')
+    ap.add_argument('--file', help='data file (default: found automatically, see README)')
     ap.add_argument('--out', required=True)
     ap.add_argument('--name', action='append')
     ap.add_argument('--type', action='append')
@@ -60,7 +60,7 @@ def main():
     a = ap.parse_args()
 
     feats, seen = [], 0
-    for ft in iter_features(a.file):
+    for ft in iter_features(find_data(a.file)):
         seen += 1
         if keep(ft, a):
             feats.append(ft)

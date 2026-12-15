@@ -1,0 +1,3 @@
+If you were sent the big file MAPPER_full_dataset_....geojsonl.gz, save it in this folder
+(do not unzip it). The scripts in ../scripts will find it here automatically.
+Without it they use the small sample file samples/world_235BC.geojson, which only covers 235 BC.

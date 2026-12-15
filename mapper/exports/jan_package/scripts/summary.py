@@ -1,26 +1,26 @@
 """
 summary.py -- a quick look at what is in the dataset.
 
-  python summary.py dataset.geojsonl
-  python summary.py dataset.geojsonl --year -235     # who exists in 235 BC?
-  python summary.py dataset.geojsonl --year -235 --region Europe
+  python summary.py 
+  python summary.py --year -235     # who exists in 235 BC?
+  python summary.py --year -235 --region Europe
 """
 import argparse
 import collections
 
-from geojson_io import iter_features, active_in
+from geojson_io import iter_features, find_data, active_in
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('file')
+    ap.add_argument('--file', help='data file (default: found automatically, see README)')
     ap.add_argument('--year', type=float, default=None, help='List the top-level polities active in this year (negative = BCE)')
     ap.add_argument('--region', default=None, help='With --year: only this Region (e.g. Europe)')
     args = ap.parse_args()
 
     types, regions, geoms = collections.Counter(), collections.Counter(), collections.Counter()
     lo, hi, n, listing = 1e9, -1e9, 0, []
-    for ft in iter_features(args.file):
+    for ft in iter_features(find_data(args.file)):
         p = ft['properties']
         n += 1
         types[p.get('Type')] += 1

@@ -1,9 +1,9 @@
 """
 view_year.py -- draw the map for ONE year as a web page you can open in a browser.
 
-  python view_year.py dataset.geojsonl -235
-  python view_year.py dataset.geojsonl -235 --all --out nested_235.html
-  python view_year.py dataset.geojsonl 100 --type POLITY --type CITY
+  python view_year.py -235
+  python view_year.py -235 --all --out nested_235.html
+  python view_year.py 100 --type POLITY --type CITY
 
 The result is a single .html file (zoom, pan, click a shape for its name and
 dates). It needs an internet connection to load the background map.
@@ -20,7 +20,7 @@ import io
 
 import folium
 
-from geojson_io import iter_features, active_in
+from geojson_io import iter_features, find_data, active_in
 
 GREY = '#999999'   # used when a row has no single color (parent made of many colored parts)
 
@@ -52,7 +52,7 @@ def add(m, ft, color):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('file')
+    ap.add_argument('--file', help='data file (default: found automatically, see README)')
     ap.add_argument('year', type=float)
     ap.add_argument('--type', action='append')
     ap.add_argument('--all', action='store_true')
@@ -62,7 +62,7 @@ def main():
     out = a.out or f'map_{a.year:g}.html'
 
     areas, points = [], []
-    for ft in iter_features(a.file):
+    for ft in iter_features(find_data(a.file)):
         p = ft['properties']
         if p.get('Type') not in types or not active_in(p, a.year):
             continue

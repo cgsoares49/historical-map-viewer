@@ -15,7 +15,8 @@ You do not need to install anything to start: open any `.html` file in
 | `maps/` | Ready-made web maps: the world in 500, 300 and 235 BC, and the armies and fleets moving in mid-235 BC. Open in a browser; zoom, pan, click a shape for its name and dates. Needs internet for the background map. |
 | `samples/` | Small data files to try in QGIS, geojson.io (drag the file onto the page) or Excel. |
 | `samples/overview_all_rows.csv` | One line per row for the *whole* dataset, with every column except the full shape. Good for sorting and counting in Excel. |
-| `scripts/` | Four small Python scripts to explore, filter and map the data (see below). Optional. |
+| `scripts/` | Small Python scripts to explore, filter and map the data (see below). Optional. |
+| `data/` | Where to save the big data file, if you are sent it. |
 | The full dataset | Too large to email (about 450 MB); download link supplied separately. |
 
 ## What is GeoJSON?
@@ -77,22 +78,25 @@ the Mediterranean and Near East are the most developed.
 
 ## The scripts (optional)
 
-Python 3 with `pip install shapely folium`. In the examples below, **replace `DATA` with the name of your data file**, for example `samples/world_235BC.geojson` or the full `MAPPER_full_dataset_2026-12-15.geojsonl.gz` wherever you saved it. Each works on a `.geojson` or the
-one-row-per-line `.geojsonl` form, and on `.gz`-compressed files. Run any with
-`-h` for full help.
+You need Python 3 and, once: `pip install shapely folium`.
+Open a command prompt **in this folder** and run any of these. You never have to
+name the data file: the scripts use the big file if you have saved it in the
+`data/` folder, and otherwise the small sample (which covers 235 BC only).
 
 ```
-python scripts/summary.py DATA                          # counts by type / region / dates
-python scripts/summary.py DATA --year -235              # who exists in 235 BC?
-python scripts/filter_dataset.py DATA --out roman.geojson --source-run "Roman Republic"
-python scripts/filter_dataset.py DATA --out italy.geojson --bbox 6 36 19 47 --from-year -300 --to-year -200
-python scripts/view_year.py DATA -235                   # one-year web map -> map_-235.html
-python scripts/view_year.py DATA -235.5 --type TRANSIENT --out armies_235.html   # armies and fleets mid-235 BC
+python scripts/view_year.py -235            # makes map_-235.html; open it in a browser
+python scripts/view_year.py -300            # needs the big data file in data/
+python scripts/view_year.py -235.5 --type TRANSIENT --out armies.html   # armies and fleets mid-235 BC
+python scripts/summary.py --year -235       # prints who exists in 235 BC
+python scripts/filter_dataset.py --out roman.geojson --source-run "Roman Republic"
+python scripts/filter_dataset.py --out year235.geojson --from-year -235.9 --to-year -235.0   # all of 235 BC
 ```
 
-The full file is best in the `.geojsonl` form: the scripts read it a row at a
-time, so it works on an ordinary laptop. A single 450 MB `.geojson` must be
-loaded whole.
+`-235` is December of 235 BC; `-235.9` is January (see "Dates"). Add `-h` to any
+command for the full list of options. To use a different file, add `--file PATH`.
+
+**The big file:** if you were sent `MAPPER_full_dataset_....geojsonl.gz`, save it in the
+`data/` folder without unzipping it. It is read one row at a time, so a normal laptop copes.
 
 ## About the project
 Questions, corrections and ideas are very welcome: please reply to whoever sent
