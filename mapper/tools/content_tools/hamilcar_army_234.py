@@ -1,15 +1,17 @@
-# -234 Hamilcar's army Corduba -> up the Baetis to (guess) Castulo area, single tile 125/355. Drafts only (--write to emit).
+# -234 Hamilcar: (1) RERUN of the -236 march Gades -> Corduba (new date range on PAR 125/350 #59 + 125/355 #40), then
+#         (2) new army Corduba -> up the Baetis to (guess) Castulo area, single tile 125/355 (new POL 28 / PAR 41). Drafts only (--write to emit).
 import sys, os, math
 H = r"C:\My stuff\ClaudeTest\mapper"; sys.path.insert(0, H + r"\tools\content_tools"); sys.path.insert(0, H)
 import export_polity_polygons as X
 from iwa_lib import parse_iwa
-from par_pol_range_edit import load, save
+from par_pol_range_edit import load, save, locate_par, par_set_ranges
 from shapely.geometry import Point, Polygon, box
 from shapely.geometry.polygon import orient
 from shapely.ops import unary_union, nearest_points
 import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
 M = r"C:\My stuff\mapper"; EXP = H + r"\exports"
-A, B = -234.7, -234.5; NAME = "Carthage - Army of Hamilcar Barca"; COL = 64; FN = "carthage0234_1"; TILE = "355"
+RA, RB = -234.7, -234.5   # rerun of the -236 march
+A, B = -234.5, -234.3; NAME = "Carthage - Army of Hamilcar Barca"; COL = 64; FN = "carthage0234_1"; TILE = "355"
 KY = 111.2; KX = 111.32*math.cos(math.radians(37.9))
 fw = lambda p: (p[0]*KX, p[1]*KY); bw = lambda q: (q[0]/KX, q[1]/KY)
 CORDUBA = (-4.779, 37.888); END = (-3.70, 38.09)
@@ -83,16 +85,38 @@ body = raw[:-1].split(b"\r\n")[:-1]; Pa = X.parse_cst_pol_full(X.read_lines(src)
 body[0] = body[0].replace(b"%d" % cnt, b"%d" % (cnt+1), 1); pol = cnt+1
 body += [b" 1             %d " % pol, b" 1 ", b" -9999.0  ,   -9998.0", b"%d" % len(ring)] + [("%.4f , %.4f" % q).encode() for q in ring]
 dp = EXP + r"\POL%s_125_carthage234_draft.PRN" % TILE; open(dp, "wb").write(b"\r\n".join(body) + b"\r\n\x1a")
+def add_rerun(lines, entry):
+    old = [r[:4] for r in locate_par(lines)[entry]["ranges"]]; new = (RA, RB, NAME, COL)
+    assert not any(r[0] < new[1] and new[0] < r[1] for r in old), (entry, old)
+    return par_set_ranges(lines, entry, sorted(old + [new]))
 sp = M + r"\polareas\125\PAR%s.ASC" % TILE; lines = load(sp); Ea = X.parse_par_full(X.read_lines(sp)); lab = max(e["entryIndex"] for e in Ea) + 1
+lines = add_rerun(lines, 40)
 assert int(X.read_lines(sp)[0]) == len(Ea)
 first = next(i for i, l in enumerate(lines) if l.strip()); lines[first] = lines[first].replace(b"%d" % len(Ea), b"%d" % (len(Ea)+1), 1)
 while not lines[-1].strip(): lines.pop()
 lines += [b" %d " % lab, b"   1", b" 1 ", b"%.1f   ,   %.1f" % (A, B), NAME.encode(), b"%d" % COL, b" 1 ", b"   %d  ,  0" % (1000+pol)]
 dq = EXP + r"\PAR%s_125_carthage234_draft.ASC" % TILE; save(dq, lines)
 Eb = X.parse_par_full(X.read_lines(dq)); Pb = X.parse_cst_pol_full(X.read_lines(dp)); b1 = open(dq, "rb").read(); b2 = open(dp, "rb").read()
-print("POL", len(Pa), "->", len(Pb), all(Pa[k] == Pb[k] for k in Pa), "| PAR", len(Ea), "->", len(Eb), Ea == Eb[:-1], "new #%d" % Eb[-1]["entryIndex"], Eb[-1]["polyRefs"], "resolves", Eb[-1]["polyRefs"][0][0]-1000 in Pb,
+print("POL", len(Pa), "->", len(Pb), all(Pa[k] == Pb[k] for k in Pa), "| PAR", len(Ea), "->", len(Eb), [a["entryIndex"] for a, b in zip(Ea, Eb) if a != b] == [40], "new #%d" % Eb[-1]["entryIndex"], Eb[-1]["polyRefs"], "resolves", Eb[-1]["polyRefs"][0][0]-1000 in Pb,
       "| bareLF", b1.count(b"\n")-b1.count(b"\r\n"), b2.count(b"\n")-b2.count(b"\r\n"), "ctrlZ", b1.endswith(b"\x1a"), b2.endswith(b"\x1a"), "window", Pb[pol]["dateRanges"])
+# PAR 125/350 #59: rerun range only
+s350 = M + r"\polareas\125\PAR350.ASC"; l350 = load(s350)
+# PAR 125/350 has two entries labeled 39 (old quirk), so locate #59 (the last entry) by position and patch its range block directly
+i59 = max(i for i, l in enumerate(l350) if l.strip() == b"59" and l350[i+1].strip() == b"1")
+assert l350[i59+2].strip() == b"1" and l350[i59+3].strip() == b"-236.7   ,   -236.5" and l350[i59+5].strip() == b"64", l350[i59:i59+7]
+l350[i59+2] = b" 2 "; l350[i59+6:i59+6] = [b"%.1f   ,   %.1f" % (RA, RB), NAME.encode(), b"%d" % COL]
+
+d350 = EXP + r"\PAR350_125_carthage234_draft.ASC"; save(d350, l350)
+A350 = X.parse_par_full(X.read_lines(s350)); B350 = X.parse_par_full(X.read_lines(d350)); b3 = open(d350, "rb").read()
+print("PAR350", len(A350), "->", len(B350), "changed positions", [k for k, (a, b) in enumerate(zip(A350, B350)) if a != b], [A350[k]["entryIndex"] for k, (a, b) in enumerate(zip(A350, B350)) if a != b], "ranges #59", [(r["from"], r["to"], r["name"], r["colorIndex"]) for e in B350 if e["entryIndex"] == 59 for r in e["dateRanges"]],
+      "bareLF", b3.count(b"\n")-b3.count(b"\r\n"), "ctrlZ", b3.endswith(b"\x1a"))
+rdesc = "rerun exp of Hamilcar Barca from Gades up the Baetis to (guess) Corduba against the Tartessians and their Celtic mercenaries"
 desc = "exp of Hamilcar Barca from Corduba up the Baetis against the Tartessians and their Celtic mercenaries (the 50,000 under Istolatius and Indortes), battle site (guess) near Castulo"
-open(EXP + r"\transients_rows_carthage234.tsv", "w", newline="").write("\t".join(map(str, [6166, "12/15/2026", FN, A, B, desc, "125/355", pol, lab])) + "\r\n")
-open(EXP + r"\actions_rows_carthage234.tsv", "w", newline="").write("\t".join(map(str, [13134, "12/15/2026", A, FN, desc, B, "125/355"])) + "\r\n")
+D = "12/15/2026"
+open(EXP + r"\transients_rows_carthage234.tsv", "w", newline="").write(
+    "\t".join(map(str, [6166, D, "carthage0236_1a&b", RA, RB, rdesc, "125/350", 25, 59, "125/355", 27, 40])) + "\r\n" +
+    "\t".join(map(str, [6167, D, FN, A, B, desc, "125/355", pol, lab])) + "\r\n")
+open(EXP + r"\actions_rows_carthage234.tsv", "w", newline="").write(
+    "\t".join(map(str, [13134, D, RA, "carthage0236_1a&b", rdesc, RB, "125/350", "125/355"])) + "\r\n" +
+    "\t".join(map(str, [13135, D, A, FN, desc, B, "125/355"])) + "\r\n")
 print("label", lab, "pol", pol)
