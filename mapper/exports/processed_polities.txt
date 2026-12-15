@@ -18,7 +18,7 @@ Abisara                                   1
 Aboriginal Peoples                       29
 Acarnania                                 5
 Achaea                                   57
-Achaean League                           38
+Achaean League                           52
 Achaeans                                  5
 Adena Culture                             1
 Aegina                                   10
@@ -27,7 +27,7 @@ Aeolian League                            9
 Aeolians                                 42
 Aequi                                    41
 Aetolia                                   6
-Aetolian League                          25
+Aetolian League                          29
 Agathoclid Ally                          11
 Ahhiya                                   40
 Ainu                                      1
@@ -64,7 +64,7 @@ Antandros                                 2
 Anti Macedon Alliance                    62
 Anti Roman Alliance                      23
 Anti Spartan Alliance                   123
-Antigonid Ally                          216
+Antigonid Ally                          220
 Antigonid Kingdom                       221
 Antipatrid Ally                           9
 Anupa                                     1
@@ -77,7 +77,7 @@ Aram-Naharim                              2
 Aram-Zobah                                6
 Aramaeans                                39
 Arcadia                                   3
-Arcadian League                           9
+Arcadian League                          10
 Arctic Marine Mammal Hunters              1
 Arctic Peoples                            1
 Ardiaei                                   3
@@ -147,7 +147,7 @@ Cao                                       7
 Carduchii                                 1
 Carians                                   6
 Caribbean Peoples                         1
-Carthage                                292
+Carthage                                311
 Carthaginian Ally                        23
 Carthaginian Tributary                   15
 Carystus                                  2
@@ -155,8 +155,8 @@ Catane                                    4
 Caucasians                               43
 Cedi                                      2
 Celtic Mercenaries                        3
-Celto-Ligurians                          24
-Celts                                   107
+Celto-Ligurians                          26
+Celts                                   111
 Central African Peoples                  39
 Chadian People                            1
 Chalcidian League                        15
@@ -178,7 +178,7 @@ Chu                                     194
 Cilicia                                   3
 Cimmerian Kingdom                         7
 Cimmerians                               55
-Cities                                 2593
+Cities                                 2598
 Colchis                                   6
 Cong                                      1
 Corcyra                                  36
@@ -197,7 +197,7 @@ Dai(2)                                    1
 Dali                                      2
 Dan                                       1
 Dao                                       1
-Daoi                                      1
+Daoi                                      2
 Dapeng                                    1
 Daradas                                   1
 Dardani                                   3
@@ -274,7 +274,7 @@ El Paraiso Culture                        2
 Elam                                    172
 Elamite Tributary                        34
 Elimiotis                                 2
-Elis                                     45
+Elis                                     46
 Ellipi                                    8
 Elymians                                  3
 Enchele                                   1
@@ -291,7 +291,7 @@ Erligang Culture                          1
 Erlitou Culture                           2
 Etiukhi                                   3
 Etiuni                                    5
-Etruria                                 170
+Etruria                                 169
 Etruscans                                20
 Euboea                                   11
 Fan                                       2
@@ -301,7 +301,7 @@ Fang                                      1
 Fei                                       1
 Feng                                      1
 Finns                                     9
-Galatians                                 4
+Galatians                                 9
 Gandhara                                  8
 Gao                                       2
 Gaoluo                                    2
@@ -319,7 +319,7 @@ Gojoseon                                  1
 Gong                                      2
 Gong(2)                                   1
 Great Chiefs of the Meshwesh             12
-Greco-Bactrian Kingdom                    1
+Greco-Bactrian Kingdom                    2
 Greek Alliance                          101
 Greek mercenaries                         6
 Greeks                                   20
@@ -373,16 +373,16 @@ Iapygii                                   3
 Iberians                                  6
 Idamaraz                                  6
 Ikshvakus                                 1
-Illyrian Kingdom                          5
+Illyrian Kingdom                         15
 Illyrian Tributary                        5
 Illyrians                                21
-Illyrioi                                  1
+Illyrioi                                  2
 Imbros                                    1
 Indo-Aryans                              34
 Indus Valley Civilization                 1
 Indus Valley Peoples                     14
 Ionian League                            85
-Ionians                                 498
+Ionians                                 499
 Iranians                                129
 Ishtu(a)nda                               3
 Israel/Samaria                           35
@@ -431,7 +431,7 @@ Kasmira                                   1
 Kassites                                 95
 Kekaya                                    4
 Khoisan Peoples                           1
-Khorasmia                                 2
+Khorasmia                                 3
 Kimash                                    1
 Kingdom of Adab                          30
 Kingdom of Adanaya                        3
@@ -448,7 +448,7 @@ Kingdom of Carchemish                    16
 Kingdom of Cyrene                        20
 Kingdom of Der                           14
 Kingdom of Ebla                          18
-Kingdom of Epirus                        83
+Kingdom of Epirus                        85
 Kingdom of Eshnunna                      48
 Kingdom of Hamath                        11
 Kingdom of Illyria                       39
@@ -467,7 +467,7 @@ Kingdom of Lagash                        18
 Kingdom of Larsa                         57
 Kingdom of Lysimakhos                    71
 Kingdom of Macedon                      831
-Kingdom of Macedonia                     79
+Kingdom of Macedonia                     83
 Kingdom of Malgium                        1
 Kingdom of Mari                          26
 Kingdom of Melid                         11
@@ -679,7 +679,7 @@ Papuans                                   1
 Parauaea                                  2
 Pardabathra                               1
 Parsua                                    3
-Parthia                                   3
+Parthia                                   7
 Pashime                                   8
 Patagonian Peoples                        1
 Patin (Unqi)                              7
@@ -689,7 +689,7 @@ Pelasgians                               10
 Peloponnesian League                    611
 Peng                                      2
 Pengzhi                                   1
-Pergamon                                  5
+Pergamon                                  7
 Persia                                    6
 Persian Empire                         1406
 Persian Revolt                            5
@@ -701,7 +701,7 @@ Philistia                                21
 Philistines                              19
 Phlius                                    4
 Phocis                                   41
-Phoenicians                             138
+Phoenicians                             141
 Phrygian Kingdom                         16
 Phrygians                                51
 Pi                                        1
@@ -740,7 +740,7 @@ Qi                                       94
 Qi(2)                                     3
 Qi(3)                                     1
 Qiang                                     1
-Qin                                     125
+Qin                                     127
 Qiuyou                                    2
 Qu                                        1
 Quaman                                    3
@@ -755,7 +755,7 @@ Rebel Irridu                              1
 Rebel Israelites                          2
 Red Di                                   15
 Ren                                       1
-Revolt                                  185
+Revolt                                  191
 Revolt of Antigonus                       1
 Revolt of Antipater                       2
 Revolt of Ariobarzanes                    3
@@ -780,7 +780,7 @@ Rhegion                                  17
 Rhodos                                   19
 Roman Ally                              159
 Roman Latin Colony                       57
-Roman Republic                          527
+Roman Republic                          542
 Rong                                      4
 Rui                                       3
 Ruo                                       1
@@ -802,7 +802,7 @@ Samnites                                  3
 Samnium                                   1
 Samos                                     4
 Sanxingdui Culture                        2
-Sardinians                                3
+Sardinians                                5
 Sattagydia                                1
 Sattyaputas                               1
 Saurashtra                                1
@@ -816,7 +816,7 @@ Sea Peoples                              46
 Sealand                                   7
 Second Athenian League                  246
 Seleucid Ally                            15
-Seleucid Kingdom                        107
+Seleucid Kingdom                        113
 Semitic Nomads                            3
 Shang                                    31
 Shang Dynasty                            60
@@ -870,7 +870,7 @@ Tanagra                                   1
 Tang                                      3
 Taras                                     7
 Tarhuntassa                               4
-Tartessos                                 5
+Tartessos                                 6
 Taulanti                                 24
 Tauromenion                               2
 Taxila                                    3
@@ -932,7 +932,7 @@ Volga Battle Axe Culture                  2
 Volsci                                   73
 Vriji                                     1
 Wahsusana                                 1
-Wei                                      79
+Wei                                      80
 Wei clan                                  7
 West African Peoples                      4
 Western Guo                               5
@@ -995,7 +995,7 @@ Zeng                                      2
 Zeng(2)                                   1
 Zhang                                     1
 Zhangzhung                                1
-Zhao                                     51
+Zhao                                     52
 Zhao clan                                 7
 Zhen                                      1
 Zheng                                    47
