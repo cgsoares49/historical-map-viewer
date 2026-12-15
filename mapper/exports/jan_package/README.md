@@ -77,7 +77,7 @@ the Mediterranean and Near East are the most developed.
 
 ## The scripts (optional)
 
-Python 3 with `pip install shapely folium`. Each works on a `.geojson` or the
+Python 3 with `pip install shapely folium`. In the examples below, **replace `DATA` with the name of your data file**, for example `samples/world_235BC.geojson` or the full `MAPPER_full_dataset_2026-12-15.geojsonl.gz` wherever you saved it. Each works on a `.geojson` or the
 one-row-per-line `.geojsonl` form, and on `.gz`-compressed files. Run any with
 `-h` for full help.
 
