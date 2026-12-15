@@ -1,10 +1,10 @@
-r"""-234.4: Andalusia passes from Tartessos to Carthage (Hamilcar). Tiles 125/350 + 125/355.
+r"""-234.5: Andalusia passes from Tartessos to Carthage (Hamilcar). Tiles 125/350 + 125/355.
 Border = exports/tartessos_carthage_border_v2.txt (user's own 19 vertices from 'tartessos_carthage cgs.txt' + crest continuation),
 joined to the outline at CST350 #39 vertex 60 (head of the Guadalquivir inlet) and at POL355 #16 vertex 42 (near Andujar); it crosses the
 tile line at lon -5.0.
   CST350 #39 => 39, 69 (at vertex 60); POL355 #16 => 16, 29 (at vertex 42); POL350 #26 (my own v1 test border, unreferenced) is REPLACED by border A;
-  POL355 #30 = border B.  PAR350: #48 ends -234.4, children Carthage - Andalusia + Tartessos right under it; #39 (Carteia), #44-46 -> Carthage - Andalusia;
-  CST39 re-referenced in #17, #30, #49.  PAR355: #37 ends -234.4, children; POL16 re-referenced.
+  POL355 #30 = border B.  PAR350: #48 ends -234.5, children Carthage + Tartessos right under it; #39 (Carteia), #44-46 -> Carthage;
+  CST39 re-referenced in #17, #30, #49.  PAR355: #37 ends -234.5, children; POL16 re-referenced.
 Drafts -> exports/*_tartessos234_draft.*  (never writes C:\My stuff\mapper)."""
 import sys, os, re, math
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, r"C:\My stuff\ClaudeTest\mapper")
@@ -12,7 +12,7 @@ import export_polity_polygons as X
 import par_pol_range_edit as E
 from par_pol_range_edit import load, save, par_set_ranges, par_insert_after, _fmt_pol_range
 from shapely.geometry import Point, LineString
-M = r"C:\My stuff\mapper"; EXP = r"C:\My stuff\ClaudeTest\mapper\exports"; XS = -234.4; NEWNAME, NEWCOL = "Carthage - Andalusia", 66
+M = r"C:\My stuff\mapper"; EXP = r"C:\My stuff\ClaudeTest\mapper\exports"; XS = -234.5; NEWNAME, NEWCOL = "Carthage", 0
 dec = lambda b: b.decode("latin-1").strip()
 def nums(b): return [x for x in re.split(r"[\s,]+", dec(b)) if x]
 
