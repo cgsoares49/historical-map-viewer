@@ -39,7 +39,7 @@
     <input id="year" type="number" step="any" value="-235"><span id="era">BC</span>
     <button id="p1" title="forward 1 year">&rsaquo;</button><button id="p10" title="forward 10 years">&raquo;</button>
   </div>
-  <input id="slider" type="range" min="-2500" max="1500" step="1" value="-235">
+  <input id="slider" type="range" min="-2500" max="2024" step="1" value="-235">
   <div class="opts">
     <label><input type="checkbox" id="oPol" checked> Polities and tribal areas</label>
     <label><input type="checkbox" id="oRegion" checked> Faint outlines of tribal regions</label>
@@ -49,7 +49,8 @@
   <button id="jump" title="Open this date and view in the full MAPPER atlas" style="margin-top:8px;width:100%">Jump to MAPPER &#8599;</button>
   <div id="status">Loading…</div>
   <div id="foot">Hover for a moment over the map to see every area at that spot. Years: negative = BC; decimals work (-235.5 = mid-year).
-    Simplified for speed – <a href="https://mapper.historymaps.org/mapper/mapper" target="_blank">full MAPPER</a> has the detail.</div>
+    Simplified for speed – <a href="https://mapper.historymaps.org/mapper/mapper" target="_blank">full MAPPER</a> has the detail. Click a spot to keep its box open (links are clickable).
+    <br><b>Credit:</b> later years use <a href="https://doi.org/10.5281/zenodo.24518977" target="_blank" rel="noopener">Cliopatria v0.2.2</a> (Seshat Global History Databank; Chalstrey &amp; Bennett), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>; shapes simplified and merged here, colors assigned by us.</div>
 </div>
 <script>
 const DATA = 'data/';
@@ -79,7 +80,7 @@ function bbox(g) {
 }
 function prep(r) {
   const o = { id: r[0], name: r[1], type: r[2], from: r[3], to: r[4], color: r[5], parent: r[6], pale: r[7] === 1, g: r[8] };
-  o.bb = bbox(o.g); o.size = (o.bb[2] - o.bb[0]) * (o.bb[3] - o.bb[1]); return o;
+  o.wiki = r[9] || ''; o.cl = r[0] >= 10000000; o.bb = bbox(o.g); o.size = (o.bb[2] - o.bb[0]) * (o.bb[3] - o.bb[1]); return o;
 }
 
 // ---------------------------------------------------------------- drawing
@@ -110,7 +111,7 @@ async function show(y) {
   grp.addTo(map); S.group = grp; S.drawn = act.slice().reverse();      // topmost first for the tooltip
   const beyond = S.end !== null && y > S.end;
   $('jump').disabled = beyond; $('jump').title = beyond ? 'MAPPER content currently ends at ' + fmt(S.end) : 'Open this date and view in the full MAPPER atlas';
-  $('status').textContent = act.length + ' areas shown' + (beyond ? ' \u00b7 beyond the current coverage (to ' + fmt(S.end) + '): shapes shown here are placeholders' : ''); evYear();
+  $('status').textContent = act.length + ' areas shown' + (beyond ? ' \u00b7 after ' + fmt(S.end) + ' the shapes come from Cliopatria (see credit below); MAPPER does not cover these years yet' : ''); evYear();
   hashNow();
 }
 
@@ -140,21 +141,24 @@ function hits(ll, pt) {
   return out;
 }
 function fmt(y) { return y <= -9000 ? 'earliest' : y >= 9000 ? 'ongoing' : (y < 0 ? Math.abs(y) + ' BC' : 'AD ' + y); }
+function fmtc(y) { return y < 0 ? Math.round(-y) + ' BC' : 'AD ' + Math.floor(y); }
 let timer = null; const tip = $('tip');
-function hideTip() { tip.style.display = 'none'; }
+let pinned = false;
+function hideTip() { tip.style.display = 'none'; tip.style.pointerEvents = 'none'; pinned = false; }
 function showTip(e) {
   const hs = hits(e.latlng, e.containerPoint); if (!hs.length) return hideTip();
   tip.innerHTML = hs.slice(0, 10).map(r => '<div class="row"><span class="sw" style="background:' + (r.color || '#999') + '"></span><b>' + r.name.replace(/</g, '&lt;') + '</b>' +
     (r.type === 'X' ? ' (army/fleet)' : r.type === 'C' ? ' (city)' : r.pale ? ' (tribal region)' : r.type === 'T' ? ' (tribal area)' : '') +
-    '<div class="d">' + fmt(r.from) + ' – ' + fmt(r.to) + (r.parent ? ' · part of ' + r.parent.replace(/</g, '&lt;') : '') + '</div></div>').join('') + (hs.length > 10 ? '<div class="d">+' + (hs.length - 10) + ' more</div>' : '');
+    '<div class="d">' + (r.cl ? fmtc : fmt)(r.from) + ' – ' + (r.cl ? fmtc : fmt)(r.to) + (r.parent ? ' · part of ' + r.parent.replace(/</g, '&lt;') : '') + (r.wiki ? ' · <a href="https://en.wikipedia.org/wiki/' + encodeURIComponent(r.wiki.replace(/ /g, '_')).replace(/%2F/g, '/') + '" target="_blank" rel="noopener">Wikipedia</a>' : '') + (r.cl ? ' · Cliopatria' : '') + '</div></div>').join('') + (hs.length > 10 ? '<div class="d">+' + (hs.length - 10) + ' more</div>' : '');
   tip.style.display = 'block'; plausible('QL Hover', { props: { name: hs[0].name.slice(0, 60) } });
   const W = innerWidth, H = innerHeight; let x = e.containerPoint.x + 14, y = e.containerPoint.y + 14;
   if (x + 350 > W) x = e.containerPoint.x - 350; if (y + tip.offsetHeight > H) y = Math.max(5, H - tip.offsetHeight - 5);
   tip.style.left = Math.max(5, x) + 'px'; tip.style.top = y + 'px';
 }
 map.on('mousemove', e => { hideTip(); clearTimeout(timer); timer = setTimeout(() => showTip(e), 350); });
-map.on('mouseout movestart zoomstart', () => { clearTimeout(timer); hideTip(); });
-map.on('click', e => { clearTimeout(timer); showTip(e); });
+map.on('mouseout', () => { clearTimeout(timer); if (!pinned) hideTip(); });
+map.on('movestart zoomstart', () => { clearTimeout(timer); hideTip(); });
+map.on('click', e => { clearTimeout(timer); showTip(e); if (tip.style.display === 'block') { pinned = true; tip.style.pointerEvents = 'auto'; } });
 function hashNow() { const c = map.getCenter(); history.replaceState(null, '', '#y=' + S.y + '&c=' + c.lat.toFixed(2) + ',' + c.lng.toFixed(2) + '&z=' + map.getZoom()); }
 map.on('moveend', hashNow);
 
@@ -178,7 +182,7 @@ $('jump').addEventListener('click', () => {
   location.href = '../mapper/mapper.html?year=' + S.y + '&lon=' + c.lng.toFixed(2) + '&lat=' + c.lat.toFixed(2) + '&zoom=' + z;
 });
 let evT = null; function evYear() { clearTimeout(evT); evT = setTimeout(() => plausible('QL Year', { props: { year: String(Math.round(S.y)), zoom: String(Math.round(map.getZoom())) } }), 2500); }
-fetch('../mapper/version.json').then(r => r.json()).then(v => { if (v.contentEnd != null) { S.end = v.contentEnd; $('slider').max = Math.ceil(v.contentEnd); if (S.index) show(S.y); } }).catch(() => {});
+fetch('../mapper/version.json').then(r => r.json()).then(v => { if (v.contentEnd != null) { S.end = v.contentEnd; if (S.index) show(S.y); } }).catch(() => {});
 fetch(DATA + 'index.json').then(r => r.json()).then(ix => {
   S.index = ix;
   const h = location.hash, m = /y=(-?[\d.]+)/.exec(h), c = /c=(-?[\d.]+),(-?[\d.]+)/.exec(h);

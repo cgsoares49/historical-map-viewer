@@ -7,6 +7,9 @@ Output (DIR, default mapper/exports/quicklook_proto/data):
   b0001.json ...        {"rows":[[id,name,type,from,to,color|null,memberOf,flags,geom], ...]}
 A row is in every bucket whose span [a,b) it touches. The viewer picks the bucket for the chosen date and filters from<=y<=to.
 flags: 1 = 'Overlaps dot-tribe(s)' (pale containment polygon). geom = GeoJSON geometry with coords rounded to 3 decimals.
+Years after MAPPER's content end come from Cliopatria v0.2.2 (Seshat Global History Databank, CC BY 4.0, doi 10.5281/zenodo.24518977):
+rows get id >= 10000000 and a 10th field = Wikipedia phrase; RELATION (alliance) rows are skipped; composite rows '(Name)' are kept
+(drawn under their members). User rows are clipped to end at the content end; Cliopatria rows start just after it.
 Never touches the master file."""
 import argparse, json, os, sys, time
 import shapely
@@ -17,6 +20,8 @@ ap.add_argument("--master", default=r"C:\My stuff\ClaudeTest\mapper\exports\clio
 ap.add_argument("--out", default=r"C:\My stuff\ClaudeTest\mapper\exports\quicklook_proto\data")
 ap.add_argument("--budget-mb", type=float, default=5.0)
 ap.add_argument("--tol", type=float, default=0.01)
+ap.add_argument("--cliopatria", default=r"C:\My stuff\ClaudeTest\mapper\exports\cliopatria_v0.2.2.geojson")
+ap.add_argument("--content-end", type=float, default=float(json.load(open(r"C:\My stuff\ClaudeTest\mapper\version.json"))["contentEnd"]))
 ap.add_argument("--from-year", type=float, default=-9999)
 ap.add_argument("--to-year", type=float, default=9999)
 a = ap.parse_args()
@@ -41,11 +46,36 @@ with open(a.master, encoding="utf-8") as f:
             g = mapping(sg); g = {"type": g["type"], "coordinates": rnd(g["coordinates"])}
         else:
             g = {"type": g["type"], "coordinates": rnd(g["coordinates"])}
+        if typ != "CITY":
+            if p["FromYear"] > a.content_end: continue
         flag = 1 if str(p.get("OverlapNote", "")).startswith("Overlaps dot-tribe") else 0
-        r = [p["Index"], p["Name"], {"POLITY": "P", "TRIBAL_AREA": "T", "TRANSIENT": "X", "CITY": "C"}[typ], p["FromYear"], p["ToYear"], color(p),
+        r = [p["Index"], p["Name"], {"POLITY": "P", "TRIBAL_AREA": "T", "TRANSIENT": "X", "CITY": "C"}[typ], p["FromYear"], p["ToYear"] if typ == "CITY" else min(p["ToYear"], a.content_end), color(p),
              (p.get("MemberOf") or "").strip("() "), flag, g]
         rows.append((r, len(json.dumps(r, separators=(",", ":")))))
         if n % 5000 == 0: print(n, "rows read", round(time.time() - t0), "s", flush=True)
+# ---- Cliopatria rows for the years after the content end
+import hashlib
+def hcol(n):
+    h = hashlib.md5(n.encode("utf-8")).digest(); return "#%02x%02x%02x" % (90 + h[0] % 140, 90 + h[1] % 140, 90 + h[2] % 140)
+ncl = 0
+if a.cliopatria and os.path.exists(a.cliopatria):
+    with open(a.cliopatria, encoding="utf-8") as f:
+        for n, line in enumerate(f):
+            line = line.strip().rstrip(",")
+            if not line.startswith('{ "type": "Feature"'): continue
+            ft = json.loads(line); p = ft["properties"]; g = ft["geometry"]
+            if p["Type"] != "POLITY" or not g: continue
+            fy, ty = p["FromYear"], p["ToYear"]                       # Cliopatria year Y (negative = BCE) = our interval [Y-0.9, Y] for BCE
+            f2 = fy - 0.9 if fy < 0 else float(fy); t2 = float(ty) if ty < 0 else ty + 0.99
+            if t2 <= a.content_end or f2 > a.to_year or t2 < a.from_year: continue
+            f2 = max(f2, a.content_end + 0.001)
+            sg = shapely.simplify(shape(g), a.tol, preserve_topology=True)
+            if sg.is_empty: continue
+            gg = mapping(sg); gg = {"type": gg["type"], "coordinates": rnd(gg["coordinates"])}
+            name = p["Name"]; disp = name[1:-1] if name.startswith("(") and name.endswith(")") else name
+            r = [10000000 + n, disp, "P", round(f2, 3), round(t2, 3), hcol(disp), (p["MemberOf"] or "").strip("() "), 0, gg, p.get("Wikipedia") or ""]
+            rows.append((r, len(json.dumps(r, separators=(",", ":"))))); ncl += 1
+print(ncl, "Cliopatria rows added")
 print(len(rows), "rows kept;", round(sum(s for _, s in rows) / 1e6, 1), "MB simplified")
 
 # --- adaptive buckets: extend b while the bytes of rows touching [a,b) stay under budget
