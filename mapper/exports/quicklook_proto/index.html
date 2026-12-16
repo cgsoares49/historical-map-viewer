@@ -13,7 +13,18 @@
   #map { position: absolute; inset: 0; background: #cfe3ee; }
   #panel { position: absolute; z-index: 1000; top: 10px; right: 10px; width: 270px; background: rgba(255,255,255,.95); border-radius: 8px;
            box-shadow: 0 1px 6px rgba(0,0,0,.35); padding: 10px 12px; }
-  #panel h1 { font-size: 14px; margin: 0 0 6px; }
+  #panel h1 { font-size: 14px; margin: 0 0 6px; display: flex; justify-content: space-between; align-items: center; }
+  #tog { display: none; font-size: 16px; padding: 0 8px; }
+  #panel.collapsed #more { display: none; }
+  @media (max-width: 700px) {
+    #panel { top: 8px; left: 56px; right: 8px; width: auto; padding: 6px 8px; }
+    #panel h1 { margin-bottom: 4px; font-size: 13px; }
+    #tog { display: inline-block; }
+    #year { width: 80px; font-size: 16px; }
+    #yearrow { flex-wrap: wrap; }
+    #more { max-height: 55vh; overflow-y: auto; }
+    #tip { max-width: calc(100vw - 20px); }
+  }
   #yearrow { display: flex; gap: 4px; align-items: center; }
   #year { width: 90px; font-size: 18px; padding: 2px 4px; text-align: right; }
   #era { font-size: 15px; font-weight: 600; min-width: 34px; }
@@ -33,12 +44,13 @@
 <div id="map"></div>
 <div id="tip"></div>
 <div id="panel">
-  <h1>Quick-Look Maps</h1>
+  <h1><span>Quick-Look Maps</span><button id="tog" title="Show or hide options" aria-label="Show or hide options">&#9662;</button></h1>
   <div id="yearrow">
     <button id="m10" title="back 10 years">&laquo;</button><button id="m1" title="back 1 year">&lsaquo;</button>
     <input id="year" type="number" step="any" value="-235"><span id="era">BC</span>
     <button id="p1" title="forward 1 year">&rsaquo;</button><button id="p10" title="forward 10 years">&raquo;</button>
   </div>
+  <div id="more">
   <input id="slider" type="range" min="-2500" max="2024" step="1" value="-235">
   <div class="opts">
     <label><input type="checkbox" id="oTribal"> Tribal dots</label>
@@ -51,6 +63,7 @@
   <div id="foot">Hover for a moment over the map to see every area at that spot. Years: negative = BC; decimals work (-235.5 = mid-year).
     Simplified for speed – <a href="https://mapper.historymaps.org/mapper/mapper" target="_blank">full MAPPER</a> has the detail. Click a spot to keep its box open (links are clickable).
     <br><b>Credit:</b> later years use <a href="https://doi.org/10.5281/zenodo.24518977" target="_blank" rel="noopener">Cliopatria v0.2.2</a> (Seshat Global History Databank; Chalstrey &amp; Bennett), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>; shapes simplified and merged here, colors assigned by us.</div>
+  </div>
 </div>
 <script>
 const DATA = 'data/';
@@ -152,8 +165,8 @@ function showTip(e) {
     (r.type === 'X' ? ' (army/fleet)' : r.type === 'C' ? ' (city)' : r.pale ? ' (tribal region)' : r.type === 'T' ? ' (tribal area)' : '') +
     '<div class="d">' + (r.cl ? fmtc : fmt)(r.from) + ' – ' + (r.cl ? fmtc : fmt)(r.to) + (r.parent ? ' · part of ' + r.parent.replace(/</g, '&lt;') : '') + (r.wiki ? ' · <a href="https://en.wikipedia.org/wiki/' + encodeURIComponent(r.wiki.replace(/ /g, '_')).replace(/%2F/g, '/') + '" target="_blank" rel="noopener">Wikipedia</a>' : '') + (r.cl ? ' · Cliopatria' : '') + '</div></div>').join('') + (hs.length > 10 ? '<div class="d">+' + (hs.length - 10) + ' more</div>' : '');
   tip.style.display = 'block'; plausible('QL Hover', { props: { name: hs[0].name.slice(0, 60) } });
-  const W = innerWidth, H = innerHeight; let x = e.containerPoint.x + 14, y = e.containerPoint.y + 14;
-  if (x + 350 > W) x = e.containerPoint.x - 350; if (y + tip.offsetHeight > H) y = Math.max(5, H - tip.offsetHeight - 5);
+  const W = innerWidth, H = innerHeight, tw = tip.offsetWidth; let x = e.containerPoint.x + 14, y = e.containerPoint.y + 14;
+  if (x + tw > W - 5) x = Math.max(5, e.containerPoint.x - tw - 14); if (y + tip.offsetHeight > H) y = Math.max(5, H - tip.offsetHeight - 5);
   tip.style.left = Math.max(5, x) + 'px'; tip.style.top = y + 'px';
 }
 map.on('mousemove', e => { hideTip(); clearTimeout(timer); timer = setTimeout(() => showTip(e), 350); });
@@ -164,6 +177,8 @@ function hashNow() { const c = map.getCenter(); history.replaceState(null, '', '
 map.on('moveend', hashNow);
 
 // ---------------------------------------------------------------- controls
+$('tog').addEventListener('click', () => $('panel').classList.toggle('collapsed'));
+if (innerWidth <= 700) $('panel').classList.add('collapsed');
 let deb = null;
 function setYear(y, instant) {
   if (!isFinite(y)) return; y = Math.round(y * 100) / 100;
