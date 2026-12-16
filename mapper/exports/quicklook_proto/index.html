@@ -27,7 +27,7 @@
   }
   #yearrow { display: flex; gap: 4px; align-items: center; }
   #year { width: 90px; font-size: 18px; padding: 2px 4px; text-align: right; }
-  #era { font-size: 15px; font-weight: 600; min-width: 34px; }
+  #era { font-size: 15px; font-weight: 600; width: 62px; padding: 2px 0; }
   button { font-size: 14px; padding: 2px 8px; cursor: pointer; }
   #slider { width: 100%; margin: 8px 0 4px; }
   .opts label { display: block; }
@@ -47,7 +47,7 @@
   <h1><span>Quick-Look Maps</span><button id="tog" title="Show or hide options" aria-label="Show or hide options">&#9662;</button></h1>
   <div id="yearrow">
     <button id="m10" title="back 10 years">&laquo;</button><button id="m1" title="back 1 year">&lsaquo;</button>
-    <input id="year" type="number" step="any" value="-235"><span id="era">BC</span>
+    <input id="year" type="number" step="any" min="0" value="235"><select id="era"><option value="-1">BCE</option><option value="1">CE</option></select>
     <button id="p1" title="forward 1 year">&rsaquo;</button><button id="p10" title="forward 10 years">&raquo;</button>
   </div>
   <div id="more">
@@ -60,7 +60,7 @@
   </div>
   <button id="jump" title="Open this date and view in the full MAPPER atlas" style="margin-top:8px;width:100%">Jump to MAPPER &#8599;</button>
   <div id="status">Loading…</div>
-  <div id="foot">Hover for a moment over the map to see every area at that spot. Years: negative = BC; decimals work (-235.5 = mid-year).
+  <div id="foot">Hover for a moment over the map to see every area at that spot. Decimals work (235.5 BCE = mid-year).
     Simplified for speed – <a href="https://mapper.historymaps.org/mapper/mapper" target="_blank">full MAPPER</a> has the detail. Click a spot to keep its box open (links are clickable).
     <br><b>Credit:</b> later years use <a href="https://doi.org/10.5281/zenodo.24518977" target="_blank" rel="noopener">Cliopatria v0.2.2</a> (Seshat Global History Databank; Chalstrey &amp; Bennett), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>; shapes simplified and merged here, colors assigned by us.</div>
   </div>
@@ -97,11 +97,11 @@ function prep(r) {
 }
 
 // ---------------------------------------------------------------- drawing
-function yearText(y) { return y < 0 ? 'BC' : 'AD'; }
+function yearText(y) { return y < 0 ? 'BCE' : 'CE'; }
 function order(r) { return r.pale ? 0 : r.type === 'P' ? 1 : r.type === 'T' ? 2 : r.type === 'X' ? 3 : 4; }
 async function show(y) {
   const token = ++S.token; S.y = y;
-  $('era').textContent = yearText(y); $('status').textContent = 'Loading…';
+  $('era').value = y < 0 ? '-1' : '1'; $('status').textContent = 'Loading…';
   const rows = await loadBucket(bucketFor(y));
   if (token !== S.token) return;
   const afterEnd = S.end !== null && y > S.end;   // the city list only covers MAPPER's years
@@ -154,11 +154,15 @@ function hits(ll, pt) {
   }
   return out;
 }
-function fmt(y) { return y <= -9000 ? 'earliest' : y >= 9000 ? 'ongoing' : (y < 0 ? Math.abs(y) + ' BC' : 'AD ' + y); }
-function fmtc(y) { return y < 0 ? Math.round(-y) + ' BC' : 'AD ' + Math.floor(y); }
+function fmt(y) { return y <= -9000 ? 'earliest' : y >= 9000 ? 'ongoing' : (y < 0 ? Math.abs(y) + ' BCE' : y + ' CE'); }
+function fmtc(y) { return y < 0 ? Math.round(-y) + ' BCE' : Math.floor(y) + ' CE'; }
 let timer = null; const tip = $('tip');
 let pinned = false;
-function hideTip() { tip.style.display = 'none'; tip.style.pointerEvents = 'none'; pinned = false; }
+let hideT = null;
+function hideTip() { tip.style.display = 'none'; pinned = false; clearTimeout(hideT); }
+tip.style.pointerEvents = 'auto';
+tip.addEventListener('mouseenter', () => { clearTimeout(timer); clearTimeout(hideT); });
+tip.addEventListener('mouseleave', () => { if (!pinned) hideTip(); });
 function showTip(e) {
   const hs = hits(e.latlng, e.containerPoint); if (!hs.length) return hideTip();
   tip.innerHTML = hs.slice(0, 10).map(r => '<div class="row"><span class="sw" style="background:' + (r.color || '#999') + '"></span><b>' + r.name.replace(/</g, '&lt;') + '</b>' +
@@ -169,10 +173,10 @@ function showTip(e) {
   if (x + tw > W - 5) x = Math.max(5, e.containerPoint.x - tw - 14); if (y + tip.offsetHeight > H) y = Math.max(5, H - tip.offsetHeight - 5);
   tip.style.left = Math.max(5, x) + 'px'; tip.style.top = y + 'px';
 }
-map.on('mousemove', e => { hideTip(); clearTimeout(timer); timer = setTimeout(() => showTip(e), 350); });
-map.on('mouseout', () => { clearTimeout(timer); if (!pinned) hideTip(); });
+map.on('mousemove', e => { if (pinned) return; clearTimeout(timer); clearTimeout(hideT); if (tip.style.display === 'block') hideT = setTimeout(hideTip, 400); timer = setTimeout(() => showTip(e), 350); });
+map.on('mouseout', () => { clearTimeout(timer); if (!pinned && tip.style.display === 'block') hideT = setTimeout(hideTip, 400); });
 map.on('movestart zoomstart', () => { clearTimeout(timer); hideTip(); });
-map.on('click', e => { clearTimeout(timer); showTip(e); if (tip.style.display === 'block') { pinned = true; tip.style.pointerEvents = 'auto'; } });
+map.on('click', e => { clearTimeout(timer); showTip(e); if (tip.style.display === 'block') pinned = true; });
 function hashNow() { const c = map.getCenter(); history.replaceState(null, '', '#y=' + S.y + '&c=' + c.lat.toFixed(2) + ',' + c.lng.toFixed(2) + '&z=' + map.getZoom()); }
 map.on('moveend', hashNow);
 
@@ -182,10 +186,11 @@ if (innerWidth <= 700) $('panel').classList.add('collapsed');
 let deb = null;
 function setYear(y, instant) {
   if (!isFinite(y)) return; y = Math.round(y * 100) / 100;
-  $('year').value = y; $('slider').value = Math.max(-2500, Math.min(+$('slider').max, Math.round(y)));
+  $('year').value = parseFloat(Math.abs(y).toFixed(3)); $('slider').value = Math.max(-2500, Math.min(+$('slider').max, Math.round(y)));
   clearTimeout(deb); deb = setTimeout(() => show(y), instant ? 0 : 120);
 }
-$('year').addEventListener('change', () => setYear(parseFloat($('year').value), true));
+$('year').addEventListener('change', () => setYear(Math.abs(parseFloat($('year').value)) * +$('era').value, true));
+$('era').addEventListener('change', () => setYear(Math.abs(parseFloat($('year').value)) * +$('era').value, true));
 $('slider').addEventListener('input', () => setYear(parseFloat($('slider').value)));
 for (const [id, d] of [['m10', -10], ['m1', -1], ['p1', 1], ['p10', 10]]) $(id).addEventListener('click', () => setYear(S.y + d, true));
 for (const id of ['oTribal', 'oRegion', 'oArmy', 'oCity']) $(id).addEventListener('change', () => { plausible('QL Layer', { props: { layer: id, on: String($(id).checked) } }); show(S.y); });
