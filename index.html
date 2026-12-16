@@ -297,7 +297,7 @@
         <div class="hero-tagline">the atlas for time travelers</div>
         <div class="hero-coverage" id="heroCoverage"></div>
         <p class="hero-sub">
-            Explore the political world from 2400 BCE to the present.
+            Explore the political world of antiquity, from 2400 BCE onward.
             Watch empires rise and fall, follow migrations, and navigate
             history one year at a time.
         </p>
@@ -310,8 +310,8 @@
             </summary>
             <div class="nta-body">
                 <div class="nta-item">
-                    <div class="nta-q">What is Mapper?</div>
-                    <div class="nta-a" id="ntaWhatIsMapper">Mapper is an interactive historical atlas covering the entire world over a span of 2,129 years of political history from 2400 BCE thru the current coverage limit of 272 BCE. Every coloured region represents a real polity at a specific point in history.</div>
+                    <div class="nta-q">What is MAPPER?</div>
+                    <div class="nta-a" id="ntaWhatIsMapper">MAPPER is an interactive historical atlas covering the entire world over a span of 2,129 years of political history from 2400 BCE through the current coverage limit of 272 BCE. Every colored region represents a real polity at a specific point in history.</div>
                 </div>
                 <div class="nta-item">
                     <div class="nta-q">Where do I start?</div>
@@ -342,7 +342,7 @@
             <div class="feature-card">
                 <div class="feature-icon">🗺️</div>
                 <h3 id="featureYearsHeading">2,129 Years of History</h3>
-                <p id="featureYearsBody">Browse political boundaries from 2400 BCE through 272 BCE at any level of magnification. Every border, every empire, rendered from primary historical data.</p>
+                <p id="featureYearsBody">Browse political boundaries from 2400 BCE through 272 BCE at any level of magnification. Every border and every empire, built from historical sources.</p>
             </div>
             <div class="feature-card">
                 <div class="feature-icon">🎙️</div>
@@ -356,13 +356,13 @@
             </div>
             <div class="feature-card">
                 <div class="feature-icon">🔍</div>
-                <h3>Click Any Country</h3>
-                <p>Right-click any region to see its name, historical date range, and reference links. Every coloured area is identified.</p>
+                <h3>Right-Click Any Region</h3>
+                <p>Right-click any region to see its name, historical date range, and reference links. Every colored area is identified.</p>
             </div>
             <div class="feature-card">
                 <div class="feature-icon">📐</div>
                 <h3>Measure Distances</h3>
-                <p>Alt-click two points to measure great-circle distance in kilometres and miles — useful for understanding the scale of ancient campaigns.</p>
+                <p>Alt-click two points to measure great-circle distance in kilometers and miles — useful for understanding the scale of ancient campaigns.</p>
             </div>
             <div class="feature-card">
                 <div class="feature-icon">💾</div>
@@ -379,12 +379,11 @@
         <div class="section-title">Just Want a Quick Look?</div>
         <div class="quick-look">
             <p>
-                <b>Quick-Look Maps</b> is a lighter companion to the Atlas. Pick any year and the whole political map
-                appears at once; hover over any spot to see every area there, with its dates. The shapes are simplified
-                for speed, so it loads quickly and is ideal for a fast look at who held what, and when.
-                When you want the full detail, animation, place search or map export, one button
-                (<i>Jump to MAPPER</i>) opens the same year and view in the Atlas &mdash; and the Atlas has a
-                <i>Quick Look</i> button that brings you back.
+                <b>Quick-Look Maps</b> is a lighter companion to the Atlas. Choose any year and the whole political map
+                appears at once. Hover over (or tap) a spot to see every area there, with its dates. Shapes are simplified
+                so it loads fast. When you want the full detail, animation, place search or map export,
+                <i>Jump to MAPPER</i> opens the same year and view in the Atlas, and the Atlas's
+                <i>Quick Look</i> button brings you back.
             </p>
             <a class="hero-cta" href="quicklook/">Open Quick-Look Maps &rarr;</a>
         </div>
@@ -427,15 +426,15 @@
         <div class="interactions">
             <div class="interaction">
                 <span class="interaction-key">Drag</span>
-                <p>Pan the map; re-renders at new centre on release</p>
+                <p>Pan the map; re-renders at new center on release</p>
             </div>
             <div class="interaction">
                 <span class="interaction-key">Scroll</span>
-                <p>Zoom in or out, centred on the cursor</p>
+                <p>Zoom in or out, centered on the cursor</p>
             </div>
             <div class="interaction">
                 <span class="interaction-key">Double-click</span>
-                <p>Zoom in centred on the click point</p>
+                <p>Zoom in centered on the click point</p>
             </div>
             <div class="interaction">
                 <span class="interaction-key">Right-click</span>
@@ -479,7 +478,7 @@ fetch('mapper/version.json')
         if (heroCoverage) heroCoverage.textContent = `Currently covering 2400 BCE – ${end} · content in progress`;
 
         const ntaWhat = document.getElementById('ntaWhatIsMapper');
-        if (ntaWhat) ntaWhat.textContent = `Mapper is an interactive historical atlas covering the entire world over a span of ${span} years of political history from 2400 BCE thru the current coverage limit of ${end}. Every coloured region represents a real polity at a specific point in history.`;
+        if (ntaWhat) ntaWhat.textContent = `MAPPER is an interactive historical atlas covering the entire world over a span of ${span} years of political history from 2400 BCE through the current coverage limit of ${end}. Every colored region represents a real polity at a specific point in history.`;
 
         const ntaRange = document.getElementById('ntaCoverageRange');
         if (ntaRange) ntaRange.textContent = `2400 BCE to ${end}`;
@@ -488,7 +487,7 @@ fetch('mapper/version.json')
         if (featureH) featureH.textContent = `${span} Years of History`;
 
         const featureP = document.getElementById('featureYearsBody');
-        if (featureP) featureP.textContent = `Browse political boundaries from 2400 BCE through ${end} at any level of magnification. Every border, every empire, rendered from primary historical data.`;
+        if (featureP) featureP.textContent = `Browse political boundaries from 2400 BCE through ${end} at any level of magnification. Every border and every empire, built from historical sources.`;
     })
     .catch(() => {});
 </script>

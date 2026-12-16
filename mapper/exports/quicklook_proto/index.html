@@ -53,7 +53,7 @@
 </div>
 <script>
 const DATA = 'data/';
-const S = { index: null, cache: new Map(), y: -235, rows: [], drawn: [], group: null, token: 0 };
+const S = { end: null, index: null, cache: new Map(), y: -235, rows: [], drawn: [], group: null, token: 0 };
 const map = L.map('map', { preferCanvas: true, zoomControl: true, worldCopyJump: false, zoomSnap: 0.25 }).setView([38, 22], 5);
 const relief = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Shaded_Relief/MapServer/tile/{z}/{y}/{x}', { maxZoom: 12, attribution: 'Relief: Esri, USGS, NOAA' }).addTo(map);
 const plain = L.tileLayer('data:image/gif;base64,R0lGODlhAQABAIAAAM/j7gAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==', { maxZoom: 12 });
@@ -108,7 +108,9 @@ async function show(y) {
       pointToLayer: (f, ll) => L.circleMarker(ll, r.type === 'C' ? opt : { radius: 7, color: '#555', weight: 1, fillColor: col, fillOpacity: 0.6, renderer: canvas }) }).addTo(grp);
   }
   grp.addTo(map); S.group = grp; S.drawn = act.slice().reverse();      // topmost first for the tooltip
-  $('status').textContent = act.length + ' areas shown'; evYear();
+  const beyond = S.end !== null && y > S.end;
+  $('jump').disabled = beyond; $('jump').title = beyond ? 'MAPPER content currently ends at ' + fmt(S.end) : 'Open this date and view in the full MAPPER atlas';
+  $('status').textContent = act.length + ' areas shown' + (beyond ? ' \u00b7 beyond the current coverage (to ' + fmt(S.end) + '): shapes shown here are placeholders' : ''); evYear();
   hashNow();
 }
 
@@ -160,7 +162,7 @@ map.on('moveend', hashNow);
 let deb = null;
 function setYear(y, instant) {
   if (!isFinite(y)) return; y = Math.round(y * 100) / 100;
-  $('year').value = y; $('slider').value = Math.max(-2500, Math.min(1500, Math.round(y)));
+  $('year').value = y; $('slider').value = Math.max(-2500, Math.min(+$('slider').max, Math.round(y)));
   clearTimeout(deb); deb = setTimeout(() => show(y), instant ? 0 : 120);
 }
 $('year').addEventListener('change', () => setYear(parseFloat($('year').value), true));
@@ -176,6 +178,7 @@ $('jump').addEventListener('click', () => {
   location.href = '../mapper/mapper.html?year=' + S.y + '&lon=' + c.lng.toFixed(2) + '&lat=' + c.lat.toFixed(2) + '&zoom=' + z;
 });
 let evT = null; function evYear() { clearTimeout(evT); evT = setTimeout(() => plausible('QL Year', { props: { year: String(Math.round(S.y)), zoom: String(Math.round(map.getZoom())) } }), 2500); }
+fetch('../mapper/version.json').then(r => r.json()).then(v => { if (v.contentEnd != null) { S.end = v.contentEnd; $('slider').max = Math.ceil(v.contentEnd); if (S.index) show(S.y); } }).catch(() => {});
 fetch(DATA + 'index.json').then(r => r.json()).then(ix => {
   S.index = ix;
   const h = location.hash, m = /y=(-?[\d.]+)/.exec(h), c = /c=(-?[\d.]+),(-?[\d.]+)/.exec(h);
