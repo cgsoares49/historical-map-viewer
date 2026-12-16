@@ -64,6 +64,17 @@
         .quick-look { text-align: center; max-width: 720px; margin: 0 auto; }
         .quick-look p { color: var(--muted); line-height: 1.6; margin: 0 0 18px; }
         .quick-look .hero-cta { display: inline-block; }
+        .new-badge { display: inline-block; background: #ffd54a; color: #1a1a1a; font-size: 11px; font-weight: bold; letter-spacing: 1px;
+                     padding: 2px 7px; border-radius: 3px; margin-right: 8px; animation: newpulse 1.6s ease-in-out infinite; }
+        @keyframes newpulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(255,213,74,.7); } 50% { box-shadow: 0 0 0 7px rgba(255,213,74,0); } }
+        .announce { position: fixed; top: 49px; left: 0; right: 0; z-index: 99; text-align: center; padding: 7px 12px;
+                    background: linear-gradient(90deg, #1b4332, #2d6a4f, #1b4332); border-bottom: 1px solid var(--border); font-size: 14px; }
+        .announce a { color: #fff; text-decoration: none; font-weight: bold; }
+        .announce a:hover { text-decoration: underline; }
+        .hero-ctas { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+        .hero-ctas .hero-cta-quick { background: #b8860b; box-shadow: 0 4px 24px rgba(255,213,74,0.45); font-size: 1.25rem; }
+        .hero-ctas .hero-cta-quick:hover { background: #d9a31a; }
+        .hero-ctas .hero-cta-alt { font-size: 0.95rem; padding: 10px 30px; }
 
         /* ── HERO ── */
         .hero {
@@ -282,10 +293,11 @@
         <span>MAPPER</span>
     </div>
     <div class="nav-links">
-        <a class="nav-quick" href="quicklook/">Quick-Look Maps</a>
+        <a class="nav-quick" href="quicklook/"><span class="new-badge">NEW!</span>Quick-Look Maps</a>
         <a class="nav-launch" href="mapper/mapper.html">Launch App</a>
     </div>
 </nav>
+<div class="announce"><span class="new-badge">NEW!</span><a href="quicklook/">Quick-Look Maps &mdash; pick any year and see the whole world at once. Try it &rarr;</a></div>
 
 <!-- ── HERO ── -->
 <section class="hero">
@@ -301,7 +313,10 @@
             Watch empires rise and fall, follow migrations, and navigate
             history one year at a time.
         </p>
-        <a class="hero-cta" href="mapper/mapper.html">Open the Atlas &rarr;</a>
+        <div class="hero-ctas">
+            <a class="hero-cta hero-cta-quick" href="quicklook/"><span class="new-badge">NEW!</span>Try Quick-Look Maps &rarr;</a>
+            <a class="hero-cta hero-cta-alt" href="mapper/mapper.html">Open the full Atlas &rarr;</a>
+        </div>
 
         <details class="new-to-atlas">
             <summary>
@@ -331,6 +346,24 @@
                 </div>
             </div>
         </details>
+    </div>
+</section>
+
+<!-- ── QUICK LOOK ── -->
+<section class="section">
+    <div class="section-inner">
+        <div class="section-title"><span class="new-badge">NEW!</span>Just Want a Quick Look?</div>
+        <div class="quick-look">
+            <p>
+                <b>Quick-Look Maps</b> is a lighter companion to the Atlas. Choose any year and the whole political map
+                appears at once. Hover over (or tap) a spot to see every area there, with its dates. Shapes are simplified
+                so it loads fast. When you want the full detail, animation, place search or map export,
+                <i>Jump to MAPPER</i> opens the same year and view in the Atlas, and the Atlas's
+                <i>Quick Look</i> button brings you back. For years beyond the Atlas's current coverage, Quick Look uses the open
+                Cliopatria dataset, so it reaches the present day.
+            </p>
+            <a class="hero-cta" href="quicklook/">Open Quick-Look Maps &rarr;</a>
+        </div>
     </div>
 </section>
 
@@ -369,24 +402,6 @@
                 <h3>Save Maps & Movies</h3>
                 <p>Export any view as a high-resolution PNG or SVG using a standard Equirectangular or a Lambert Conic projection. Record animated sequences as video to share or embed.</p>
             </div>
-        </div>
-    </div>
-</section>
-
-<!-- ── QUICK LOOK ── -->
-<section class="section">
-    <div class="section-inner">
-        <div class="section-title">Just Want a Quick Look?</div>
-        <div class="quick-look">
-            <p>
-                <b>Quick-Look Maps</b> is a lighter companion to the Atlas. Choose any year and the whole political map
-                appears at once. Hover over (or tap) a spot to see every area there, with its dates. Shapes are simplified
-                so it loads fast. When you want the full detail, animation, place search or map export,
-                <i>Jump to MAPPER</i> opens the same year and view in the Atlas, and the Atlas's
-                <i>Quick Look</i> button brings you back. For years beyond the Atlas's current coverage, Quick Look uses the open
-                Cliopatria dataset, so it reaches the present day.
-            </p>
-            <a class="hero-cta" href="quicklook/">Open Quick-Look Maps &rarr;</a>
         </div>
     </div>
 </section>
@@ -457,7 +472,10 @@
 <div class="footer-cta">
     <h2>Ready to explore?</h2>
     <p>No login required. Works in any modern browser.</p>
-    <a class="hero-cta" href="mapper/mapper.html">Open the Atlas &rarr;</a>
+    <div class="hero-ctas">
+        <a class="hero-cta hero-cta-quick" href="quicklook/"><span class="new-badge">NEW!</span>Try Quick-Look Maps &rarr;</a>
+        <a class="hero-cta hero-cta-alt" href="mapper/mapper.html">Open the full Atlas &rarr;</a>
+    </div>
 </div>
 
 <!-- ── FOOTER ── -->

@@ -41,10 +41,10 @@
   </div>
   <input id="slider" type="range" min="-2500" max="2024" step="1" value="-235">
   <div class="opts">
-    <label><input type="checkbox" id="oPol" checked> Polities and tribal areas</label>
-    <label><input type="checkbox" id="oRegion" checked> Faint outlines of tribal regions</label>
+    <label><input type="checkbox" id="oTribal"> Tribal dots</label>
+    <label><input type="checkbox" id="oRegion"> Faint outlines of tribal regions</label>
     <label><input type="checkbox" id="oArmy" checked> Armies and fleets</label>
-    <label><input type="checkbox" id="oCity" checked> Cities</label>
+    <label><input type="checkbox" id="oCity"> Cities</label>
   </div>
   <button id="jump" title="Open this date and view in the full MAPPER atlas" style="margin-top:8px;width:100%">Jump to MAPPER &#8599;</button>
   <div id="status">Loading…</div>
@@ -91,7 +91,8 @@ async function show(y) {
   $('era').textContent = yearText(y); $('status').textContent = 'Loading…';
   const rows = await loadBucket(bucketFor(y));
   if (token !== S.token) return;
-  const want = { P: $('oPol').checked, T: $('oPol').checked, X: $('oArmy').checked, C: $('oCity').checked };
+  const afterEnd = S.end !== null && y > S.end;   // the city list only covers MAPPER's years
+  const want = { P: true, T: $('oTribal').checked, X: $('oArmy').checked, C: $('oCity').checked && !afterEnd };
   let act = rows.filter(r => r.from <= y && y <= r.to && want[r.type] && !(r.pale && !$('oRegion').checked));
   const parents = new Set(rows.filter(r => r.from <= y && y <= r.to && r.parent).map(r => r.parent));
   act = act.filter(r => !((r.type === 'P' || r.type === 'T') && !r.color && parents.has(r.name)));   // a parent made of coloured parts: draw only the parts
@@ -172,7 +173,7 @@ function setYear(y, instant) {
 $('year').addEventListener('change', () => setYear(parseFloat($('year').value), true));
 $('slider').addEventListener('input', () => setYear(parseFloat($('slider').value)));
 for (const [id, d] of [['m10', -10], ['m1', -1], ['p1', 1], ['p10', 10]]) $(id).addEventListener('click', () => setYear(S.y + d, true));
-for (const id of ['oPol', 'oRegion', 'oArmy', 'oCity']) $(id).addEventListener('change', () => { plausible('QL Layer', { props: { layer: id, on: String($(id).checked) } }); show(S.y); });
+for (const id of ['oTribal', 'oRegion', 'oArmy', 'oCity']) $(id).addEventListener('change', () => { plausible('QL Layer', { props: { layer: id, on: String($(id).checked) } }); show(S.y); });
 addEventListener('keydown', e => { if (e.target.tagName === 'INPUT' && e.target.type === 'number') return;
   if (e.key === 'ArrowLeft') setYear(S.y - (e.shiftKey ? 10 : 1), true); if (e.key === 'ArrowRight') setYear(S.y + (e.shiftKey ? 10 : 1), true); });
 
