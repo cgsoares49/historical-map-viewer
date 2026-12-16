@@ -40,18 +40,30 @@ with open(a.master, encoding="utf-8") as f:
         ft = json.loads(line); p = ft["properties"]; g = ft["geometry"]
         if not g or p["ToYear"] < a.from_year or p["FromYear"] > a.to_year: continue
         typ = p["Type"]
-        if typ in ("POLITY", "TRIBAL_AREA", "TRANSIENT") and g["type"] in ("Polygon", "MultiPolygon"):
-            sg = shapely.simplify(shape(g), a.tol if typ != "TRANSIENT" else a.tol * 0.3, preserve_topology=True)
-            if sg.is_empty: continue
-            g = mapping(sg); g = {"type": g["type"], "coordinates": rnd(g["coordinates"])}
-        else:
-            g = {"type": g["type"], "coordinates": rnd(g["coordinates"])}
-        if typ != "CITY":
-            if p["FromYear"] > a.content_end: continue
-        flag = 1 if str(p.get("OverlapNote", "")).startswith("Overlaps dot-tribe") else 0
-        r = [p["Index"], p["Name"], {"POLITY": "P", "TRIBAL_AREA": "T", "TRANSIENT": "X", "CITY": "C"}[typ], p["FromYear"], p["ToYear"] if typ == "CITY" else min(p["ToYear"], a.content_end), color(p),
-             (p.get("MemberOf") or "").strip("() "), flag, g]
-        rows.append((r, len(json.dumps(r, separators=(",", ":")))))
+        # TRIBAL_AREA rows mix dot circles (51-vertex rings under 0.5 deg = areaType 0 dots) with real
+        # bordered areas (Carthage, Sinope...). Dots stay "T"; real areas are drawn as polities "P".
+        parts = [(typ, g)]
+        if typ == "TRIBAL_AREA" and g["type"] in ("Polygon", "MultiPolygon"):
+            polys = [g["coordinates"]] if g["type"] == "Polygon" else g["coordinates"]
+            def isdot(pl):
+                r = pl[0]; xs = [q[0] for q in r]; ys = [q[1] for q in r]
+                return len(r) == 51 and max(xs) - min(xs) < 0.5 and max(ys) - min(ys) < 0.5
+            dots = [pl for pl in polys if isdot(pl)]; areas = [pl for pl in polys if not isdot(pl)]
+            mk = lambda L: {"type": "Polygon", "coordinates": L[0]} if len(L) == 1 else {"type": "MultiPolygon", "coordinates": L}
+            parts = ([("TRIBAL_AREA", mk(dots))] if dots else []) + ([("POLITY", mk(areas))] if areas else [])
+        for typ, g in parts:
+            if typ in ("POLITY", "TRIBAL_AREA", "TRANSIENT") and g["type"] in ("Polygon", "MultiPolygon"):
+                sg = shapely.simplify(shape(g), a.tol if typ != "TRANSIENT" else a.tol * 0.3, preserve_topology=True)
+                if sg.is_empty: continue
+                g = mapping(sg); g = {"type": g["type"], "coordinates": rnd(g["coordinates"])}
+            else:
+                g = {"type": g["type"], "coordinates": rnd(g["coordinates"])}
+            if typ != "CITY":
+                if p["FromYear"] > a.content_end: continue
+            flag = 1 if str(p.get("OverlapNote", "")).startswith("Overlaps dot-tribe") else 0
+            r = [p["Index"], p["Name"], {"POLITY": "P", "TRIBAL_AREA": "T", "TRANSIENT": "X", "CITY": "C"}[typ], p["FromYear"], p["ToYear"] if typ == "CITY" else min(p["ToYear"], a.content_end), color(p),
+                 (p.get("MemberOf") or "").strip("() "), flag, g]
+            rows.append((r, len(json.dumps(r, separators=(",", ":")))))
         if n % 5000 == 0: print(n, "rows read", round(time.time() - t0), "s", flush=True)
 # ---- Cliopatria rows for the years after the content end
 import hashlib
