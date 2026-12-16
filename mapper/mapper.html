@@ -677,6 +677,9 @@
         <div class="tb-row" style="margin-top:3px;">
             <button class="btn-display" id="btnDisplay">Display</button>
         </div>
+        <div class="tb-row" style="margin-top:3px;">
+            <button class="btn-step" id="btnQuickLook" title="Open this date and view in Quick-Look Maps (a fast, lighter map)" style="width:auto; padding:0 6px;">Quick Look &#8599;</button>
+        </div>
     </div>
 
     <!-- ── Pan ── -->
@@ -1188,9 +1191,35 @@ Promise.all([
 ]).then(async ([primaries, offsets]) => {
     colorLookup = new ColorLookup(primaries, offsets);
     mapRenderer = new MapRenderer(loader, tileManager, colorLookup);
-    await renderWorldContext();
+    if (applyUrlView()) scheduleRender(); else await renderWorldContext();
 }).catch(err => {
     document.getElementById('status').textContent = `Map data load failed: ${err.message}`;
+});
+
+// ── Links to/from Quick-Look Maps ────────────────────────────────────────────
+// MAPPER address: mapper.html?year=-235.5&lon=22&lat=38&zoom=7  (zoom = MAPPER zoom value; view width = 360/(zoom+1) degrees)
+function applyUrlView() {
+    const q = new URLSearchParams(location.search);
+    const y = parseFloat(q.get('year'));
+    if (!isFinite(y)) return false;
+    document.getElementById('mapDate').value = y;
+    const lon = parseFloat(q.get('lon')), lat = parseFloat(q.get('lat')), zoom = parseFloat(q.get('zoom'));
+    if (isFinite(lon)) document.getElementById('centerLon').value = Math.max(-180, Math.min(180, Math.round(lon * 100) / 100));
+    if (isFinite(lat)) document.getElementById('centerLat').value = Math.max(-90,  Math.min(90,  Math.round(lat * 100) / 100));
+    if (isFinite(zoom)) {
+        const z = Math.max(0, Math.min(719, Math.round(zoom)));
+        const sel = document.getElementById('zoom'), opt = [...sel.options].find(o => o.value !== 'custom' && parseInt(o.value) === z);
+        if (opt) { sel.value = z; document.getElementById('zoomCustom').style.display = 'none'; }
+        else { sel.value = 'custom'; document.getElementById('zoomCustom').style.display = ''; document.getElementById('zoomCustom').value = z; }
+    }
+    syncTimelineFromDate();
+    plausible('From Quick Look', { props: { year: String(y) } });
+    return true;
+}
+document.getElementById('btnQuickLook').addEventListener('click', () => {
+    const i = getInputs(), w = 360 / (i.zoom + 1);
+    plausible('Open Quick Look', { props: { year: String(i.year) } });
+    location.href = '../quicklook/#y=' + i.year + '&c=' + i.centerLat.toFixed(2) + ',' + i.centerLon.toFixed(2) + '&w=' + w.toFixed(3);
 });
 
 // ── Read inputs ──────────────────────────────────────────────────────────────

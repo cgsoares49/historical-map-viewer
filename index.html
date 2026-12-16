@@ -58,6 +58,12 @@
             transition: background 0.2s;
         }
         .nav-launch:hover { background: var(--green-lt); }
+        .nav-links { display: flex; align-items: center; gap: 18px; }
+        .nav-quick { color: var(--blue); font-size: 14px; text-decoration: none; }
+        .nav-quick:hover { text-decoration: underline; }
+        .quick-look { text-align: center; max-width: 720px; margin: 0 auto; }
+        .quick-look p { color: var(--muted); line-height: 1.6; margin: 0 0 18px; }
+        .quick-look .hero-cta { display: inline-block; }
 
         /* ── HERO ── */
         .hero {
@@ -275,7 +281,10 @@
         <img src="mapper/sahm-logo.png" alt="MAPPER logo">
         <span>MAPPER</span>
     </div>
-    <a class="nav-launch" href="mapper/mapper.html">Launch App</a>
+    <div class="nav-links">
+        <a class="nav-quick" href="quicklook/">Quick-Look Maps</a>
+        <a class="nav-launch" href="mapper/mapper.html">Launch App</a>
+    </div>
 </nav>
 
 <!-- ── HERO ── -->
@@ -360,6 +369,24 @@
                 <h3>Save Maps & Movies</h3>
                 <p>Export any view as a high-resolution PNG or SVG using a standard Equirectangular or a Lambert Conic projection. Record animated sequences as video to share or embed.</p>
             </div>
+        </div>
+    </div>
+</section>
+
+<!-- ── QUICK LOOK ── -->
+<section class="section">
+    <div class="section-inner">
+        <div class="section-title">Just Want a Quick Look?</div>
+        <div class="quick-look">
+            <p>
+                <b>Quick-Look Maps</b> is a lighter companion to the Atlas. Pick any year and the whole political map
+                appears at once; hover over any spot to see every area there, with its dates. The shapes are simplified
+                for speed, so it loads quickly and is ideal for a fast look at who held what, and when.
+                When you want the full detail, animation, place search or map export, one button
+                (<i>Jump to MAPPER</i>) opens the same year and view in the Atlas &mdash; and the Atlas has a
+                <i>Quick Look</i> button that brings you back.
+            </p>
+            <a class="hero-cta" href="quicklook/">Open Quick-Look Maps &rarr;</a>
         </div>
     </div>
 </section>

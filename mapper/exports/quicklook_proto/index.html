@@ -6,6 +6,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script async src="https://plausible.io/js/pa-DESyQeWYdKkKpc8_WMOwZ.js"></script>
+<script>window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};plausible.init()</script>
 <style>
   html, body { height: 100%; margin: 0; font: 13px/1.35 system-ui, Segoe UI, Arial, sans-serif; }
   #map { position: absolute; inset: 0; background: #cfe3ee; }
@@ -44,6 +46,7 @@
     <label><input type="checkbox" id="oArmy" checked> Armies and fleets</label>
     <label><input type="checkbox" id="oCity" checked> Cities</label>
   </div>
+  <button id="jump" title="Open this date and view in the full MAPPER atlas" style="margin-top:8px;width:100%">Jump to MAPPER &#8599;</button>
   <div id="status">Loading…</div>
   <div id="foot">Hover for a moment over the map to see every area at that spot. Years: negative = BC; decimals work (-235.5 = mid-year).
     Simplified for speed – <a href="https://mapper.historymaps.org/mapper/mapper" target="_blank">full MAPPER</a> has the detail.</div>
@@ -51,7 +54,7 @@
 <script>
 const DATA = 'data/';
 const S = { index: null, cache: new Map(), y: -235, rows: [], drawn: [], group: null, token: 0 };
-const map = L.map('map', { preferCanvas: true, zoomControl: true, worldCopyJump: false }).setView([38, 22], 5);
+const map = L.map('map', { preferCanvas: true, zoomControl: true, worldCopyJump: false, zoomSnap: 0.25 }).setView([38, 22], 5);
 const relief = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Shaded_Relief/MapServer/tile/{z}/{y}/{x}', { maxZoom: 12, attribution: 'Relief: Esri, USGS, NOAA' }).addTo(map);
 const plain = L.tileLayer('data:image/gif;base64,R0lGODlhAQABAIAAAM/j7gAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==', { maxZoom: 12 });
 L.control.layers({ 'Shaded relief': relief, 'Plain': plain }, null, { position: 'bottomleft' }).addTo(map);
@@ -105,9 +108,8 @@ async function show(y) {
       pointToLayer: (f, ll) => L.circleMarker(ll, r.type === 'C' ? opt : { radius: 7, color: '#555', weight: 1, fillColor: col, fillOpacity: 0.6, renderer: canvas }) }).addTo(grp);
   }
   grp.addTo(map); S.group = grp; S.drawn = act.slice().reverse();      // topmost first for the tooltip
-  $('status').textContent = act.length + ' areas shown';
-  const h = '#y=' + y + '&v=' + map.getCenter().lat.toFixed(2) + ',' + map.getCenter().lng.toFixed(2) + ',' + map.getZoom();
-  history.replaceState(null, '', h);
+  $('status').textContent = act.length + ' areas shown'; evYear();
+  hashNow();
 }
 
 // ---------------------------------------------------------------- hover tooltip (all areas under the pointer)
@@ -143,7 +145,7 @@ function showTip(e) {
   tip.innerHTML = hs.slice(0, 10).map(r => '<div class="row"><span class="sw" style="background:' + (r.color || '#999') + '"></span><b>' + r.name.replace(/</g, '&lt;') + '</b>' +
     (r.type === 'X' ? ' (army/fleet)' : r.type === 'C' ? ' (city)' : r.pale ? ' (tribal region)' : r.type === 'T' ? ' (tribal area)' : '') +
     '<div class="d">' + fmt(r.from) + ' – ' + fmt(r.to) + (r.parent ? ' · part of ' + r.parent.replace(/</g, '&lt;') : '') + '</div></div>').join('') + (hs.length > 10 ? '<div class="d">+' + (hs.length - 10) + ' more</div>' : '');
-  tip.style.display = 'block';
+  tip.style.display = 'block'; plausible('QL Hover', { props: { name: hs[0].name.slice(0, 60) } });
   const W = innerWidth, H = innerHeight; let x = e.containerPoint.x + 14, y = e.containerPoint.y + 14;
   if (x + 350 > W) x = e.containerPoint.x - 350; if (y + tip.offsetHeight > H) y = Math.max(5, H - tip.offsetHeight - 5);
   tip.style.left = Math.max(5, x) + 'px'; tip.style.top = y + 'px';
@@ -151,7 +153,8 @@ function showTip(e) {
 map.on('mousemove', e => { hideTip(); clearTimeout(timer); timer = setTimeout(() => showTip(e), 350); });
 map.on('mouseout movestart zoomstart', () => { clearTimeout(timer); hideTip(); });
 map.on('click', e => { clearTimeout(timer); showTip(e); });
-map.on('moveend', () => { const h = '#y=' + S.y + '&v=' + map.getCenter().lat.toFixed(2) + ',' + map.getCenter().lng.toFixed(2) + ',' + map.getZoom(); history.replaceState(null, '', h); });
+function hashNow() { const c = map.getCenter(); history.replaceState(null, '', '#y=' + S.y + '&c=' + c.lat.toFixed(2) + ',' + c.lng.toFixed(2) + '&z=' + map.getZoom()); }
+map.on('moveend', hashNow);
 
 // ---------------------------------------------------------------- controls
 let deb = null;
@@ -163,14 +166,26 @@ function setYear(y, instant) {
 $('year').addEventListener('change', () => setYear(parseFloat($('year').value), true));
 $('slider').addEventListener('input', () => setYear(parseFloat($('slider').value)));
 for (const [id, d] of [['m10', -10], ['m1', -1], ['p1', 1], ['p10', 10]]) $(id).addEventListener('click', () => setYear(S.y + d, true));
-for (const id of ['oPol', 'oRegion', 'oArmy', 'oCity']) $(id).addEventListener('change', () => show(S.y));
+for (const id of ['oPol', 'oRegion', 'oArmy', 'oCity']) $(id).addEventListener('change', () => { plausible('QL Layer', { props: { layer: id, on: String($(id).checked) } }); show(S.y); });
 addEventListener('keydown', e => { if (e.target.tagName === 'INPUT' && e.target.type === 'number') return;
   if (e.key === 'ArrowLeft') setYear(S.y - (e.shiftKey ? 10 : 1), true); if (e.key === 'ArrowRight') setYear(S.y + (e.shiftKey ? 10 : 1), true); });
 
+$('jump').addEventListener('click', () => {
+  const b = map.getBounds(), c = map.getCenter(), span = Math.max(0.01, b.getEast() - b.getWest()), z = Math.max(0, Math.round(360 / span - 1));
+  plausible('QL Jump to MAPPER', { props: { year: String(S.y) } });
+  location.href = '../mapper/mapper.html?year=' + S.y + '&lon=' + c.lng.toFixed(2) + '&lat=' + c.lat.toFixed(2) + '&zoom=' + z;
+});
+let evT = null; function evYear() { clearTimeout(evT); evT = setTimeout(() => plausible('QL Year', { props: { year: String(Math.round(S.y)), zoom: String(Math.round(map.getZoom())) } }), 2500); }
 fetch(DATA + 'index.json').then(r => r.json()).then(ix => {
   S.index = ix;
-  const m = /y=(-?[\d.]+)/.exec(location.hash); const v = /v=(-?[\d.]+),(-?[\d.]+),(\d+)/.exec(location.hash);
-  if (v) map.setView([+v[1], +v[2]], +v[3]);
+  const h = location.hash, m = /y=(-?[\d.]+)/.exec(h), c = /c=(-?[\d.]+),(-?[\d.]+)/.exec(h);
+  const z = /[&#]z=([\d.]+)/.exec(h), w = /[&#]w=([\d.]+)/.exec(h);
+  if (c) {
+    let zoom = 5;
+    if (w) zoom = Math.max(2, Math.min(12, Math.log2(map.getSize().x * 360 / (256 * parseFloat(w[1])))));
+    else if (z) zoom = parseFloat(z[1]);
+    map.setView([+c[1], +c[2]], zoom);
+  }
   setYear(m ? parseFloat(m[1]) : -235, true);
 }).catch(e => { $('status').textContent = 'Could not load data: ' + e; });
 </script>
