@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Quick-Look Maps – History Maps</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>
+  html, body { height: 100%; margin: 0; font: 13px/1.35 system-ui, Segoe UI, Arial, sans-serif; }
+  #map { position: absolute; inset: 0; background: #cfe3ee; }
+  #panel { position: absolute; z-index: 1000; top: 10px; right: 10px; width: 270px; background: rgba(255,255,255,.95); border-radius: 8px;
+           box-shadow: 0 1px 6px rgba(0,0,0,.35); padding: 10px 12px; }
+  #panel h1 { font-size: 14px; margin: 0 0 6px; }
+  #yearrow { display: flex; gap: 4px; align-items: center; }
+  #year { width: 90px; font-size: 18px; padding: 2px 4px; text-align: right; }
+  #era { font-size: 15px; font-weight: 600; min-width: 34px; }
+  button { font-size: 14px; padding: 2px 8px; cursor: pointer; }
+  #slider { width: 100%; margin: 8px 0 4px; }
+  .opts label { display: block; }
+  #status { color: #555; margin-top: 6px; font-size: 12px; min-height: 16px; }
+  #tip { position: absolute; z-index: 1100; display: none; pointer-events: none; max-width: 340px; background: rgba(255,255,255,.97);
+         border: 1px solid #888; border-radius: 6px; padding: 6px 8px; box-shadow: 0 1px 5px rgba(0,0,0,.35); }
+  #tip .row { margin: 2px 0; } #tip .sw { display: inline-block; width: 10px; height: 10px; margin-right: 5px; border: 1px solid #555; vertical-align: -1px; }
+  #tip .d { color: #555; font-size: 12px; }
+  #foot { margin-top: 6px; font-size: 11px; color: #666; }
+  #foot a { color: #246; }
+</style>
+</head>
+<body>
+<div id="map"></div>
+<div id="tip"></div>
+<div id="panel">
+  <h1>Quick-Look Maps</h1>
+  <div id="yearrow">
+    <button id="m10" title="back 10 years">&laquo;</button><button id="m1" title="back 1 year">&lsaquo;</button>
+    <input id="year" type="number" step="any" value="-235"><span id="era">BC</span>
+    <button id="p1" title="forward 1 year">&rsaquo;</button><button id="p10" title="forward 10 years">&raquo;</button>
+  </div>
+  <input id="slider" type="range" min="-2500" max="1500" step="1" value="-235">
+  <div class="opts">
+    <label><input type="checkbox" id="oPol" checked> Polities and tribal areas</label>
+    <label><input type="checkbox" id="oRegion" checked> Faint outlines of tribal regions</label>
+    <label><input type="checkbox" id="oArmy" checked> Armies and fleets</label>
+    <label><input type="checkbox" id="oCity" checked> Cities</label>
+  </div>
+  <div id="status">Loading…</div>
+  <div id="foot">Hover for a moment over the map to see every area at that spot. Years: negative = BC; decimals work (-235.5 = mid-year).
+    Simplified for speed – <a href="https://mapper.historymaps.org/mapper/mapper" target="_blank">full MAPPER</a> has the detail.</div>
+</div>
+<script>
+const DATA = 'data/';
+const S = { index: null, cache: new Map(), y: -235, rows: [], drawn: [], group: null, token: 0 };
+const map = L.map('map', { preferCanvas: true, zoomControl: true, worldCopyJump: false }).setView([38, 22], 5);
+const relief = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Shaded_Relief/MapServer/tile/{z}/{y}/{x}', { maxZoom: 12, attribution: 'Relief: Esri, USGS, NOAA' }).addTo(map);
+const plain = L.tileLayer('data:image/gif;base64,R0lGODlhAQABAIAAAM/j7gAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==', { maxZoom: 12 });
+L.control.layers({ 'Shaded relief': relief, 'Plain': plain }, null, { position: 'bottomleft' }).addTo(map);
+const canvas = L.canvas({ padding: 0.3 });
+const $ = id => document.getElementById(id);
+
+// ---------------------------------------------------------------- data
+function bucketFor(y) {
+  const bs = S.index.buckets; let best = bs[bs.length - 1];
+  for (const b of bs) if (y >= b.a && y < b.b) { best = b; break; }
+  return best;
+}
+async function loadBucket(b) {
+  if (S.cache.has(b.f)) return S.cache.get(b.f);
+  const p = fetch(DATA + b.f).then(r => r.json()).then(j => j.rows.map(prep));
+  S.cache.set(b.f, p); return p;
+}
+function bbox(g) {
+  let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+  (function walk(c) { if (typeof c[0] === 'number') { if (c[0] < x0) x0 = c[0]; if (c[0] > x1) x1 = c[0]; if (c[1] < y0) y0 = c[1]; if (c[1] > y1) y1 = c[1]; } else c.forEach(walk); })(g.coordinates);
+  return [x0, y0, x1, y1];
+}
+function prep(r) {
+  const o = { id: r[0], name: r[1], type: r[2], from: r[3], to: r[4], color: r[5], parent: r[6], pale: r[7] === 1, g: r[8] };
+  o.bb = bbox(o.g); o.size = (o.bb[2] - o.bb[0]) * (o.bb[3] - o.bb[1]); return o;
+}
+
+// ---------------------------------------------------------------- drawing
+function yearText(y) { return y < 0 ? 'BC' : 'AD'; }
+function order(r) { return r.pale ? 0 : r.type === 'P' ? 1 : r.type === 'T' ? 2 : r.type === 'X' ? 3 : 4; }
+async function show(y) {
+  const token = ++S.token; S.y = y;
+  $('era').textContent = yearText(y); $('status').textContent = 'Loading…';
+  const rows = await loadBucket(bucketFor(y));
+  if (token !== S.token) return;
+  const want = { P: $('oPol').checked, T: $('oPol').checked, X: $('oArmy').checked, C: $('oCity').checked };
+  let act = rows.filter(r => r.from <= y && y <= r.to && want[r.type] && !(r.pale && !$('oRegion').checked));
+  const parents = new Set(rows.filter(r => r.from <= y && y <= r.to && r.parent).map(r => r.parent));
+  act = act.filter(r => !((r.type === 'P' || r.type === 'T') && !r.color && parents.has(r.name)));   // a parent made of coloured parts: draw only the parts
+  act.sort((a, b) => order(a) - order(b) || b.size - a.size);
+  if (S.group) S.group.remove();
+  const grp = L.layerGroup();
+  for (const r of act) {
+    const col = r.color || '#999999'; let opt;
+    if (r.type === 'C') opt = { radius: 3, color: '#222', weight: 1, fillColor: '#fff', fillOpacity: 1 };
+    else if (r.pale) opt = { color: '#8a8a8a', weight: 1, dashArray: '5 5', fillColor: col, fillOpacity: 0.08 };
+    else if (r.type === 'X') opt = { color: '#222', weight: 1, fillColor: col, fillOpacity: 0.8 };
+    else if (r.type === 'T') opt = { color: '#555', weight: 0.7, fillColor: col, fillOpacity: 0.6 };
+    else opt = { color: '#333', weight: 0.6, opacity: 0.55, fillColor: col, fillOpacity: 0.55 };
+    L.geoJSON({ type: 'Feature', geometry: r.g, properties: {} }, { renderer: canvas, interactive: false, style: () => opt,
+      pointToLayer: (f, ll) => L.circleMarker(ll, r.type === 'C' ? opt : { radius: 7, color: '#555', weight: 1, fillColor: col, fillOpacity: 0.6, renderer: canvas }) }).addTo(grp);
+  }
+  grp.addTo(map); S.group = grp; S.drawn = act.slice().reverse();      // topmost first for the tooltip
+  $('status').textContent = act.length + ' areas shown';
+  const h = '#y=' + y + '&v=' + map.getCenter().lat.toFixed(2) + ',' + map.getCenter().lng.toFixed(2) + ',' + map.getZoom();
+  history.replaceState(null, '', h);
+}
+
+// ---------------------------------------------------------------- hover tooltip (all areas under the pointer)
+function inRing(x, y, ring) {
+  let ins = false;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const xi = ring[i][0], yi = ring[i][1], xj = ring[j][0], yj = ring[j][1];
+    if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) ins = !ins;
+  }
+  return ins;
+}
+function inPoly(x, y, poly) { if (!inRing(x, y, poly[0])) return false; for (let k = 1; k < poly.length; k++) if (inRing(x, y, poly[k])) return false; return true; }
+function hits(ll, pt) {
+  const out = [];
+  for (const r of S.drawn) {
+    const [x0, y0, x1, y1] = r.bb, g = r.g;
+    if (g.type === 'Polygon' || g.type === 'MultiPolygon') {
+      if (ll.lng < x0 || ll.lng > x1 || ll.lat < y0 || ll.lat > y1) continue;
+      const polys = g.type === 'Polygon' ? [g.coordinates] : g.coordinates;
+      if (polys.some(p => inPoly(ll.lng, ll.lat, p))) out.push(r);
+    } else {
+      const ps = g.type === 'Point' ? [g.coordinates] : g.coordinates;
+      if (ps.some(c => map.latLngToContainerPoint([c[1], c[0]]).distanceTo(pt) < 9)) out.push(r);
+    }
+  }
+  return out;
+}
+function fmt(y) { return y <= -9000 ? 'earliest' : y >= 9000 ? 'ongoing' : (y < 0 ? Math.abs(y) + ' BC' : 'AD ' + y); }
+let timer = null; const tip = $('tip');
+function hideTip() { tip.style.display = 'none'; }
+function showTip(e) {
+  const hs = hits(e.latlng, e.containerPoint); if (!hs.length) return hideTip();
+  tip.innerHTML = hs.slice(0, 10).map(r => '<div class="row"><span class="sw" style="background:' + (r.color || '#999') + '"></span><b>' + r.name.replace(/</g, '&lt;') + '</b>' +
+    (r.type === 'X' ? ' (army/fleet)' : r.type === 'C' ? ' (city)' : r.pale ? ' (tribal region)' : r.type === 'T' ? ' (tribal area)' : '') +
+    '<div class="d">' + fmt(r.from) + ' – ' + fmt(r.to) + (r.parent ? ' · part of ' + r.parent.replace(/</g, '&lt;') : '') + '</div></div>').join('') + (hs.length > 10 ? '<div class="d">+' + (hs.length - 10) + ' more</div>' : '');
+  tip.style.display = 'block';
+  const W = innerWidth, H = innerHeight; let x = e.containerPoint.x + 14, y = e.containerPoint.y + 14;
+  if (x + 350 > W) x = e.containerPoint.x - 350; if (y + tip.offsetHeight > H) y = Math.max(5, H - tip.offsetHeight - 5);
+  tip.style.left = Math.max(5, x) + 'px'; tip.style.top = y + 'px';
+}
+map.on('mousemove', e => { hideTip(); clearTimeout(timer); timer = setTimeout(() => showTip(e), 350); });
+map.on('mouseout movestart zoomstart', () => { clearTimeout(timer); hideTip(); });
+map.on('click', e => { clearTimeout(timer); showTip(e); });
+map.on('moveend', () => { const h = '#y=' + S.y + '&v=' + map.getCenter().lat.toFixed(2) + ',' + map.getCenter().lng.toFixed(2) + ',' + map.getZoom(); history.replaceState(null, '', h); });
+
+// ---------------------------------------------------------------- controls
+let deb = null;
+function setYear(y, instant) {
+  if (!isFinite(y)) return; y = Math.round(y * 100) / 100;
+  $('year').value = y; $('slider').value = Math.max(-2500, Math.min(1500, Math.round(y)));
+  clearTimeout(deb); deb = setTimeout(() => show(y), instant ? 0 : 120);
+}
+$('year').addEventListener('change', () => setYear(parseFloat($('year').value), true));
+$('slider').addEventListener('input', () => setYear(parseFloat($('slider').value)));
+for (const [id, d] of [['m10', -10], ['m1', -1], ['p1', 1], ['p10', 10]]) $(id).addEventListener('click', () => setYear(S.y + d, true));
+for (const id of ['oPol', 'oRegion', 'oArmy', 'oCity']) $(id).addEventListener('change', () => show(S.y));
+addEventListener('keydown', e => { if (e.target.tagName === 'INPUT' && e.target.type === 'number') return;
+  if (e.key === 'ArrowLeft') setYear(S.y - (e.shiftKey ? 10 : 1), true); if (e.key === 'ArrowRight') setYear(S.y + (e.shiftKey ? 10 : 1), true); });
+
+fetch(DATA + 'index.json').then(r => r.json()).then(ix => {
+  S.index = ix;
+  const m = /y=(-?[\d.]+)/.exec(location.hash); const v = /v=(-?[\d.]+),(-?[\d.]+),(\d+)/.exec(location.hash);
+  if (v) map.setView([+v[1], +v[2]], +v[3]);
+  setYear(m ? parseFloat(m[1]) : -235, true);
+}).catch(e => { $('status').textContent = 'Could not load data: ' + e; });
+</script>
+</body>
+</html>
