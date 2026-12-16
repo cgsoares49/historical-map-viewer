@@ -83,6 +83,7 @@ Arctic Peoples                            1
 Ardiaei                                   3
 Argaric Culture                           1
 Argos                                    11
+Armenia Minor                             1
 Aryan People                             36
 Arzawa                                   89
 Asinia                                    1
@@ -438,6 +439,7 @@ Kingdom of Adanaya                        3
 Kingdom of Akshak                        11
 Kingdom of Alakhtum                       2
 Kingdom of Andarig                        3
+Kingdom of Antiochus Hierax               6
 Kingdom of Argos                         21
 Kingdom of Armenia                        3
 Kingdom of Arrapha                        3
@@ -757,6 +759,7 @@ Red Di                                   15
 Ren                                       1
 Revolt                                  191
 Revolt of Antigonus                       1
+Revolt of Antiochus Hierax                8
 Revolt of Antipater                       2
 Revolt of Ariobarzanes                    3
 Revolt of Artabazus                       5
