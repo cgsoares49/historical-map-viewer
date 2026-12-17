@@ -25,7 +25,7 @@ REFS_JSON   = os.path.join(SCRIPT_DIR, 'refs.json')
 REPORT_CSV  = os.path.join(SCRIPT_DIR, 'whe_api_audit.csv')
 OLD_AUDIT   = os.path.join(SCRIPT_DIR, 'whe_link_audit.csv')
 
-API_KEY       = 'ffd4a9fd6b4592c749b1862868cbe51acb40d8b3'
+API_KEY       = os.environ.get('WHE_API_KEY') or open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'whe_api_key.txt'), encoding='utf-8').read().strip()  # key lives in gitignored whe_api_key.txt
 MIN_QUALITY   = 70
 THREADS       = 2
 TIMEOUT       = 15

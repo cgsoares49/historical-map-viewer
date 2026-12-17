@@ -65,3 +65,6 @@ mapper/exports/jim_bennett_*.zip
 mapper/exports/jim_bennett_*/
 mapper/exports/*_quicklook_*.html
 mapper/exports/regen_run_log*.tsv
+
+# WHE API key (never commit)
+mapper/whe_api_key.txt
