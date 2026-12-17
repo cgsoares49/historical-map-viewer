@@ -51,7 +51,12 @@
     <button id="p1" title="forward 1 year">&rsaquo;</button><button id="p10" title="forward 10 years">&raquo;</button>
   </div>
   <div id="more">
-  <input id="slider" type="range" min="-2500" max="2024" step="1" value="-235">
+  <input id="slider" type="range" min="-3400" max="2024" step="1" value="-235">
+  <div id="srcbox" class="opts" style="margin-top:6px"><b>Data source</b>
+    <label><input type="radio" name="src" value="m" checked> MAPPER (detailed)</label>
+    <label><input type="radio" name="src" value="c"> Cliopatria (Seshat)</label>
+    <div id="srcnote" class="d"></div>
+  </div>
   <div class="opts">
     <label><input type="checkbox" id="oTribal"> Tribal dots</label>
     <label><input type="checkbox" id="oRegion"> Faint outlines of tribal regions</label>
@@ -62,12 +67,12 @@
   <div id="status">Loading…</div>
   <div id="foot">Hover for a moment over the map to see every area at that spot. Decimals work (235.5 BCE = mid-year).
     Simplified for speed – <a href="https://mapper.historymaps.org/mapper/mapper" target="_blank">full MAPPER</a> has the detail. Click a spot to keep its box open (links are clickable).
-    <br><b>Credit:</b> later years use <a href="https://doi.org/10.5281/zenodo.24518977" target="_blank" rel="noopener">Cliopatria v0.2.2</a> (Seshat Global History Databank; Chalstrey &amp; Bennett), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>; shapes simplified and merged here, colors assigned by us.</div>
+    <br><b>Credit:</b> years outside MAPPER's range (and, on request, any year it covers) use <a href="https://doi.org/10.5281/zenodo.24518977" target="_blank" rel="noopener">Cliopatria v0.2.2</a> (Seshat Global History Databank; Chalstrey &amp; Bennett), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>; shapes simplified and merged here, colors assigned by us.</div>
   </div>
 </div>
 <script>
 const DATA = 'data/';
-const S = { end: null, index: null, cache: new Map(), y: -235, rows: [], drawn: [], group: null, token: 0 };
+const S = { pref: 'm', end: null, start: null, index: null, cache: new Map(), y: -235, rows: [], drawn: [], group: null, token: 0 };
 const map = L.map('map', { preferCanvas: true, zoomControl: true, worldCopyJump: false, zoomSnap: 0.25 }).setView([38, 22], 5);
 const relief = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Shaded_Relief/MapServer/tile/{z}/{y}/{x}', { maxZoom: 12, attribution: 'Relief: Esri, USGS, NOAA' }).addTo(map);
 const plain = L.tileLayer('data:image/gif;base64,R0lGODlhAQABAIAAAM/j7gAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==', { maxZoom: 12 });
@@ -102,10 +107,16 @@ function order(r) { return r.pale ? 0 : r.type === 'P' ? 1 : r.type === 'T' ? 2 
 async function show(y) {
   const token = ++S.token; S.y = y;
   $('era').value = y < 0 ? '-1' : '1'; $('status').textContent = 'Loading…';
-  const rows = await loadBucket(bucketFor(y));
+  const all = await loadBucket(bucketFor(y));
   if (token !== S.token) return;
-  const afterEnd = S.end !== null && y > S.end;   // the city list only covers MAPPER's years
-  const want = { P: true, T: $('oTribal').checked, X: $('oArmy').checked, C: $('oCity').checked && !afterEnd };
+  const both = S.end !== null && S.start !== null && y >= S.start && y <= S.end;     // years where MAPPER and Cliopatria overlap
+  if (both) document.querySelector('input[name=src][value=' + S.pref + ']').checked = true; else document.querySelector('input[name=src][value=c]').checked = true;
+  const useCl = !both || S.pref === 'c';   // outside MAPPER's years only Cliopatria exists
+  const rows = all.filter(r => r.cl === useCl);
+  document.querySelectorAll('input[name=src]').forEach(i => { i.disabled = !both; });
+  $('srcnote').textContent = both ? (useCl ? 'Showing Cliopatria: MAPPER-only layers (tribal dots, armies, cities) are hidden.' : '') : (useCl ? 'Only Cliopatria covers this year.' : '');
+  const afterEnd = useCl;   // armies, cities and tribal dots exist only in MAPPER data
+  const want = { P: true, T: $('oTribal').checked && !useCl, X: $('oArmy').checked && !useCl, C: $('oCity').checked && !afterEnd };
   let act = rows.filter(r => r.from <= y && y <= r.to && want[r.type] && !(r.pale && !$('oRegion').checked));
   const parents = new Set(rows.filter(r => r.from <= y && y <= r.to && r.parent).map(r => r.parent));
   act = act.filter(r => !((r.type === 'P' || r.type === 'T') && !r.color && parents.has(r.name)));   // a parent made of coloured parts: draw only the parts
@@ -123,9 +134,9 @@ async function show(y) {
       pointToLayer: (f, ll) => L.circleMarker(ll, r.type === 'C' ? Object.assign({ interactive: false }, opt) : { radius: 7, color: '#555', weight: 1, fillColor: col, fillOpacity: 0.6, renderer: canvas, interactive: false }) }).addTo(grp);
   }
   grp.addTo(map); S.group = grp; S.drawn = act.slice().reverse();      // topmost first for the tooltip
-  const beyond = S.end !== null && y > S.end;
-  $('jump').disabled = beyond; $('jump').title = beyond ? 'MAPPER content currently ends at ' + fmt(S.end) : 'Open this date and view in the full MAPPER atlas';
-  $('status').textContent = act.length + ' areas shown' + (beyond ? ' \u00b7 after ' + fmt(S.end) + ' the shapes come from Cliopatria (see credit below); MAPPER does not cover these years yet' : ''); evYear();
+  const noMapper = !both;
+  $('jump').disabled = noMapper; $('jump').title = noMapper ? 'MAPPER covers ' + fmt(S.start) + ' to ' + fmt(S.end) : 'Open this date and view in the full MAPPER atlas';
+  $('status').textContent = act.length + ' areas shown' + (!both ? ' \u00b7 MAPPER covers ' + fmt(S.start) + ' to ' + fmt(S.end) + '; other years come from Cliopatria (see credit below)' : useCl ? ' \u00b7 Cliopatria data' : ''); evYear();
   hashNow();
 }
 
@@ -184,7 +195,7 @@ map.on('mousemove', e => { if (pinned) return; clearTimeout(timer); clearTimeout
 map.on('mouseout', () => { clearTimeout(timer); if (!pinned && tip.style.display === 'block') hideT = setTimeout(hideTip, 400); });
 map.on('movestart zoomstart', () => { clearTimeout(timer); hideTip(); });
 map.on('click', e => { clearTimeout(timer); showTip(e); if (tip.style.display === 'block') pinned = true; });
-function hashNow() { const c = map.getCenter(); history.replaceState(null, '', '#y=' + S.y + '&c=' + c.lat.toFixed(2) + ',' + c.lng.toFixed(2) + '&z=' + map.getZoom()); }
+function hashNow() { const c = map.getCenter(); history.replaceState(null, '', '#y=' + S.y + '&c=' + c.lat.toFixed(2) + ',' + c.lng.toFixed(2) + '&z=' + map.getZoom() + (S.pref === 'c' ? '&s=c' : '')); }
 map.on('moveend', hashNow);
 
 // ---------------------------------------------------------------- controls
@@ -193,13 +204,14 @@ if (innerWidth <= 700) $('panel').classList.add('collapsed');
 let deb = null;
 function setYear(y, instant) {
   if (!isFinite(y)) return; y = Math.round(y * 100) / 100;
-  $('year').value = parseFloat(Math.abs(y).toFixed(3)); $('slider').value = Math.max(-2500, Math.min(+$('slider').max, Math.round(y)));
+  $('year').value = parseFloat(Math.abs(y).toFixed(3)); $('slider').value = Math.max(-3400, Math.min(+$('slider').max, Math.round(y)));
   clearTimeout(deb); deb = setTimeout(() => show(y), instant ? 0 : 120);
 }
 $('year').addEventListener('change', () => setYear(Math.abs(parseFloat($('year').value)) * +$('era').value, true));
 $('era').addEventListener('change', () => setYear(Math.abs(parseFloat($('year').value)) * +$('era').value, true));
 $('slider').addEventListener('input', () => setYear(parseFloat($('slider').value)));
 for (const [id, d] of [['m10', -10], ['m1', -1], ['p1', 1], ['p10', 10]]) $(id).addEventListener('click', () => setYear(S.y + d, true));
+document.querySelectorAll('input[name=src]').forEach(i => i.addEventListener('change', () => { S.pref = i.value; plausible('QL Source', { props: { source: i.value === 'c' ? 'Cliopatria' : 'MAPPER' } }); show(S.y); }));
 for (const id of ['oTribal', 'oRegion', 'oArmy', 'oCity']) $(id).addEventListener('change', () => { plausible('QL Layer', { props: { layer: id, on: String($(id).checked) } }); show(S.y); });
 addEventListener('keydown', e => { if (e.target.tagName === 'INPUT' && e.target.type === 'number') return;
   if (e.key === 'ArrowLeft') setYear(S.y - (e.shiftKey ? 10 : 1), true); if (e.key === 'ArrowRight') setYear(S.y + (e.shiftKey ? 10 : 1), true); });
@@ -212,7 +224,8 @@ $('jump').addEventListener('click', () => {
 let evT = null; function evYear() { clearTimeout(evT); evT = setTimeout(() => plausible('QL Year', { props: { year: String(Math.round(S.y)), zoom: String(Math.round(map.getZoom())) } }), 2500); }
 fetch('../mapper/version.json').then(r => r.json()).then(v => { if (v.contentEnd != null) { S.end = v.contentEnd; if (S.index) show(S.y); } }).catch(() => {});
 fetch(DATA + 'index.json').then(r => r.json()).then(ix => {
-  S.index = ix;
+  S.index = ix; S.start = ix.mapperStart; if (S.end === null) S.end = ix.mapperEnd;
+  if (/[&#]s=c/.test(location.hash)) S.pref = 'c';
   const h = location.hash, m = /y=(-?[\d.]+)/.exec(h), c = /c=(-?[\d.]+),(-?[\d.]+)/.exec(h);
   const z = /[&#]z=([\d.]+)/.exec(h), w = /[&#]w=([\d.]+)/.exec(h);
   if (c) {

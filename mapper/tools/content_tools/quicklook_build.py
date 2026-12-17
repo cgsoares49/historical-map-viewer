@@ -79,8 +79,7 @@ if a.cliopatria and os.path.exists(a.cliopatria):
             if p["Type"] != "POLITY" or not g: continue
             fy, ty = p["FromYear"], p["ToYear"]                       # Cliopatria year Y (negative = BCE) = our interval [Y-0.9, Y] for BCE
             f2 = fy - 0.9 if fy < 0 else float(fy); t2 = float(ty) if ty < 0 else ty + 0.99
-            if t2 <= a.content_end or f2 > a.to_year or t2 < a.from_year: continue
-            f2 = max(f2, a.content_end + 0.001)
+            if f2 > a.to_year or t2 < a.from_year: continue   # all years: the viewer decides per year whether MAPPER or Cliopatria is shown
             sg = shapely.simplify(shape(g), a.tol, preserve_topology=True)
             if sg.is_empty: continue
             gg = mapping(sg); gg = {"type": gg["type"], "coordinates": rnd(gg["coordinates"])}
@@ -114,5 +113,6 @@ for i, (s, e, mem) in enumerate(buckets, 1):
     fn = "b%04d.json" % i
     open(os.path.join(a.out, fn), "w", encoding="utf-8").write(json.dumps({"rows": mem}, separators=(",", ":")))
     idx.append({"a": s, "b": e, "f": fn, "n": len(mem), "mb": round(os.path.getsize(os.path.join(a.out, fn)) / 1e6, 2)})
-json.dump({"buckets": idx, "min": lo, "max": hi, "built": time.strftime("%Y-%m-%d")}, open(os.path.join(a.out, "index.json"), "w"))
+mstart = min(r[3] for r, _ in rows if r[0] < 10000000 and r[3] > -9000)
+json.dump({"buckets": idx, "min": lo, "max": hi, "mapperStart": mstart, "mapperEnd": a.content_end, "built": time.strftime("%Y-%m-%d")}, open(os.path.join(a.out, "index.json"), "w"))
 print(len(idx), "buckets; total", round(sum(b["mb"] for b in idx), 1), "MB; largest", max(b["mb"] for b in idx), "MB; years", lo, "..", hi)
