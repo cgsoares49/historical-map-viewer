@@ -120,7 +120,7 @@ async function show(y) {
     else if (r.type === 'T') opt = { color: '#555', weight: 0.7, fillColor: col, fillOpacity: 0.6 };
     else opt = { color: '#333', weight: 0.6, opacity: 0.55, fillColor: col, fillOpacity: 0.55 };
     L.geoJSON({ type: 'Feature', geometry: r.g, properties: {} }, { renderer: canvas, interactive: false, style: () => opt,
-      pointToLayer: (f, ll) => L.circleMarker(ll, r.type === 'C' ? opt : { radius: 7, color: '#555', weight: 1, fillColor: col, fillOpacity: 0.6, renderer: canvas }) }).addTo(grp);
+      pointToLayer: (f, ll) => L.circleMarker(ll, r.type === 'C' ? Object.assign({ interactive: false }, opt) : { radius: 7, color: '#555', weight: 1, fillColor: col, fillOpacity: 0.6, renderer: canvas, interactive: false }) }).addTo(grp);
   }
   grp.addTo(map); S.group = grp; S.drawn = act.slice().reverse();      // topmost first for the tooltip
   const beyond = S.end !== null && y > S.end;
@@ -157,6 +157,13 @@ function hits(ll, pt) {
 function fmt(y) { return y <= -9000 ? 'earliest' : y >= 9000 ? 'ongoing' : (y < 0 ? Math.abs(y) + ' BCE' : y + ' CE'); }
 function fmtc(y) { return y < 0 ? Math.round(-y) + ' BCE' : Math.floor(y) + ' CE'; }
 let timer = null; const tip = $('tip');
+let REFS = {}; fetch(DATA + 'refs.json').then(r => r.json()).then(j => { REFS = j; }).catch(() => {});
+function refLinks(r) {
+  const x = REFS[r.name.toLowerCase()] || ['', '']; let o = '';
+  if (x[0]) o += ' · <a href="' + x[0] + '" target="_blank" rel="noopener">World History Encyclopedia</a>';
+  if (!r.wiki && x[1]) o += ' · <a href="' + x[1] + '" target="_blank" rel="noopener">Wikipedia</a>';
+  return o;
+}
 let pinned = false;
 let hideT = null;
 function hideTip() { tip.style.display = 'none'; pinned = false; clearTimeout(hideT); }
@@ -167,13 +174,13 @@ function showTip(e) {
   const hs = hits(e.latlng, e.containerPoint); if (!hs.length) return hideTip();
   tip.innerHTML = hs.slice(0, 10).map(r => '<div class="row"><span class="sw" style="background:' + (r.color || '#999') + '"></span><b>' + r.name.replace(/</g, '&lt;') + '</b>' +
     (r.type === 'X' ? ' (army/fleet)' : r.type === 'C' ? ' (city)' : r.pale ? ' (tribal region)' : r.type === 'T' ? ' (tribal area)' : '') +
-    '<div class="d">' + (r.cl ? fmtc : fmt)(r.from) + ' – ' + (r.cl ? fmtc : fmt)(r.to) + (r.parent ? ' · part of ' + r.parent.replace(/</g, '&lt;') : '') + (r.wiki ? ' · <a href="https://en.wikipedia.org/wiki/' + encodeURIComponent(r.wiki.replace(/ /g, '_')).replace(/%2F/g, '/') + '" target="_blank" rel="noopener">Wikipedia</a>' : '') + (r.cl ? ' · Cliopatria' : '') + '</div></div>').join('') + (hs.length > 10 ? '<div class="d">+' + (hs.length - 10) + ' more</div>' : '');
+    '<div class="d">' + (r.cl ? fmtc : fmt)(r.from) + ' – ' + (r.cl ? fmtc : fmt)(r.to) + (r.parent ? ' · part of ' + r.parent.replace(/</g, '&lt;') : '') + (r.wiki ? ' · <a href="https://en.wikipedia.org/wiki/' + encodeURIComponent(r.wiki.replace(/ /g, '_')).replace(/%2F/g, '/') + '" target="_blank" rel="noopener">Wikipedia</a>' : '') + refLinks(r) + (r.cl ? ' · Cliopatria' : '') + '</div></div>').join('') + (hs.length > 10 ? '<div class="d">+' + (hs.length - 10) + ' more</div>' : '');
   tip.style.display = 'block'; plausible('QL Hover', { props: { name: hs[0].name.slice(0, 60) } });
   const W = innerWidth, H = innerHeight, tw = tip.offsetWidth; let x = e.containerPoint.x + 14, y = e.containerPoint.y + 14;
   if (x + tw > W - 5) x = Math.max(5, e.containerPoint.x - tw - 14); if (y + tip.offsetHeight > H) y = Math.max(5, H - tip.offsetHeight - 5);
   tip.style.left = Math.max(5, x) + 'px'; tip.style.top = y + 'px';
 }
-map.on('mousemove', e => { if (pinned) return; clearTimeout(timer); clearTimeout(hideT); if (tip.style.display === 'block') hideT = setTimeout(hideTip, 400); timer = setTimeout(() => showTip(e), 350); });
+map.on('mousemove', e => { if (pinned) return; clearTimeout(timer); clearTimeout(hideT); if (tip.style.display === 'block') hideT = setTimeout(hideTip, 400); timer = setTimeout(() => showTip(e), 150); });
 map.on('mouseout', () => { clearTimeout(timer); if (!pinned && tip.style.display === 'block') hideT = setTimeout(hideTip, 400); });
 map.on('movestart zoomstart', () => { clearTimeout(timer); hideTip(); });
 map.on('click', e => { clearTimeout(timer); showTip(e); if (tip.style.display === 'block') pinned = true; });
