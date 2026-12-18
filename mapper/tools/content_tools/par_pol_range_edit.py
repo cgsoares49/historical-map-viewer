@@ -43,7 +43,7 @@ def locate_par(lines):
         nrefs = float(L[p]); p += 1
         if nrefs < 0: p += 1
         else: p += int(nrefs)
-        assert entry not in out, "duplicate entry label %d" % entry
+        if entry in out: out[entry]["dup"] = True; continue   # duplicate label in the file (pre-existing, e.g. 125/350 #39): keep the first, refuse to edit it
         out[entry] = dict(start=start, nr_line=nr_line, ranges=ranges, atype=atype, end=idx[p-1])
     return out
 
@@ -52,7 +52,7 @@ def _fmt_range(a, b):  # matches the common "-550.5   ,   -240.5" style
 
 def par_set_ranges(lines, entry, new_ranges):
     """Replace the date-range block of PAR entry label `entry`. new_ranges = [(from,to,name,color),...]"""
-    loc = locate_par(lines)[entry]; old = loc["ranges"]
+    loc = locate_par(lines)[entry]; old = loc["ranges"]; assert not loc.get("dup"), "duplicate entry label %d: refusing to edit" % entry
     keep = {(r[0], r[1], r[2], r[3]): r[4] for r in old}
     new_block = []
     for (a, b, name, col) in new_ranges:
