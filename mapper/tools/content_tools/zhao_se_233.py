@@ -182,7 +182,7 @@ if __name__ == '__main__':
     # parents barely touched by the lobe stay whole Zhao (no slivers): cut them out of LOBE, drop them from the carve list
     for key, P in list(parentsP.items()):
         fr = P.intersection(LOBE).area / P.area
-        if fr < 0.08 and key[2] != 460:        # 460 carries the west half of the Yi'an patch (across the 115 tile edge)
+        if fr < 0.08:
             LOBE = LOBE.difference(P.buffer(0.003)); TILES[key[:2]] = tuple(e for e in TILES[key[:2]] if e != key[2]); print('leave whole', key, 'frac %.3f' % fr)
     LOBE = unary_union([q for q in getattr(LOBE, 'geoms', [LOBE]) if q.area*9800 > 150])
     before, after = make_owner(owners_before(), parentsP)

@@ -14,7 +14,7 @@ def shapes(simplify=0.012, force=False):
         k = np.array(Image.fromarray((k*255).astype('uint8')).filter(ImageFilter.MaxFilter(7)).filter(ImageFilter.MinFilter(7))) > 0; k[:, :780] = False; return H.clean(k)
     Z234 = H.to_poly(cm('234'), A, t); Z233 = H.to_poly(cm('233'), A, t)
     d = Z234.difference(Z233.buffer(0.0)); win = box(114.3, 35.8, 116.8, 38.7)
-    parts = [q for q in getattr(d.intersection(win), 'geoms', [d.intersection(win)]) if q.geom_type == 'Polygon' and q.area*9800 > 800]
+    parts = [q for q in getattr(d.intersection(win), 'geoms', [d.intersection(win)]) if q.geom_type == 'Polygon' and q.area*9800 > 800 and q.bounds[1] < 37.9]   # Yi'an patch (38.0-38.5N) dropped: disconnected island, on no reference map
     g = unary_union(parts).buffer(0.06).buffer(-0.12).buffer(0.06)                  # drop stair-step noise
     g = unary_union([q for q in getattr(g, 'geoms', [g]) if q.area*9800 > 800]).buffer(0.01)
     big = g.union(box(116.3, 35.8, 117.9, 37.6).intersection(g.buffer(1.0)))   # east edge: reach MAPPER's Zhao/Qi border below the 233 line
