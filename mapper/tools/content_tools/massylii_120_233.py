@@ -11,9 +11,4 @@ save(out, par_set_ranges(lines, 21, new))
 A, B = X.parse_par_full(X.read_lines(src)), X.parse_par_full(X.read_lines(out)); d = open(out, "rb").read()
 print("entries", len(A), len(B), "changed", [a["entryIndex"] for a, b in zip(A, B) if a != b], "bareLF", d.count(b"\n") - d.count(b"\r\n"), "ctrlZ", d.endswith(b"\x1a"))
 print([(r["from"], r["to"], r["name"], r["colorIndex"]) for r in next(e for e in B if e["entryIndex"] == 21)["dateRanges"]][-5:])
-# add the 120/5 tile cell to the three Massylii action rows
-p = EXP + r"\actions_rows_carthage233.tsv"; rows = [l.split("\t") for l in open(p, encoding="utf-8").read().split("\r\n") if l]
-for r in rows:
-    if r[0] in ("13147", "13148", "13152") and "120/5" not in r: r[-1] = r[-1].rstrip(); r.append("120/5")
-open(p, "w", newline="", encoding="utf-8").write("".join("\t".join(r) + "\r\n" for r in rows))
-print([r[-3:] for r in rows if r[0] in ("13147", "13148", "13152")])
+# (the three Massylii action rows A 13147/13148/13152 carry tiles 125/5 and 120/5: written by the -233 actions TSV step, see hasdrubal_233_geom.py notes)
