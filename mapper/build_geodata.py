@@ -157,7 +157,7 @@ def main():
         if not os.path.isdir(lat_path):
             continue
         for fname in sorted(os.listdir(lat_path)):
-            if not (fname.startswith('PAR') and fname.endswith('.ASC')):
+            if not re.fullmatch(r'PAR\d{3}\.ASC', fname):   # exact tile names only: ignore backups like PAR115old.ASC
                 continue
             lon_str = fname[3:6]       # "PAR005.ASC" → "005"
             lat_str = lat_dir          # "090"
