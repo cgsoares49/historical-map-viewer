@@ -167,6 +167,9 @@ while ($listener.IsListening) {
             $bytes = [System.IO.File]::ReadAllBytes($filePath)
             $ctx.Response.ContentType     = $mime
             $ctx.Response.ContentLength64 = $bytes.Length
+            # CREATOR is a dev tool: never let the browser keep stale code/data (an old
+            # renderer.js with ENABLE_HATCH_FILL=false hid the friendly-army hatch, 2026-12-20).
+            $ctx.Response.Headers.Add('Cache-Control', 'no-store')
             $ctx.Response.OutputStream.Write($bytes, 0, $bytes.Length)
         } else {
             $ctx.Response.StatusCode = 404
