@@ -10,7 +10,8 @@ fw = lambda p: ((p[0] - 19.5) * KX, (p[1] - LAT0) * KY); bw = lambda p: (p[0] / 
 km = math.dist
 CTRL = [(18.693, 42.517), (18.60, 42.45), (18.50, 42.37), (18.58, 42.20), (18.85, 41.98), (19.00, 41.78), (19.02, 41.55), (18.95, 41.22), (18.93, 40.85),
         (19.00, 40.50), (19.12, 40.22), (19.25, 39.98), (19.30, 39.84), (19.42, 39.55), (19.62, 39.25), (19.88, 38.95), (20.02, 38.62), (20.10, 38.30),
-        (20.30, 37.95), (20.45, 37.65), (20.75, 37.45), (21.02, 37.50), (21.20, 37.55), (21.33, 37.45), (21.46, 37.30), (21.55, 37.10), (21.57, 36.93), (21.60, 36.80)]
+        (20.30, 37.95), (20.45, 37.65), (20.75, 37.45), (21.02, 37.47), (21.20, 37.54), (21.28, 37.60), (21.36, 37.66), (21.44, 37.69), (21.50, 37.64), (21.50, 37.55), (21.47, 37.47),
+        (21.48, 37.38), (21.52, 37.28), (21.51, 37.17), (21.55, 37.06), (21.64, 37.00), (21.71, 36.95), (21.77, 36.89)]
 def dens(w, step=1.0):
     o = [w[0]]
     for a, b in zip(w, w[1:]):
@@ -53,10 +54,13 @@ rings = {"illyria0232_1a": ("130/018", [q for q in N.exterior.coords][:-1]), "il
 for nm, (tl, rg) in rings.items():
     Q = Polygon([fw(q) for q in rg]); ov = Polygon(rg).intersection(LAND).area * KX * KY
     print("%-15s %-8s %3d pts  area %5.0f km2  width %.1f km  valid %s  land overlap %.0f km2" % (nm, tl, len(rg), Q.area, 2 * Q.area / Q.length, Q.is_valid, ov))
+ELIS = box(21.0, 37.3, 21.8, 38.0); MESS = box(21.3, 36.6, 22.2, 37.3)
+for nm, rg_ in (("Elis", ELIS), ("Messenia", MESS)):
+    ov = P.intersection(LAND).intersection(rg_); print("land overlap in %-8s %.0f km2 (%s)" % (nm, ov.area * KX * KY, ", ".join("%.3f,%.3f" % (g.centroid.x, g.centroid.y) for g in getattr(ov, "geoms", [ov]) if g.area * KX * KY > 1)))
 pickle.dump(rings, open(HERE + r"\agron232_rings.pkl", "wb"))
 import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
 fig, axs = plt.subplots(1, 3, figsize=(20, 12), gridspec_kw={"width_ratios": [1, 1, 1]})
-bxs = [(18.0, 20.2, 40.0, 42.8), (18.8, 20.9, 38.3, 40.3), (19.8, 22.2, 36.5, 38.8)]
+bxs = [(18.0, 20.2, 40.0, 42.8), (18.8, 20.9, 38.3, 40.3), (20.0, 22.1, 36.6, 38.2)]
 for ax, bx in zip(axs, bxs):
     for g in getattr(LAND, "geoms", [LAND]):
         xs, ys = zip(*g.exterior.coords); ax.fill(xs, ys, color="#e8e4c8"); ax.plot(xs, ys, color="#888866", lw=.5)

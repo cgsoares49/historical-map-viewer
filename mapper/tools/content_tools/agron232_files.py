@@ -35,7 +35,7 @@ for nm, la, lo in (("illyria0232_1a", "130", "018"), ("illyria0232_1b", "125", "
     p = add_pol(la, lo, ring, "POL%s_%s_agron232_draft.PRN" % (lo, la)); a = add_entry(la, lo, p, "PAR%s_%s_agron232_draft.ASC" % (lo, la)); ids[nm] = (la, lo, p, a)
     open(EXP + "\\" + nm + ".txt", "w", newline="").write("%d\n" % len(ring) + "".join("%.4f , %.4f\n" % q for q in ring))
 fn = "illyria0232_1a&b&c"
-desc = "naval exp of Illyrian lembi (Agron) from Rhizon (guess) down the Ionian coast to raid Elis and on to Messenia (Methone) (guess route)"
+desc = "naval exp of Illyrian lembi (Agron) from Rhizon (guess) down the Ionian coast landing to raid the coasts of Elis (Katakolo to Pyrgos) and Messenia (Pylos) (guess route)"
 cells = []
 for nm in ("illyria0232_1a", "illyria0232_1b", "illyria0232_1c"):
     la, lo, p, a = ids[nm]; cells += ["%s/%d" % (la, int(lo)), str(p), str(a)]
