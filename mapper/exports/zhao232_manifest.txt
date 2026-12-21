@@ -1,0 +1,29 @@
+EVENT PACKAGE: zhao232   (built 2026-12-21)
+
+1) RUN (copies the draft files into canonical, with backups + verification):
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_zhao232.ps1" -DryRun      (look first)
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_zhao232.ps1"
+
+FILES THE SCRIPT COPIES:
+  POL110_125_zhao232_draft.PRN                 -> C:\My stuff\mapper\pols\125\POL110.PRN
+      125/110: new transient POLs 667 (W wedge) and 668 (S bump), range -9999.0..-9998.0; header 666 -> 668
+  PAR110_125_zhao232_draft.ASC                 -> C:\My stuff\mapper\polareas\125\PAR110.ASC
+      125/110: new PAR 462, 463 'Zhao - Army' (color 1) -232.5..-231.5 appended at END; header 461 -> 463
+  zhao0232_1.txt                               -> C:\My stuff\mapper\digin files\zhao0232_1.txt
+      digin backup: W wedge (27 pts)   [new file]
+  zhao0232_2.txt                               -> C:\My stuff\mapper\digin files\zhao0232_2.txt
+      digin backup: S bump (12 pts)   [new file]
+
+2) PASTE BY HAND (workbooks cannot be scripted):
+  transients sheet: 2 NEW rows (A 6190, 6191)
+      where: ancient index.xlsx > transients: append after A 6189
+      from : exports\transients_rows_zhao232.tsv
+  actions row A 13173 (the K cell '(-232) Zhao makes incursion into Qin (to -231) (Histodome)')
+      where: animation actions.xlsx > data: the row of that K cell (sheet row 13174); paste A..G over A..G of that row (dates already there)
+      from : exports\actions_rows_zhao232.tsv
+
+NOTES:
+  - Two 'Zhao - Army' (color 1) one-year transients, -232.5..-231.5 (your dates on the K row). W wedge 2,240 km2 = Histodome new frame 233->232 clipped to MAPPER's Qin, attached to Zhao's border; S piece 370 km2 = old-edition frame, bridged to Zhao's S tip (the new edition shows no S bump). Histodome georeferencing is ~10-20 km off inland, so outlines are approximate.
+  - Verified: both inside Qin (outside-Qin < 0.02 km2), no Zhao overlap, active only -232.5..-231.5, POL range exactly -9999.0..-9998.0.
+
+3) Then tell Claude 'saved, check files' (I verify files byte-for-byte and the workbook rows).
