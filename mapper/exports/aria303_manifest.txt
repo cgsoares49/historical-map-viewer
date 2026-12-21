@@ -1,0 +1,39 @@
+EVENT PACKAGE: aria303   (built 2026-12-21)
+
+1) RUN (copies the draft files into canonical, with backups + verification):
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_aria303.ps1" -DryRun      (look first)
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_aria303.ps1"
+
+FILES THE SCRIPT COPIES:
+  POL060_120_aria303_draft.PRN                 -> C:\My stuff\mapper\pols\120\POL060.PRN
+      120/060 POL25 split at (60.3903,32.1397) -> POL25 + POL34; new connector POL35 (V -> POL7 west end); POL7 relit -303.4..-1.0; POL8 end -237.5 -> -232.5; header 33 -> 35
+  POL065_120_aria303_draft.PRN                 -> C:\My stuff\mapper\pols\120\POL065.PRN
+      120/065 POL7 relit -303.4..-1.0; POL5, POL6 end -237.5 -> -232.5 (no new POL)
+  PAR060_120_aria303_draft.ASC                 -> C:\My stuff\mapper\polareas\120\PAR060.ASC
+      120/060: #58 ends -303.4; new #65 Drangiana, #66 Aria(Maurya); #64 -> Aria core; new #67 N extension strip; POL34 added to #56/#58/#63; header 64 -> 67
+  PAR065_120_aria303_draft.ASC                 -> C:\My stuff\mapper\polareas\120\PAR065.ASC
+      120/065: #62 ends -303.4; new #67 Drangiana; #39 (Alex Areia ring) reused for Aria core; #66 -> N extension wedge; header 66 -> 67
+  PAR055_125_aria303_draft.ASC                 -> C:\My stuff\mapper\polareas\125\PAR055.ASC
+      125/055 #28 Maurya from -303.4 (ends -237.5)
+  PAR060_125_aria303_draft.ASC                 -> C:\My stuff\mapper\polareas\125\PAR060.ASC
+      125/060 #34 Maurya from -303.4; #39 Seleucid until -232.5 then Greco-Bactrian
+  PAR065_125_aria303_draft.ASC                 -> C:\My stuff\mapper\polareas\125\PAR065.ASC
+      125/065 #55 Seleucid until -232.5 then Greco-Bactrian
+
+2) PASTE BY HAND (workbooks cannot be scripted):
+  -303.4 action: add two tiles
+      where: animation actions.xlsx > data: the existing -303.4 treaty action (the row with tiles 115/55 115/60 115/65 120/60 120/65 120/70): add 125/55 and 125/60 to its tile list
+      from : exports\(no file: edit the tile cells in place)
+  actions row (A 13171) for -232.5
+      where: animation actions.xlsx > data: the Asoka/Euthydemus K cell row (sheet row 13172): fill A..J from the row
+      from : exports\actions_rows_aria303.tsv
+  borders sheet rows (POL 7 x2, POL 8, POL 5, POL 6, POL25 split, new connector)
+      where: ancient index.xlsx > borders: PENDING - Claude drafts the TSV once you give the next column-A number
+      from : exports\(not yet drafted)
+
+NOTES:
+  - Aria piece = Maurya Empire (color 0) -303.4..-232.5, then Greco-Bactrian Kingdom (color 0): date -232.5 is a guess; Drangiana = 'Seleucid Kingdom - Drangiana' (color 8).
+  - N extension (taken by the Seleucids at -237.5) keeps 'Seleucid Kingdom - Drangiana and Areia' until -232.5, then Greco-Bactrian with the Aria core.
+  - Verified before packaging: children tile the old polygons exactly at 10 test years (symdiff 0, overlap 0); no neighbouring entry's polygon changed; all ring gaps are straight tile-edge closures.
+
+3) Then tell Claude 'saved, check files' (I verify files byte-for-byte and the workbook rows).
