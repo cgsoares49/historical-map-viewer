@@ -5,8 +5,6 @@ EVENT PACKAGE: k13171   (built 2026-12-21)
      powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_k13171.ps1"
 
 FILES THE SCRIPT COPIES:
-  CIT020_phoinike232_draft.TXT                 -> C:\My stuff\mapper\cities\125\CIT020.TXT
-      city file: Phoinike/Phoenice/Finiq entry 120 (header 119 -> 120)
   PAR020_125_k13171_draft.ASC                  -> C:\My stuff\mapper\polareas\125\PAR020.ASC
       125/020 Epirus/Acarnania/Ambracia/Amphilochia renames; #1056 Phocis -> Aetolian League (whole entry); header unchanged 1141
   PAR015_125_k13171_draft.ASC                  -> C:\My stuff\mapper\polareas\125\PAR015.ASC
