@@ -7,10 +7,8 @@ EVENT PACKAGE: k13171   (built 2026-12-21)
 FILES THE SCRIPT COPIES:
   CIT020_phoinike232_draft.TXT                 -> C:\My stuff\mapper\cities\125\CIT020.TXT
       city file: Phoinike/Phoenice/Finiq entry 120 (header 119 -> 120)
-  POL020_125_k13171_draft.PRN                  -> C:\My stuff\mapper\pols\125\POL020.PRN
-      125/020 POL 1097 = new Phocis cut border (V1 22.77376,38.68508 -> V2 22.8168,38.4682), -232.5..-1.0; header 1096 -> 1097
   PAR020_125_k13171_draft.ASC                  -> C:\My stuff\mapper\polareas\125\PAR020.ASC
-      125/020 Epirus/Acarnania/Ambracia/Amphilochia renames + Phocis carve (new #1142 Phocis, #1143 Aetolian League); header 1141 -> 1143
+      125/020 Epirus/Acarnania/Ambracia/Amphilochia renames; #1056 Phocis -> Aetolian League (whole entry); header unchanged 1141
   PAR015_125_k13171_draft.ASC                  -> C:\My stuff\mapper\polareas\125\PAR015.ASC
       125/015 #4/#5/#6 Epirus, #8 Epirus - Corcyra from -232.5
   PAR018_130_k13171_draft.ASC                  -> C:\My stuff\mapper\polareas\130\PAR018.ASC

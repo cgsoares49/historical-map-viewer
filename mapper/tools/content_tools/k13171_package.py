@@ -4,8 +4,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from event_package import package
 M = r"C:\My stuff\mapper"
 files = [("CIT020_phoinike232_draft.TXT", M + r"\cities\125\CIT020.TXT", "city file: Phoinike/Phoenice/Finiq entry 120 (header 119 -> 120)")]
-files += [("POL020_125_k13171_draft.PRN", M + r"\pols\125\POL020.PRN", "125/020 POL 1097 = new Phocis cut border (V1 22.77376,38.68508 -> V2 22.8168,38.4682), -232.5..-1.0; header 1096 -> 1097"),
-          ("PAR020_125_k13171_draft.ASC", M + r"\polareas\125\PAR020.ASC", "125/020 Epirus/Acarnania/Ambracia/Amphilochia renames + Phocis carve (new #1142 Phocis, #1143 Aetolian League); header 1141 -> 1143"),
+files += [("PAR020_125_k13171_draft.ASC", M + r"\polareas\125\PAR020.ASC", "125/020 Epirus/Acarnania/Ambracia/Amphilochia renames; #1056 Phocis -> Aetolian League (whole entry); header unchanged 1141"),
           ("PAR015_125_k13171_draft.ASC", M + r"\polareas\125\PAR015.ASC", "125/015 #4/#5/#6 Epirus, #8 Epirus - Corcyra from -232.5"),
           ("PAR018_130_k13171_draft.ASC", M + r"\polareas\130\PAR018.ASC", "130/018 #133/#134 Epirus from -232.5")]
 manual = [("actions row (A 13170)", "animation actions.xlsx > data: append at the bottom (verify next A number)", "actions_rows_k13171.tsv"),
