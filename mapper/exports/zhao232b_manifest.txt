@@ -1,0 +1,22 @@
+EVENT PACKAGE: zhao232b   (built 2026-12-21)
+
+1) RUN (copies the draft files into canonical, with backups + verification):
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_zhao232b.ps1" -DryRun      (look first)
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_zhao232b.ps1"
+
+FILES THE SCRIPT COPIES:
+  POL110_125_zhao232b_draft.PRN                -> C:\My stuff\mapper\pols\125\POL110.PRN
+      125/110 POL 667/668 replaced by SMOOTHED outlines (26 and 30 pts); no other change
+  PAR110_125_zhao232b_draft.ASC                -> C:\My stuff\mapper\polareas\125\PAR110.ASC
+      125/110: PAR #462/#463 moved to the PHYSICAL END of the file (they were mid-file, so later Qin entries painted over them in legacy viewers); no other change
+  zhao0232_1.txt                               -> C:\My stuff\mapper\digin files\zhao0232_1.txt
+      digin backup W wedge (smoothed)
+  zhao0232_2.txt                               -> C:\My stuff\mapper\digin files\zhao0232_2.txt
+      digin backup S piece (smoothed)
+
+2) PASTE BY HAND (workbooks cannot be scripted):
+
+NOTES:
+  - Follow-up to zhao232 (already applied). Verified by emulating the legacy painter (file order, last active entry wins): #462/#463 win inside -232.5..-231.5 at all probe points; outside the window Qin shows. Areas 2,309 and 352 km2 after smoothing. Sheet rows (A 6190/6191, A 13173) unchanged.
+
+3) Then tell Claude 'saved, check files' (I verify files byte-for-byte and the workbook rows).
