@@ -27,9 +27,12 @@ FILES THE SCRIPT COPIES:
   actions row (A 13171) for -232.5
       where: animation actions.xlsx > data: the Asoka/Euthydemus K cell row (sheet row 13172): fill A..J from the row
       from : exports\actions_rows_aria303.tsv
-  borders sheet rows (POL 7 x2, POL 8, POL 5, POL 6, POL25 split, new connector)
-      where: ancient index.xlsx > borders: PENDING - Claude drafts the TSV once you give the next column-A number
-      from : exports\(not yet drafted)
+  borders sheet: 2 NEW rows (A 6300 POL34, A 6301 POL35)
+      where: ancient index.xlsx > borders: append after A 6299
+      from : exports\borders_sheet_edits_aria303_new.tsv
+  borders sheet: 6 PARENT rows, paste each over A..(note) of its row (find by tile + POL#)
+      where: ancient index.xlsx > borders sheet rows 1347 (120/060 #7), 1348 (#8), 1354 (#25), 1363 (120/065 #5), 1364 (#6), 1365 (#7)
+      from : exports\borders_sheet_edits_aria303_parent120-060_7.tsv, _8, _25, borders_sheet_edits_aria303_parent120-065_5, _6, _7 (.tsv)
 
 NOTES:
   - Aria piece = Maurya Empire (color 0) -303.4..-232.5, then Greco-Bactrian Kingdom (color 0): date -232.5 is a guess; Drangiana = 'Seleucid Kingdom - Drangiana' (color 8).

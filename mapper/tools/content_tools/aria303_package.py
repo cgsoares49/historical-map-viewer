@@ -12,7 +12,8 @@ files = [("POL060_120_aria303_draft.PRN", M + r"\pols\120\POL060.PRN", "120/060 
          ("PAR065_125_aria303_draft.ASC", M + r"\polareas\125\PAR065.ASC", "125/065 #55 Seleucid until -232.5 then Greco-Bactrian")]
 manual = [("-303.4 action: add two tiles", "animation actions.xlsx > data: the existing -303.4 treaty action (the row with tiles 115/55 115/60 115/65 120/60 120/65 120/70): add 125/55 and 125/60 to its tile list", "(no file: edit the tile cells in place)"),
           ("actions row (A 13171) for -232.5", "animation actions.xlsx > data: the Asoka/Euthydemus K cell row (sheet row 13172): fill A..J from the row", "actions_rows_aria303.tsv"),
-          ("borders sheet rows (POL 7 x2, POL 8, POL 5, POL 6, POL25 split, new connector)", "ancient index.xlsx > borders: PENDING - Claude drafts the TSV once you give the next column-A number", "(not yet drafted)")]
+          ("borders sheet: 2 NEW rows (A 6300 POL34, A 6301 POL35)", "ancient index.xlsx > borders: append after A 6299", "borders_sheet_edits_aria303_new.tsv"),
+          ("borders sheet: 6 PARENT rows, paste each over A..(note) of its row (find by tile + POL#)", "ancient index.xlsx > borders sheet rows 1347 (120/060 #7), 1348 (#8), 1354 (#25), 1363 (120/065 #5), 1364 (#6), 1365 (#7)", "borders_sheet_edits_aria303_parent120-060_7.tsv, _8, _25, borders_sheet_edits_aria303_parent120-065_5, _6, _7 (.tsv)")]
 notes = ["Aria piece = Maurya Empire (color 0) -303.4..-232.5, then Greco-Bactrian Kingdom (color 0): date -232.5 is a guess; Drangiana = 'Seleucid Kingdom - Drangiana' (color 8).",
          "N extension (taken by the Seleucids at -237.5) keeps 'Seleucid Kingdom - Drangiana and Areia' until -232.5, then Greco-Bactrian with the Aria core.",
          "Verified before packaging: children tile the old polygons exactly at 10 test years (symdiff 0, overlap 0); no neighbouring entry's polygon changed; all ring gaps are straight tile-edge closures."]
