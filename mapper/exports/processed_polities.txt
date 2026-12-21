@@ -16,9 +16,9 @@ Abhiras                                   1
 Abilianikhi                               2
 Abisara                                   1
 Aboriginal Peoples                       29
-Acarnania                                 5
+Acarnania                                 6
 Achaea                                   57
-Achaean League                           52
+Achaean League                           55
 Achaeans                                  5
 Adena Culture                             1
 Aegina                                   10
@@ -27,7 +27,7 @@ Aeolian League                            9
 Aeolians                                 42
 Aequi                                    41
 Aetolia                                   6
-Aetolian League                          29
+Aetolian League                          35
 Agathoclid Ally                          11
 Ahhiya                                   40
 Ainu                                      1
@@ -64,7 +64,7 @@ Antandros                                 2
 Anti Macedon Alliance                    62
 Anti Roman Alliance                      23
 Anti Spartan Alliance                   123
-Antigonid Ally                          220
+Antigonid Ally                          223
 Antigonid Kingdom                       221
 Antipatrid Ally                           9
 Anupa                                     1
@@ -148,8 +148,8 @@ Cao                                       7
 Carduchii                                 1
 Carians                                   6
 Caribbean Peoples                         1
-Carthage                                311
-Carthaginian Ally                        23
+Carthage                                321
+Carthaginian Ally                        27
 Carthaginian Tributary                   15
 Carystus                                  2
 Catane                                    4
@@ -179,7 +179,8 @@ Chu                                     194
 Cilicia                                   3
 Cimmerian Kingdom                         7
 Cimmerians                               55
-Cities                                 2598
+Cities                                 2608
+Civil war                                 3
 Colchis                                   6
 Cong                                      1
 Corcyra                                  36
@@ -284,6 +285,7 @@ Eordaia                                   1
 Epicnemidian Locris                       7
 Epidauria                                 1
 Epirote Ally                             41
+Epirus                                    2
 Er                                        1
 Eretria                                   9
 Eriakhi                                   3
@@ -320,7 +322,7 @@ Gojoseon                                  1
 Gong                                      2
 Gong(2)                                   1
 Great Chiefs of the Meshwesh             12
-Greco-Bactrian Kingdom                    2
+Greco-Bactrian Kingdom                    3
 Greek Alliance                          101
 Greek mercenaries                         6
 Greeks                                   20
@@ -374,7 +376,7 @@ Iapygii                                   3
 Iberians                                  6
 Idamaraz                                  6
 Ikshvakus                                 1
-Illyrian Kingdom                         15
+Illyrian Kingdom                         16
 Illyrian Tributary                        5
 Illyrians                                21
 Illyrioi                                  2
@@ -428,7 +430,7 @@ Karusha                                   1
 Kasheyas                                  1
 Kasi                                      2
 Kaskas                                   66
-Kasmira                                   1
+Kasmira                                   2
 Kassites                                 95
 Kekaya                                    4
 Khoisan Peoples                           1
@@ -469,7 +471,7 @@ Kingdom of Lagash                        18
 Kingdom of Larsa                         57
 Kingdom of Lysimakhos                    71
 Kingdom of Macedon                      831
-Kingdom of Macedonia                     83
+Kingdom of Macedonia                     87
 Kingdom of Malgium                        1
 Kingdom of Mari                          26
 Kingdom of Melid                         11
@@ -507,6 +509,7 @@ Kui                                       1
 Kuninda                                   2
 Kuntala                                   1
 Kunti                                     1
+Kunwu                                     1
 Kuru                                     12
 Kush Tributary                           54
 Kyme                                      5
@@ -586,10 +589,10 @@ Marsi                                     2
 Masa                                     12
 Masaesyli                                 4
 Massagetai                                1
-Massylii                                  2
+Massylii                                  3
 Matsya                                    3
 Maurya                                    3
-Maurya Empire                            17
+Maurya Empire                            19
 Maya                                      2
 Medes                                     4
 Media                                    43
@@ -702,7 +705,7 @@ Pherae                                   14
 Philistia                                21
 Philistines                              19
 Phlius                                    4
-Phocis                                   41
+Phocis                                   42
 Phoenicians                             141
 Phrygian Kingdom                         16
 Phrygians                                51
@@ -742,7 +745,7 @@ Qi                                       94
 Qi(2)                                     3
 Qi(3)                                     1
 Qiang                                     1
-Qin                                     127
+Qin                                     129
 Qiuyou                                    2
 Qu                                        1
 Quaman                                    3
@@ -783,7 +786,7 @@ Rhegion                                  17
 Rhodos                                   19
 Roman Ally                              159
 Roman Latin Colony                       57
-Roman Republic                          542
+Roman Republic                          552
 Rong                                      4
 Rui                                       3
 Ruo                                       1
@@ -873,7 +876,7 @@ Tanagra                                   1
 Tang                                      3
 Taras                                     7
 Tarhuntassa                               4
-Tartessos                                 6
+Tartessos                                 8
 Taulanti                                 24
 Tauromenion                               2
 Taxila                                    3
@@ -998,7 +1001,7 @@ Zeng                                      2
 Zeng(2)                                   1
 Zhang                                     1
 Zhangzhung                                1
-Zhao                                     52
+Zhao                                     55
 Zhao clan                                 7
 Zhen                                      1
 Zheng                                    47
