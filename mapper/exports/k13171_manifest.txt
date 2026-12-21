@@ -5,6 +5,8 @@ EVENT PACKAGE: k13171   (built 2026-12-21)
      powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_k13171.ps1"
 
 FILES THE SCRIPT COPIES:
+  POL020_125_k13171_draft.PRN                  -> C:\My stuff\mapper\pols\125\POL020.PRN
+      125/020 POL 145 (NE border Acarnania | Amphilochia) drawn from -232.5 (adds range -232.5..-1.0; old tombstone kept)
   PAR020_125_k13171_draft.ASC                  -> C:\My stuff\mapper\polareas\125\PAR020.ASC
       125/020 Epirus/Acarnania/Ambracia/Amphilochia renames; #1056 Phocis -> Aetolian League (whole entry); header unchanged 1141
   PAR015_125_k13171_draft.ASC                  -> C:\My stuff\mapper\polareas\125\PAR015.ASC
@@ -13,6 +15,9 @@ FILES THE SCRIPT COPIES:
       130/018 #133/#134 Epirus from -232.5
 
 2) PASTE BY HAND (workbooks cannot be scripted):
+  borders sheet: POL 145 date window
+      where: ancient index.xlsx > borders: find the POL 145 row (125/020) and add -232.5 as its date (end -1.0 / blank); no new row, no new column-A number
+      from : exports\(no file: edit the date cell in place)
   actions row (A 13170)
       where: animation actions.xlsx > data: append at the bottom (verify next A number)
       from : exports\actions_rows_k13171.tsv

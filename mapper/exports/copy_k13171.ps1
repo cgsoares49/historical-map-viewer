@@ -4,9 +4,10 @@ param([switch]$DryRun, [switch]$Force)
 $ErrorActionPreference = 'Stop'
 $bk = 'C:\My stuff\ClaudeTest\mapper\exports\backup_k13171_' + (Get-Date -Format 'yyyyMMdd_HHmmss')
 $items = @(
-  @{ Src='C:\My stuff\ClaudeTest\mapper\exports\PAR020_125_k13171_draft.ASC'; Dst='C:\My stuff\mapper\polareas\125\PAR020.ASC'; Base='A2CC2D87E8AD7F26F30E7B1E53A66286174089719672C3B5D7E4BB3A5D500B7B' }
-  @{ Src='C:\My stuff\ClaudeTest\mapper\exports\PAR015_125_k13171_draft.ASC'; Dst='C:\My stuff\mapper\polareas\125\PAR015.ASC'; Base='2E4DA6DCAEDBBA91B6DA7D717880FE758ACDEDE7B113CFC0EB63772532FB973C' }
-  @{ Src='C:\My stuff\ClaudeTest\mapper\exports\PAR018_130_k13171_draft.ASC'; Dst='C:\My stuff\mapper\polareas\130\PAR018.ASC'; Base='28CF2589058B1A256CEB66BCB35A249DE00CB9CA76DA56D6D4B5D3F1483B9952' }
+  @{ Src='C:\My stuff\ClaudeTest\mapper\exports\POL020_125_k13171_draft.PRN'; Dst='C:\My stuff\mapper\pols\125\POL020.PRN'; Base='E75A4BEE5E8EA29A2474798BCB9F153A7F0CB4FA92E40E45A6175DAD7C324E91' }
+  @{ Src='C:\My stuff\ClaudeTest\mapper\exports\PAR020_125_k13171_draft.ASC'; Dst='C:\My stuff\mapper\polareas\125\PAR020.ASC'; Base='4BA4899D4C3DF96099C7E63CEDF93F5E118845C0B3B63EF51921BAE59FD42840' }
+  @{ Src='C:\My stuff\ClaudeTest\mapper\exports\PAR015_125_k13171_draft.ASC'; Dst='C:\My stuff\mapper\polareas\125\PAR015.ASC'; Base='30F25B4448D5D2089DAFD902C00C15E28A55D434946B4F1547980E9A7AF54972' }
+  @{ Src='C:\My stuff\ClaudeTest\mapper\exports\PAR018_130_k13171_draft.ASC'; Dst='C:\My stuff\mapper\polareas\130\PAR018.ASC'; Base='BF9F02BE1E31F823651B922391E000B42E39DCFD7EA6DE4333E1391D7B6D1912' }
 )
 $ok = 0; $skip = 0; $bad = 0
 foreach ($i in $items) {
