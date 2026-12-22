@@ -1,0 +1,48 @@
+r"""PNG-only draft: proposed Han->Qin cession cut (K13185, -231.3). Han (#491 Hann, 120/110) clipped by the smoothed Histodome 232->231 change region. Writes only a PNG."""
+import sys, os, numpy as np
+HERE = os.path.dirname(os.path.abspath(__file__)); MP = os.path.dirname(os.path.dirname(HERE)); sys.path.insert(0, MP); sys.path.insert(0, HERE); sys.stdout.reconfigure(encoding="utf-8")
+import export_polity_polygons as X
+from shapely.geometry import MultiPoint, Point, MultiPolygon
+from shapely.ops import unary_union
+from PIL import Image, ImageDraw, ImageFont
+X.DATA_DIR = r"C:\My stuff\mapper"
+J = os.environ["CLAUDE_JOB_DIR"] + r"\tmp"; lab = np.load(J + r"\q231_lab.npy"); At = np.load(J + r"\q231_At.npy"); A = At[:4].reshape(2, 2); t = At[4:]
+m = np.load(os.path.join(HERE, "histodome_model.npy")); n, l0 = m[0], m[1]; Mm = m[2:].reshape(3, 2)
+def inv(P):
+    Xy = (P - Mm[2]) @ np.linalg.inv(Mm[:2]); r = np.hypot(Xy[:, 0], Xy[:, 1]); th = np.arctan2(Xy[:, 0], -Xy[:, 1])
+    return np.c_[l0 + np.degrees(th / n), np.degrees(np.pi / 2 - 2 * np.arctan((r * n) ** (1 / n)))]
+ys, xs = np.where(lab == 2); G = inv(np.c_[xs * 2, ys * 2].astype(float) @ A.T + t)
+reg = unary_union([Point(p).buffer(0.035) for p in G[::3]]).buffer(0.05).buffer(-0.05)    # merge dots, close gaps
+T = X.load_tile("120", "110"); e = next(e for e in T["par_entries"] if e["entryIndex"] == 491)
+r, _ = X.build_combined_ring(e["polyRefs"], T["cst_by_index"], T["pol_by_index"]); han = X.ring_to_polygon(r, [0]).buffer(0)
+cut = han.intersection(reg).buffer(0.02).buffer(-0.02).intersection(han)
+cut = max(cut.geoms, key=lambda g: g.area) if isinstance(cut, MultiPolygon) else cut
+cut = cut.simplify(0.01)
+k = np.cos(np.radians(34)); area = lambda g: g.area * 111.32 * k * 110.57
+print("Han %.0f km2 | Histodome region %.0f km2 | proposed cut (Han->Qin) %.0f km2, %d pts" % (area(han), area(reg), area(cut), len(cut.exterior.coords)))
+print("cut bbox", [round(v, 2) for v in cut.bounds], "| Han left after:", round(area(han.difference(cut))), "km2")
+lon0, lon1, lat0, lat1 = 111.3, 115.0, 33.0, 35.4; W = 1500; S = W / (lon1 - lon0); H = int((lat1 - lat0) * S / k)
+xy = lambda p: ((p[0] - lon0) * S, (lat1 - p[1]) * S / k)
+im = Image.new("RGB", (W, H), (232, 240, 248)); d = ImageDraw.Draw(im, "RGBA"); f = ImageFont.truetype("arial.ttf", 22); fs = ImageFont.truetype("arial.ttf", 16)
+cols = {"Qin": (200, 150, 110), "Wei": (150, 90, 160), "Chu": (150, 40, 40), "Han": (170, 190, 215)}
+for la, los in (("120", ("105", "110", "115")), ("125", ("105", "110", "115"))):
+    for lo in los:
+        try: TT = X.load_tile(la, lo)
+        except Exception: continue
+        for en in TT["par_entries"]:
+            if en["areaType"] not in (1, 2) or en["dotPoint"] or not en["polyRefs"]: continue
+            dr = X.match_date(en["dateRanges"], -231.4)
+            if not dr or X.is_transient(en["polyRefs"], TT["pol_by_index"]) or dr["name"] == "UNKNOWN": continue
+            root = dr["name"].split(" - ")[0].replace("Kingdom of ", "").replace("State of ", "")
+            c = cols.get(root, (215, 215, 205)) if root != "Hann" else cols["Han"]
+            try: rr, _ = X.build_combined_ring(en["polyRefs"], TT["cst_by_index"], TT["pol_by_index"]); g = X.ring_to_polygon(rr, [0])
+            except Exception: continue
+            for p in getattr(g, "geoms", [g]): d.polygon([xy(q) for q in p.exterior.coords], fill=c + (255,), outline=(60, 60, 60, 255))
+d.polygon([xy(q) for q in cut.exterior.coords], fill=(200, 150, 110, 235), outline=(220, 0, 0, 255), width=4)   # proposed Qin gain, Qin colour
+for q in G[::25]:
+    x, y = xy(q); d.rectangle([x - 1, y - 1, x + 1, y + 1], fill=(255, 220, 0, 90))
+for c, p in {"Luoyang": (112.45, 34.62), "Xinzheng": (113.72, 34.40), "Yangzhai": (113.47, 34.17), "Nanyang": (112.53, 33.0), "Daliang": (114.35, 34.80), "Xiuwu": (113.44, 35.31)}.items():
+    x, y = xy(p)
+    if 0 < x < W and 0 < y < H: d.ellipse([x - 4, y - 4, x + 4, y + 4], fill="black"); d.text((x + 8, y), c, fill="black", font=fs, anchor="lm")
+d.text((10, 8), "PROPOSED Han->Qin cession cut (-231.3): red outline filled Qin colour = %d km2 of Han #491; blue-gray = Han that remains; yellow dots = Histodome 231 change" % area(cut), fill="black", font=fs)
+out = MP + "/exports/histodome_qin231_han_cut_draft.png"; im.save(out); print("saved", out)
