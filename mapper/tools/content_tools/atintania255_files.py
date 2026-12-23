@@ -7,7 +7,7 @@ for f in ('PAR018_130_atin255_draft.ASC', 'POL018_130_atin255_draft.PRN', 'CST01
 rows = [l.rstrip('\n').split('\t') for l in open(os.environ['CLAUDE_JOB_DIR'] + r'\tmp\borders_dump_atin.tsv', encoding='utf-8')]
 assert rows[0][0] == '6304' and rows[0][3] == 'Tile'
 g5 = lambda v: ('%.5f' % float(v)).rstrip('0').rstrip('.')
-OLD = X.parse_cst_pol_full(X.read_lines(M + r'\pols\130\POL018.PRN')); POLS = X.parse_cst_pol_full(X.read_lines(OUT + r'\POL018_130_atin255_draft.PRN'))
+OLD = X.parse_cst_pol_full(X.read_lines(r'C:\My stuff\ClaudeTest\mapper\exports\backup_atin255_20261223_122506\C__My_stuff_mapper_pols_130_POL018.PRN')); POLS = X.parse_cst_pol_full(X.read_lines(OUT + r'\POL018_130_atin255_draft.PRN'))  # OLD = pre-apply backup; POLS = X.parse_cst_pol_full(X.read_lines(OUT + r'\POL018_130_atin255_draft.PRN'))
 T = '130/018'; SPLIT = {373: 156}; CUT = 374
 assert sorted(set(POLS) - set(OLD)) == [373, 374], sorted(set(POLS) - set(OLD))
 def geo(p): pts = POLS[p]['points']; return [len(pts), g5(pts[0][0]), g5(pts[0][1]), g5(pts[-1][0]), g5(pts[-1][1])]
