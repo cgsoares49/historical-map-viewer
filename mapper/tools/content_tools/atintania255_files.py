@@ -35,7 +35,7 @@ for p in (156,):
     j = 18
     while r[j] != '': j += 1
     sp = POLS[373]['points'][0]; no = len(OLD[p]['points'])
-    r[j] = "split 12/23/26 for Atintania carve (-255.5): #%d => %d, 373 / %s %s / %d > %d & %d; ends -255.5" % (p, p, g5(sp[0]), g5(sp[1]), no, g[0], geo(373)[0]); print('#%d note col %d' % (p, j + 1))
+    r[j] = "split 12/23/26 for Atintania carve (-255.5): #%d => %d, 373 / %s %s / %d > %d & %d" % (p, p, g5(sp[0]), g5(sp[1]), no, g[0], geo(373)[0]); print('#%d note col %d' % (p, j + 1))
     print('live sheet row %d: #%d (A %s) verts %s window %s' % (i + 1, p, r[0], g[0], w))
     parents.append([x if k in (1, 2, 3, 14, 15) or k >= 16 else cell(x) for k, x in enumerate(r)])
 open(OUT + r'\borders_sheet_edits_atin255_new.tsv', 'wb').write(('\r\n'.join('\t'.join(x) for x in new) + '\r\n').encode())
