@@ -1,0 +1,28 @@
+EVENT PACKAGE: sag230   (built 2026-12-23)
+
+1) RUN (copies the draft files into canonical, with backups + verification):
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_sag230.ps1" -DryRun      (look first)
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_sag230.ps1"
+
+FILES THE SCRIPT COPIES:
+  CIT355_125_sag230_draft.TXT                  -> C:\My stuff\mapper\cities\125\CIT355.TXT
+      125/355: NEW city entry 14 Saguntum (-550.5..9999, offset 1046); header 13 -> 14
+  CIT000_130_sag230_draft.TXT                  -> C:\My stuff\mapper\cities\130\CIT000.TXT
+      130/000: NEW city entry 4 Rhode -475.5..-44 then Roses -44..9999 (offset 1047); header 3 -> 4
+
+2) PASTE BY HAND (workbooks cannot be scripted):
+  cities.xlsx > cities: 2 NEW rows
+      where: cities.xlsx > cities: paste at the first two free rows (sheet rows 1049 and 1050), columns A..Q; then set A1 = 1155 and E1 = 1047
+      from : exports\cities_rows_sag230.tsv
+  cities.xlsx > cards: Saguntum card
+      where: cities.xlsx > cards: INSERT a row at sheet row 827 (directly above the first 130/000 card, after 125/355 FN 13 Akra Leuke); paste A..K
+      from : exports\cards_row_sag230_125_355.tsv
+  cities.xlsx > cards: Rhode card
+      where: cities.xlsx > cards: INSERT a row after the 130/000 block (after Agatha FN 3; it is sheet row 830 before the Saguntum insert, 831 after it); paste A..Q
+      from : exports\cards_row_sag230_130_000.tsv
+
+NOTES:
+  - Saguntum = one name for the whole span (the map shows Saguntum at -230); Arse is only a variant in the cities-sheet name column. Rhode switches to Roses at -44 (guess, copied from the Emporion/Emporiae change); 'Rhoda' appears only in the name column.
+  - Starts -550.5 (Saguntum, Edetani settlement 6C) and -475.5 (Rhode) are guesses; stops are present (9999).
+
+3) Then tell Claude 'saved, check files' (I verify files byte-for-byte and the workbook rows).
