@@ -1,0 +1,23 @@
+EVENT PACKAGE: illy230b   (built 2026-12-23)
+
+1) RUN (copies the draft files into canonical, with backups + verification):
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_illy230b.ps1" -DryRun      (look first)
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_illy230b.ps1"
+
+FILES THE SCRIPT COPIES:
+  CIT020_illy230b_draft.TXT                    -> C:\My stuff\mapper\cities\125\CIT020.TXT
+      125/020 CIT: header 121 -> 122; NEW entry 122 'Phoenice (battle)' -230.5..-210.5 (-1 battle code, offset 1047) at 20.1955, 39.9117
+
+2) PASTE BY HAND (workbooks cannot be scripted):
+  cities row 'Phoenice (battle)' (entry 1155, offset 1047), dates -230.5 / -210.5
+      where: cities.xlsx > cities: next free row 1050, paste A..Q (then A1 -> 1155, E1 -> 1047)
+      from : exports\cities_row_illy230b.tsv
+  card row for 125/020 FN 122
+      where: cities.xlsx > cards: INSERT a row at 550 (between Phoinike/Medion rows and the 125/025 block), paste A..K
+      from : exports\cards_row_illy230b.tsv
+
+NOTES:
+  - Battle point = centroid of the approved Epirote blob (epirus0230_1), where the army head covers it; the actions row 'battle of Phoenice' (-230.5 / -210.5, 125/20) is already in your sheet.
+  - Name follows 'Medion (battle)' / 'Ancyra (battle)' so it does not clash with the 'Phoinike/Phoenice' city label.
+
+3) Then tell Claude 'saved, check files' (I verify files byte-for-byte and the workbook rows).
