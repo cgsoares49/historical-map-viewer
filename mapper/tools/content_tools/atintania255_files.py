@@ -32,6 +32,9 @@ for p in (156,):
     r[5] = str(g[0]); r[6], r[7], r[8], r[9] = g[1:]; r[10], r[11], r[12], r[13] = w
     try: r[1] = (datetime.datetime(1899, 12, 30) + datetime.timedelta(days=float(r[1]))).strftime('%Y-%m-%d')
     except ValueError: pass
+    j = 18
+    while r[j] != '': j += 1
+    r[j] = '#%d => %d, 373' % (p, p); print('#%d note col %d' % (p, j + 1))
     print('live sheet row %d: #%d (A %s) verts %s window %s' % (i + 1, p, r[0], g[0], w))
     parents.append([x if k in (1, 2, 3, 14, 15) or k >= 16 else cell(x) for k, x in enumerate(r)])
 open(OUT + r'\borders_sheet_edits_atin255_new.tsv', 'wb').write(('\r\n'.join('\t'.join(x) for x in new) + '\r\n').encode())
