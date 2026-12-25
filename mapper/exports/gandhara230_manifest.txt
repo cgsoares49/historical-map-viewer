@@ -1,0 +1,43 @@
+EVENT PACKAGE: gandhara230   (built 2026-12-25)
+
+1) RUN (copies the draft files into canonical, with backups + verification):
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_gandhara230.ps1" -DryRun      (look first)
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_gandhara230.ps1"
+
+FILES THE SCRIPT COPIES:
+  POL070_120_gandhara230_draft.PRN             -> C:\My stuff\mapper\pols\120\POL070.PRN
+      120/070: new borders #116, #117; #24 #56 #63 #93 #115 visible from -230.5; count 115 -> 117
+  PAR065_120_gandhara230_draft.ASC             -> C:\My stuff\mapper\polareas\120\PAR065.ASC
+      120/065: #63 to Gandhara from -230.5; #64 ends -230.5, new #68 Gandhara + #69 Maurya
+  PAR070_120_gandhara230_draft.ASC             -> C:\My stuff\mapper\polareas\120\PAR070.ASC
+      120/070: #41 #44 #85 #87 #97 #98 #99 #100 #106 to Gandhara from -230.5; #82 ends -230.5, new #111 Gandhara + #112 Maurya; #107 ends -230.5, new #113 Gandhara + #114 Maurya
+  PAR075_120_gandhara230_draft.ASC             -> C:\My stuff\mapper\polareas\120\PAR075.ASC
+      120/075: #47 to Gandhara from -230.5
+  PAR065_125_gandhara230_draft.ASC             -> C:\My stuff\mapper\polareas\125\PAR065.ASC
+      125/065: #52 to Gandhara from -230.5
+  PAR070_125_gandhara230_draft.ASC             -> C:\My stuff\mapper\polareas\125\PAR070.ASC
+      125/070: #40 to Gandhara from -230.5
+  NIW070_120_gandhara230_draft.ASC             -> C:\My stuff\mapper\niw\120\NIW070.ASC
+      120/070: 46 river islands to Gandhara from -230.5
+  maurya_gandhara 70a.txt                      -> C:\My stuff\mapper\digin files\maurya_gandhara 70a.txt
+      digin backup   [new file]
+  maurya_gandhara 70b.txt                      -> C:\My stuff\mapper\digin files\maurya_gandhara 70b.txt
+      digin backup   [new file]
+
+2) PASTE BY HAND (workbooks cannot be scripted):
+  borders sheet: 2 NEW rows (A 6308, 6309)
+      where: ancient index.xlsx > borders: after your row 6307
+      from : exports\borders_sheet_edits_gandhara230_new.tsv
+  borders sheet: type -230.5 in 5 existing rows (120/070): #24 col X (row 1401), #56 col X (row 1431), #63 col M (row 1438), #93 col M (row 1466), #115 col V (row 1477); leave the stop cell blank
+      where: ancient index.xlsx > borders
+      from : exports\(typed by hand)
+  actions row A 13193
+      where: animation actions.xlsx > data: on the Linn India K cell row (sheet row 13194); paste from col A, K untouched
+      from : exports\actions_row_gandhara230.tsv
+
+NOTES:
+  - Gandhara = primaries #591, color 0. Date -230.5 matches your border row.
+  - Island NIW070 #4 (14% inside) stays Maurya.
+  - POL065 #33 is your border, already in place.
+
+3) Then tell Claude 'saved, check files' (I verify files byte-for-byte and the workbook rows).
