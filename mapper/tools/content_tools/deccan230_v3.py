@@ -39,7 +39,7 @@ rat = solid(unary_union([at["Rathikas"], fill(74.02, 18.45, 75.12, 20)]).buffer(
 sat = solid(unary_union([at["Satavahanas"], fill(78.2, 16.75, 80.2, 18), fill(80.0, 16.15, 80.85, 17.2)]).buffer(0.04).buffer(-0.04).difference(north))
 land = unary_union([g for t, i, n, g, a in ents if n != "UNKNOWN"]).buffer(0.002)
 S0 = at["Sala"]
-S0 = unary_union([S0, land.intersection(S0.buffer(0.5)).intersection(box(79.8, 15.3, 81.25, 16.12))])
+S0 = unary_union([S0, land.intersection(S0.buffer(0.5)).intersection(Polygon([(79.45, 15.7), (80.3, 15.55), (81.3, 15.65), (81.3, 16.12), (79.9, 16.12)]))])
 sala = big(unary_union([S0, S0.buffer(0.16).intersection(sat.buffer(0.16)).intersection(land)]).buffer(0.05).buffer(-0.05).difference(sat).difference(north)).simplify(0.01)
 km = lambda s: s.area * 111.32 * 110.57 * math.cos(math.radians(17))
 for n, s in (("Satavahanas", sat), ("Rathikas", rat), ("Sala", sala)): print(n, round(km(s)), "touches Maurya line:", s.distance(LineString(line)) < 0.01)
