@@ -1,0 +1,18 @@
+EVENT PACKAGE: hannqin230   (built 2026-12-26)
+
+1) RUN (copies the draft files into canonical, with backups + verification):
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_hannqin230.ps1" -DryRun      (look first)
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_hannqin230.ps1"
+
+FILES THE SCRIPT COPIES:
+  PAR120_110_hannqin230_draft.ASC              -> C:\My stuff\mapper\polareas\120\PAR110.ASC
+      120/110 #570 Hann becomes Qin from -230.5
+  POL110_120_hannqin230_draft.PRN              -> C:\My stuff\mapper\pols\120\POL110.PRN
+      120/110 nine Hann-Qin lines off from -230.5
+
+2) PASTE BY HAND (workbooks cannot be scripted):
+
+NOTES:
+  - sheets: Claude writes them after the copy
+
+3) Then tell Claude 'saved, check files' (I verify files byte-for-byte and the workbook rows).
