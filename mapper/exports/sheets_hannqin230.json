@@ -1,0 +1,229 @@
+[
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "borders",
+  "a": 2418,
+  "cell": "N",
+  "old": "",
+  "new": -230.5,
+  "when": [
+   {
+    "col": "D",
+    "value": "120/110"
+   },
+   {
+    "col": "E",
+    "value": "220"
+   }
+  ]
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "borders",
+  "a": 2419,
+  "cell": "N",
+  "old": "",
+  "new": -230.5,
+  "when": [
+   {
+    "col": "D",
+    "value": "120/110"
+   },
+   {
+    "col": "E",
+    "value": "221"
+   }
+  ]
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "borders",
+  "a": 2421,
+  "cell": "L",
+  "old": "",
+  "new": -230.5,
+  "when": [
+   {
+    "col": "D",
+    "value": "120/110"
+   },
+   {
+    "col": "E",
+    "value": "223"
+   }
+  ]
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "borders",
+  "a": 3350,
+  "cell": "L",
+  "old": "",
+  "new": -230.5,
+  "when": [
+   {
+    "col": "D",
+    "value": "120/110"
+   },
+   {
+    "col": "E",
+    "value": "535"
+   }
+  ]
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "borders",
+  "a": 3351,
+  "cell": "L",
+  "old": "",
+  "new": -230.5,
+  "when": [
+   {
+    "col": "D",
+    "value": "120/110"
+   },
+   {
+    "col": "E",
+    "value": "536"
+   }
+  ]
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "borders",
+  "a": 3547,
+  "cell": "U",
+  "old": "",
+  "new": -230.5,
+  "when": [
+   {
+    "col": "D",
+    "value": "120/110"
+   },
+   {
+    "col": "E",
+    "value": "557"
+   }
+  ]
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "borders",
+  "a": 5400,
+  "cell": "N",
+  "old": "",
+  "new": -230.5,
+  "when": [
+   {
+    "col": "D",
+    "value": "120/110"
+   },
+   {
+    "col": "E",
+    "value": "667"
+   }
+  ]
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "borders",
+  "a": 5482,
+  "cell": "L",
+  "old": "",
+  "new": -230.5,
+  "when": [
+   {
+    "col": "D",
+    "value": "120/110"
+   },
+   {
+    "col": "E",
+    "value": "677"
+   }
+  ]
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "borders",
+  "a": 6304,
+  "cell": "L",
+  "old": "",
+  "new": -230.5,
+  "when": [
+   {
+    "col": "D",
+    "value": "120/110"
+   },
+   {
+    "col": "E",
+    "value": "793"
+   }
+  ]
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13196,
+  "row": 13197,
+  "when": {
+   "col": "K",
+   "value": "(-230) Qin absorbs Hann (Histodome)"
+  },
+  "cell": "A",
+  "old": "",
+  "new": 13196
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13196,
+  "row": 13197,
+  "when": {
+   "col": "K",
+   "value": "(-230) Qin absorbs Hann (Histodome)"
+  },
+  "cell": "B",
+  "old": "",
+  "new": 46382
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13196,
+  "row": 13197,
+  "when": {
+   "col": "K",
+   "value": "(-230) Qin absorbs Hann (Histodome)"
+  },
+  "cell": "C",
+  "old": "",
+  "new": -230.5
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13196,
+  "row": 13197,
+  "when": {
+   "col": "K",
+   "value": "(-230) Qin absorbs Hann (Histodome)"
+  },
+  "cell": "E",
+  "old": "",
+  "new": "Qin annexes Hann; Hann is extinguished (Histodome 230 BC, 17th year of King Zheng of Qin, legend \u79e6\u706d\u97e9; date a guess)"
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13196,
+  "row": 13197,
+  "when": {
+   "col": "K",
+   "value": "(-230) Qin absorbs Hann (Histodome)"
+  },
+  "cell": "G",
+  "old": "",
+  "new": "120/110"
+ }
+]

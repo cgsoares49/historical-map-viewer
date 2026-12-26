@@ -1,0 +1,156 @@
+﻿[
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "borders",
+        "a":  2418,
+        "cell":  "N",
+        "address":  "N1888",
+        "old":  null,
+        "new":  -230.5,
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "borders",
+        "a":  2419,
+        "cell":  "N",
+        "address":  "N1889",
+        "old":  null,
+        "new":  -230.5,
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "borders",
+        "a":  2421,
+        "cell":  "L",
+        "address":  "L1891",
+        "old":  null,
+        "new":  -230.5,
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "borders",
+        "a":  3350,
+        "cell":  "L",
+        "address":  "L2155",
+        "old":  null,
+        "new":  -230.5,
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "borders",
+        "a":  3351,
+        "cell":  "L",
+        "address":  "L2156",
+        "old":  null,
+        "new":  -230.5,
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "borders",
+        "a":  3547,
+        "cell":  "U",
+        "address":  "U2175",
+        "old":  null,
+        "new":  -230.5,
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "borders",
+        "a":  5400,
+        "cell":  "N",
+        "address":  "N2271",
+        "old":  null,
+        "new":  -230.5,
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "borders",
+        "a":  5482,
+        "cell":  "L",
+        "address":  "L2281",
+        "old":  null,
+        "new":  -230.5,
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "borders",
+        "a":  6304,
+        "cell":  "L",
+        "address":  "L2397",
+        "old":  null,
+        "new":  -230.5,
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13196,
+        "cell":  "A",
+        "address":  "A13197",
+        "old":  null,
+        "new":  13196,
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13196,
+        "cell":  "B",
+        "address":  "B13197",
+        "old":  null,
+        "new":  46382,
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13196,
+        "cell":  "C",
+        "address":  "C13197",
+        "old":  null,
+        "new":  -230.5,
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13196,
+        "cell":  "E",
+        "address":  "E13197",
+        "old":  null,
+        "new":  "Qin annexes Hann; Hann is extinguished (Histodome 230 BC, 17th year of King Zheng of Qin, legend 秦灭韩; date a guess)",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13196,
+        "cell":  "G",
+        "address":  "G13197",
+        "old":  null,
+        "new":  "120/110",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    }
+]
