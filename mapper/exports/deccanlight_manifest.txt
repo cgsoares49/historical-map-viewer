@@ -1,0 +1,24 @@
+EVENT PACKAGE: deccanlight   (built 2026-12-26)
+
+1) RUN (copies the draft files into canonical, with backups + verification):
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_deccanlight.ps1" -DryRun      (look first)
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_deccanlight.ps1"
+
+FILES THE SCRIPT COPIES:
+  POL075_100_deccanlight_draft.PRN             -> C:\My stuff\mapper\pols\100\POL075.PRN
+      100/075: #10 lit from -230.5; #11 off from -230.5
+  POL080_100_deccanlight_draft.PRN             -> C:\My stuff\mapper\pols\100\POL080.PRN
+      100/080: #3 off from -230.5
+
+2) PASTE BY HAND (workbooks cannot be scripted):
+  borders row A 4971 (100/075 #10)
+      where: ancient index.xlsx > borders: paste from column A over A 4971
+      from : exports\borders_sheet_edit_deccanlight_A4971.tsv
+  borders row A 4972 (100/075 #11)
+      where: ancient index.xlsx > borders: paste from column A over A 4972
+      from : exports\borders_sheet_edit_deccanlight_A4972.tsv
+  borders row A 4974 (100/080 #3)
+      where: ancient index.xlsx > borders: paste from column A over A 4974
+      from : exports\borders_sheet_edit_deccanlight_A4974.tsv
+
+3) Then tell Claude 'saved, check files' (I verify files byte-for-byte and the workbook rows).
