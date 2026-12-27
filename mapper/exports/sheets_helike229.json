@@ -1,0 +1,860 @@
+[
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13197,
+  "row": 13198,
+  "cell": "B",
+  "old": "",
+  "new": "12/27/2026",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13198,
+  "row": 13199,
+  "cell": "A",
+  "old": "",
+  "new": "13198",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13198,
+  "row": 13199,
+  "cell": "B",
+  "old": "",
+  "new": "12/27/2026",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13198,
+  "row": 13199,
+  "cell": "C",
+  "old": "",
+  "new": "-229.2",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13198,
+  "row": 13199,
+  "cell": "E",
+  "old": "",
+  "new": "exp of the king of the Oretani (Orissi) from the upper Baetis to relieve Elche; routs Hamilcar Barca (route a guess)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13198,
+  "row": 13199,
+  "cell": "F",
+  "old": "",
+  "new": "-228.9",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13198,
+  "row": 13199,
+  "cell": "G",
+  "old": "",
+  "new": "125/355",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13198,
+  "row": 13199,
+  "cell": "D",
+  "old": "",
+  "new": "oretani0229_1",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13199,
+  "row": 13200,
+  "cell": "A",
+  "old": "",
+  "new": "13199",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13199,
+  "row": 13200,
+  "cell": "B",
+  "old": "",
+  "new": "12/27/2026",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13199,
+  "row": 13200,
+  "cell": "C",
+  "old": "",
+  "new": "-229.1",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13199,
+  "row": 13200,
+  "cell": "E",
+  "old": "",
+  "new": "change name of Carthage army to \"Army of Hasdrubal\"",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13199,
+  "row": 13200,
+  "cell": "F",
+  "old": "",
+  "new": "-229.0",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13199,
+  "row": 13200,
+  "cell": "G",
+  "old": "",
+  "new": "125/355",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13200,
+  "row": 13201,
+  "cell": "A",
+  "old": "",
+  "new": "13200",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13200,
+  "row": 13201,
+  "cell": "B",
+  "old": "",
+  "new": "12/27/2026",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13200,
+  "row": 13201,
+  "cell": "C",
+  "old": "",
+  "new": "-229.1",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13200,
+  "row": 13201,
+  "cell": "E",
+  "old": "",
+  "new": "battle of Helike: the Oretani rout Hamilcar Barca, who drowns in the flight (Helike battle mark)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13200,
+  "row": 13201,
+  "cell": "F",
+  "old": "",
+  "new": "-209.1",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13200,
+  "row": 13201,
+  "cell": "G",
+  "old": "",
+  "new": "125/355",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6206,
+  "row": 6207,
+  "cell": "A",
+  "old": "",
+  "new": "6206",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6206,
+  "row": 6207,
+  "cell": "B",
+  "old": "",
+  "new": "12/27/2026",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6206,
+  "row": 6207,
+  "cell": "C",
+  "old": "",
+  "new": "carthage0229_1",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6206,
+  "row": 6207,
+  "cell": "D",
+  "old": "",
+  "new": "-229.3",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6206,
+  "row": 6207,
+  "cell": "E",
+  "old": "",
+  "new": "-229.1",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6206,
+  "row": 6207,
+  "cell": "F",
+  "old": "",
+  "new": "exp of Hamilcar to besiege Elche",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6206,
+  "row": 6207,
+  "cell": "G",
+  "old": "",
+  "new": "125/355",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6206,
+  "row": 6207,
+  "cell": "H",
+  "old": "",
+  "new": "37",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6206,
+  "row": 6207,
+  "cell": "I",
+  "old": "",
+  "new": "48",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6207,
+  "row": 6208,
+  "cell": "A",
+  "old": "",
+  "new": "6207",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6207,
+  "row": 6208,
+  "cell": "B",
+  "old": "",
+  "new": "12/27/2026",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6207,
+  "row": 6208,
+  "cell": "C",
+  "old": "",
+  "new": "oretani0229_1",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6207,
+  "row": 6208,
+  "cell": "D",
+  "old": "",
+  "new": "-229.2",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6207,
+  "row": 6208,
+  "cell": "E",
+  "old": "",
+  "new": "-228.9",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6207,
+  "row": 6208,
+  "cell": "F",
+  "old": "",
+  "new": "exp of the king of the Oretani (Orissi) from the upper Baetis to relieve Elche; routs Hamilcar Barca (route a guess)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6207,
+  "row": 6208,
+  "cell": "G",
+  "old": "",
+  "new": "125/355",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6207,
+  "row": 6208,
+  "cell": "H",
+  "old": "",
+  "new": "38",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6207,
+  "row": 6208,
+  "cell": "I",
+  "old": "",
+  "new": "49",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": 1155,
+  "row": 1050,
+  "cell": "A",
+  "old": "",
+  "new": "1155",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": 1155,
+  "row": 1050,
+  "cell": "B",
+  "old": "",
+  "new": "=CONCATENATE(5*ROUNDDOWN( (90+G1050)/5,0),\"/\",5*ROUNDDOWN((360+F1050)/5,0))",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": 1155,
+  "row": 1050,
+  "cell": "C",
+  "old": "",
+  "new": "125/355",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": 1155,
+  "row": 1050,
+  "cell": "D",
+  "old": "",
+  "new": "Helike (battle)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": 1155,
+  "row": 1050,
+  "cell": "E",
+  "old": "",
+  "new": "1047",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": 1155,
+  "row": 1050,
+  "cell": "F",
+  "old": "",
+  "new": "=K1050",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": 1155,
+  "row": 1050,
+  "cell": "G",
+  "old": "",
+  "new": "=L1050",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": 1155,
+  "row": 1050,
+  "cell": "K",
+  "old": "",
+  "new": "-0.735",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": 1155,
+  "row": 1050,
+  "cell": "L",
+  "old": "",
+  "new": "38.095",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": 1155,
+  "row": 1050,
+  "cell": "N",
+  "old": "",
+  "new": "-229.1",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": 1155,
+  "row": 1050,
+  "cell": "O",
+  "old": "",
+  "new": "-209.1",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": 1155,
+  "row": 1050,
+  "cell": "P",
+  "old": "",
+  "new": "12/27/26",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": 1155,
+  "row": 1050,
+  "cell": "Q",
+  "old": "",
+  "new": "Battle of Helike: Hamilcar Barca, besieging Helike (Elche), is tricked and routed by the king of the Oretani (Orissi) marching to its relief and drowns in a river, having drawn the pursuit away from his sons; Hasdrubal succeeds him (Diod. 25.10; NCAH VIII.2 p 23; CAH VII.24 p 787), winter 229/8; battle site unknown, point guessed on the Segura; stop = start + 20 yrs",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "card15",
+  "row": 828,
+  "cell": "A",
+  "old": "",
+  "new": "125/355",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "card15",
+  "row": 828,
+  "cell": "B",
+  "old": "",
+  "new": "15",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "card15",
+  "row": 828,
+  "cell": "C",
+  "old": "",
+  "new": "-0.735",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "card15",
+  "row": 828,
+  "cell": "D",
+  "old": "",
+  "new": "38.095",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "card15",
+  "row": 828,
+  "cell": "E",
+  "old": "",
+  "new": "1",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "card15",
+  "row": 828,
+  "cell": "F",
+  "old": "",
+  "new": "-229.1",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "card15",
+  "row": 828,
+  "cell": "G",
+  "old": "",
+  "new": "-209.1",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "card15",
+  "row": 828,
+  "cell": "H",
+  "old": "",
+  "new": "Helike (battle)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "card15",
+  "row": 828,
+  "cell": "I",
+  "old": "",
+  "new": "1047",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "card15",
+  "row": 828,
+  "cell": "J",
+  "old": "",
+  "new": "-1",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "card15",
+  "row": 828,
+  "cell": "K",
+  "old": "",
+  "new": "7",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient secondaries.xlsx",
+  "sheet": "admins",
+  "a": "admin",
+  "row": 3064,
+  "cell": "A",
+  "old": "",
+  "new": "Iberians",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient secondaries.xlsx",
+  "sheet": "admins",
+  "a": "admin",
+  "row": 3064,
+  "cell": "B",
+  "old": "",
+  "new": "Iberians - Army of the Oretani",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient secondaries.xlsx",
+  "sheet": "admins",
+  "a": "admin",
+  "row": 3064,
+  "cell": "C",
+  "old": "",
+  "new": "1",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient secondaries.xlsx",
+  "sheet": "admins",
+  "a": "admin",
+  "row": 3064,
+  "cell": "E",
+  "old": "",
+  "new": "-229.2",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ }
+]

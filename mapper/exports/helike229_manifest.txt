@@ -1,0 +1,24 @@
+EVENT PACKAGE: helike229   (built 2026-12-27)
+
+1) RUN (copies the draft files into canonical, with backups + verification):
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_helike229.ps1" -DryRun      (look first)
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_helike229.ps1"
+
+FILES THE SCRIPT COPIES:
+  POL355_125_helike229_draft.PRN               -> C:\My stuff\mapper\pols\125\POL355.PRN
+      125/355: NEW POL 37 siege (your digin), 38 Oretani march, 39 rout
+  PAR355_125_helike229_draft.ASC               -> C:\My stuff\mapper\polareas\125\PAR355.ASC
+      125/355: NEW #48 siege (Hamilcar -229.3..-229.1, then Hasdrubal -229.1..-229.0), #49 Oretani -229.2..-229.0, #50 rout -229.1..-229.0
+  CIT355_helike229_draft.TXT                   -> C:\My stuff\mapper\cities\125\CIT355.TXT
+      CIT355: NEW entry 15 'Helike (battle)' -229.1..-209.1
+  oretani0229_1.txt                            -> C:\My stuff\mapper\digin files\oretani0229_1.txt
+      digin backup: Oretani march   [new file]
+  carthage0229_2.txt                           -> C:\My stuff\mapper\digin files\carthage0229_2.txt
+      digin backup: Hamilcar rout   [new file]
+
+2) PASTE BY HAND (workbooks cannot be scripted):
+
+NOTES:
+  - Claude writes the workbook rows after 'check files'; open cities.xlsx too (transients, actions, admins, cities, cards).
+
+3) Then tell Claude 'saved, check files' (I verify files byte-for-byte and the workbook rows).
