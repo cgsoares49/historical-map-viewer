@@ -1,0 +1,1159 @@
+﻿[
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6210,
+        "row":  6211,
+        "cell":  "A",
+        "old":  "",
+        "new":  "6210",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6210,
+        "row":  6211,
+        "cell":  "B",
+        "old":  "",
+        "new":  "12/28/2026",
+        "when":  {
+                     "col":  "B",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6210,
+        "row":  6211,
+        "cell":  "C",
+        "old":  "",
+        "new":  "achaea0229_1",
+        "when":  {
+                     "col":  "C",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6210,
+        "row":  6211,
+        "cell":  "D",
+        "old":  "",
+        "new":  "-229.6",
+        "when":  {
+                     "col":  "D",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6210,
+        "row":  6211,
+        "cell":  "E",
+        "old":  "",
+        "new":  "-229.4",
+        "when":  {
+                     "col":  "E",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6210,
+        "row":  6211,
+        "cell":  "F",
+        "old":  "",
+        "new":  "naval exp of the Achaean fleet (with Achaeans and Aetolians aboard) from Patrae past Leucas and west of Paxos to relieve Corcyra (guess route)",
+        "when":  {
+                     "col":  "F",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6210,
+        "row":  6211,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/20",
+        "when":  {
+                     "col":  "G",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6210,
+        "row":  6211,
+        "cell":  "H",
+        "old":  "",
+        "new":  "1104",
+        "when":  {
+                     "col":  "H",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6210,
+        "row":  6211,
+        "cell":  "I",
+        "old":  "",
+        "new":  "1149",
+        "when":  {
+                     "col":  "I",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6211,
+        "row":  6212,
+        "cell":  "A",
+        "old":  "",
+        "new":  "6211",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6211,
+        "row":  6212,
+        "cell":  "B",
+        "old":  "",
+        "new":  "12/28/2026",
+        "when":  {
+                     "col":  "B",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6211,
+        "row":  6212,
+        "cell":  "C",
+        "old":  "",
+        "new":  "acarnania0229_1",
+        "when":  {
+                     "col":  "C",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6211,
+        "row":  6212,
+        "cell":  "D",
+        "old":  "",
+        "new":  "-229.5",
+        "when":  {
+                     "col":  "D",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6211,
+        "row":  6212,
+        "cell":  "E",
+        "old":  "",
+        "new":  "-229.3",
+        "when":  {
+                     "col":  "E",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6211,
+        "row":  6212,
+        "cell":  "F",
+        "old":  "",
+        "new":  "naval exp of seven Acarnanian ships from Anactorium to join the Illyrians off Paxos (guess route)",
+        "when":  {
+                     "col":  "F",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6211,
+        "row":  6212,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/20",
+        "when":  {
+                     "col":  "G",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6211,
+        "row":  6212,
+        "cell":  "H",
+        "old":  "",
+        "new":  "1105",
+        "when":  {
+                     "col":  "H",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6211,
+        "row":  6212,
+        "cell":  "I",
+        "old":  "",
+        "new":  "1150",
+        "when":  {
+                     "col":  "I",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6212,
+        "row":  6213,
+        "cell":  "A",
+        "old":  "",
+        "new":  "6212",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6212,
+        "row":  6213,
+        "cell":  "B",
+        "old":  "",
+        "new":  "12/28/2026",
+        "when":  {
+                     "col":  "B",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6212,
+        "row":  6213,
+        "cell":  "C",
+        "old":  "",
+        "new":  "illyria0229_3a\u0026b",
+        "when":  {
+                     "col":  "C",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6212,
+        "row":  6213,
+        "cell":  "D",
+        "old":  "",
+        "new":  "-229.5",
+        "when":  {
+                     "col":  "D",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6212,
+        "row":  6213,
+        "cell":  "E",
+        "old":  "",
+        "new":  "-229.3",
+        "when":  {
+                     "col":  "E",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6212,
+        "row":  6213,
+        "cell":  "F",
+        "old":  "",
+        "new":  "naval exp of Illyrian lembi (Teuta) from off Corcyra, joined by the Acarnanians, to meet the Achaean fleet off Paxos (guess route)",
+        "when":  {
+                     "col":  "F",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6212,
+        "row":  6213,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/15",
+        "when":  {
+                     "col":  "G",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6212,
+        "row":  6213,
+        "cell":  "H",
+        "old":  "",
+        "new":  "295",
+        "when":  {
+                     "col":  "H",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6212,
+        "row":  6213,
+        "cell":  "I",
+        "old":  "",
+        "new":  "330",
+        "when":  {
+                     "col":  "I",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6212,
+        "row":  6213,
+        "cell":  "J",
+        "old":  "",
+        "new":  "125/20",
+        "when":  {
+                     "col":  "J",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6212,
+        "row":  6213,
+        "cell":  "K",
+        "old":  "",
+        "new":  "1106",
+        "when":  {
+                     "col":  "K",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6212,
+        "row":  6213,
+        "cell":  "L",
+        "old":  "",
+        "new":  "1151",
+        "when":  {
+                     "col":  "L",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13203,
+        "row":  13204,
+        "cell":  "A",
+        "old":  "",
+        "new":  "13203",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13203,
+        "row":  13204,
+        "cell":  "B",
+        "old":  "",
+        "new":  "12/28/2026",
+        "when":  {
+                     "col":  "B",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13203,
+        "row":  13204,
+        "cell":  "C",
+        "old":  "",
+        "new":  "-229.6",
+        "when":  {
+                     "col":  "C",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13203,
+        "row":  13204,
+        "cell":  "D",
+        "old":  "",
+        "new":  "achaea0229_1",
+        "when":  {
+                     "col":  "D",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13203,
+        "row":  13204,
+        "cell":  "E",
+        "old":  "",
+        "new":  "naval exp of the Achaean fleet (with Achaeans and Aetolians aboard) from Patrae past Leucas and west of Paxos to relieve Corcyra (guess route)",
+        "when":  {
+                     "col":  "E",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13203,
+        "row":  13204,
+        "cell":  "F",
+        "old":  "",
+        "new":  "-229.4",
+        "when":  {
+                     "col":  "F",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13203,
+        "row":  13204,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/20",
+        "when":  {
+                     "col":  "G",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13204,
+        "row":  13205,
+        "cell":  "A",
+        "old":  "",
+        "new":  "13204",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13204,
+        "row":  13205,
+        "cell":  "B",
+        "old":  "",
+        "new":  "12/28/2026",
+        "when":  {
+                     "col":  "B",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13204,
+        "row":  13205,
+        "cell":  "C",
+        "old":  "",
+        "new":  "-229.5",
+        "when":  {
+                     "col":  "C",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13204,
+        "row":  13205,
+        "cell":  "D",
+        "old":  "",
+        "new":  "acarnania0229_1",
+        "when":  {
+                     "col":  "D",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13204,
+        "row":  13205,
+        "cell":  "E",
+        "old":  "",
+        "new":  "naval exp of seven Acarnanian ships from Anactorium to join the Illyrians off Paxos (guess route)",
+        "when":  {
+                     "col":  "E",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13204,
+        "row":  13205,
+        "cell":  "F",
+        "old":  "",
+        "new":  "-229.3",
+        "when":  {
+                     "col":  "F",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13204,
+        "row":  13205,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/20",
+        "when":  {
+                     "col":  "G",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13205,
+        "row":  13206,
+        "cell":  "A",
+        "old":  "",
+        "new":  "13205",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13205,
+        "row":  13206,
+        "cell":  "B",
+        "old":  "",
+        "new":  "12/28/2026",
+        "when":  {
+                     "col":  "B",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13205,
+        "row":  13206,
+        "cell":  "C",
+        "old":  "",
+        "new":  "-229.5",
+        "when":  {
+                     "col":  "C",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13205,
+        "row":  13206,
+        "cell":  "D",
+        "old":  "",
+        "new":  "illyria0229_3a\u0026b",
+        "when":  {
+                     "col":  "D",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13205,
+        "row":  13206,
+        "cell":  "E",
+        "old":  "",
+        "new":  "naval exp of Illyrian lembi (Teuta) from off Corcyra, joined by the Acarnanians, to meet the Achaean fleet off Paxos (guess route)",
+        "when":  {
+                     "col":  "E",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13205,
+        "row":  13206,
+        "cell":  "F",
+        "old":  "",
+        "new":  "-229.3",
+        "when":  {
+                     "col":  "F",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13205,
+        "row":  13206,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/15",
+        "when":  {
+                     "col":  "G",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13205,
+        "row":  13206,
+        "cell":  "H",
+        "old":  "",
+        "new":  "125/20",
+        "when":  {
+                     "col":  "H",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13206,
+        "row":  13207,
+        "cell":  "A",
+        "old":  "",
+        "new":  "13206",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13206,
+        "row":  13207,
+        "cell":  "B",
+        "old":  "",
+        "new":  "12/28/2026",
+        "when":  {
+                     "col":  "B",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13206,
+        "row":  13207,
+        "cell":  "C",
+        "old":  "",
+        "new":  "-229.5",
+        "when":  {
+                     "col":  "C",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13206,
+        "row":  13207,
+        "cell":  "E",
+        "old":  "",
+        "new":  "battle off Paxos: the Illyrians, reinforced by the Acarnanians, defeat the Achaean fleet (Paxos battle mark)",
+        "when":  {
+                     "col":  "E",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13206,
+        "row":  13207,
+        "cell":  "F",
+        "old":  "",
+        "new":  "-209.5",
+        "when":  {
+                     "col":  "F",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13206,
+        "row":  13207,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/20",
+        "when":  {
+                     "col":  "G",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cities",
+        "a":  1156,
+        "row":  1051,
+        "cell":  "A",
+        "old":  "",
+        "new":  "1156",
+        "when":  {
+                     "col":  "D",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cities",
+        "a":  1156,
+        "row":  1051,
+        "cell":  "B",
+        "old":  "",
+        "new":  "=CONCATENATE(5*ROUNDDOWN( (90+G1051)/5,0),\"/0\",5*ROUNDDOWN(F1051/5,0))",
+        "when":  {
+                     "col":  "D",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cities",
+        "a":  1156,
+        "row":  1051,
+        "cell":  "C",
+        "old":  "",
+        "new":  "125/020",
+        "when":  {
+                     "col":  "D",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cities",
+        "a":  1156,
+        "row":  1051,
+        "cell":  "D",
+        "old":  "",
+        "new":  "Paxos (battle)",
+        "when":  {
+                     "col":  "D",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cities",
+        "a":  1156,
+        "row":  1051,
+        "cell":  "E",
+        "old":  "",
+        "new":  "1048",
+        "when":  {
+                     "col":  "D",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cities",
+        "a":  1156,
+        "row":  1051,
+        "cell":  "F",
+        "old":  "",
+        "new":  "=K1051",
+        "when":  {
+                     "col":  "D",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cities",
+        "a":  1156,
+        "row":  1051,
+        "cell":  "G",
+        "old":  "",
+        "new":  "=L1051",
+        "when":  {
+                     "col":  "D",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cities",
+        "a":  1156,
+        "row":  1051,
+        "cell":  "K",
+        "old":  "",
+        "new":  "20.112",
+        "when":  {
+                     "col":  "D",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cities",
+        "a":  1156,
+        "row":  1051,
+        "cell":  "L",
+        "old":  "",
+        "new":  "39.272",
+        "when":  {
+                     "col":  "D",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cities",
+        "a":  1156,
+        "row":  1051,
+        "cell":  "N",
+        "old":  "",
+        "new":  "-229.5",
+        "when":  {
+                     "col":  "D",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cities",
+        "a":  1156,
+        "row":  1051,
+        "cell":  "O",
+        "old":  "",
+        "new":  "-209.5",
+        "when":  {
+                     "col":  "D",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cities",
+        "a":  1156,
+        "row":  1051,
+        "cell":  "P",
+        "old":  "",
+        "new":  "12/28/26",
+        "when":  {
+                     "col":  "D",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cities",
+        "a":  1156,
+        "row":  1051,
+        "cell":  "Q",
+        "old":  "",
+        "new":  "Battle of Paxos: Illyrians reinforced by seven Acarnanian ships defeat ten Achaean ships carrying Achaeans and Aetolians, taking four and sinking one with Margos of Keryneia; Corcyra then capitulates (CAH VII.26 p 833; Wiki \"Battle of Paxos\" 12/28/26); point guessed off the N end of Paxos; stop = start + 20 yrs",
+        "when":  {
+                     "col":  "D",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cards",
+        "a":  "card123",
+        "row":  550,
+        "cell":  "A",
+        "old":  "",
+        "new":  "125/020",
+        "when":  {
+                     "col":  "H",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cards",
+        "a":  "card123",
+        "row":  550,
+        "cell":  "B",
+        "old":  "",
+        "new":  "123",
+        "when":  {
+                     "col":  "H",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cards",
+        "a":  "card123",
+        "row":  550,
+        "cell":  "C",
+        "old":  "",
+        "new":  "20.112",
+        "when":  {
+                     "col":  "H",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cards",
+        "a":  "card123",
+        "row":  550,
+        "cell":  "D",
+        "old":  "",
+        "new":  "39.272",
+        "when":  {
+                     "col":  "H",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cards",
+        "a":  "card123",
+        "row":  550,
+        "cell":  "E",
+        "old":  "",
+        "new":  "1",
+        "when":  {
+                     "col":  "H",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cards",
+        "a":  "card123",
+        "row":  550,
+        "cell":  "F",
+        "old":  "",
+        "new":  "-229.5",
+        "when":  {
+                     "col":  "H",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cards",
+        "a":  "card123",
+        "row":  550,
+        "cell":  "G",
+        "old":  "",
+        "new":  "-209.5",
+        "when":  {
+                     "col":  "H",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cards",
+        "a":  "card123",
+        "row":  550,
+        "cell":  "H",
+        "old":  "",
+        "new":  "Paxos (battle)",
+        "when":  {
+                     "col":  "H",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cards",
+        "a":  "card123",
+        "row":  550,
+        "cell":  "I",
+        "old":  "",
+        "new":  "1048",
+        "when":  {
+                     "col":  "H",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cards",
+        "a":  "card123",
+        "row":  550,
+        "cell":  "J",
+        "old":  "",
+        "new":  "-1",
+        "when":  {
+                     "col":  "H",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cards",
+        "a":  "card123",
+        "row":  550,
+        "cell":  "K",
+        "old":  "",
+        "new":  "7",
+        "when":  {
+                     "col":  "H",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient secondaries.xlsx",
+        "sheet":  "admins",
+        "a":  "admin-ach",
+        "row":  42,
+        "cell":  "E",
+        "old":  "",
+        "new":  "-229.6",
+        "when":  {
+                     "col":  "F",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient secondaries.xlsx",
+        "sheet":  "admins",
+        "a":  "admin-ach",
+        "row":  42,
+        "cell":  "C",
+        "old":  "",
+        "new":  "23",
+        "when":  {
+                     "col":  "F",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient secondaries.xlsx",
+        "sheet":  "admins",
+        "a":  "admin-aca",
+        "row":  2,
+        "cell":  "A",
+        "old":  "",
+        "new":  "Acarnania",
+        "when":  {
+                     "col":  "F",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient secondaries.xlsx",
+        "sheet":  "admins",
+        "a":  "admin-aca",
+        "row":  2,
+        "cell":  "B",
+        "old":  "",
+        "new":  "Acarnania - Naval expedition",
+        "when":  {
+                     "col":  "F",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient secondaries.xlsx",
+        "sheet":  "admins",
+        "a":  "admin-aca",
+        "row":  2,
+        "cell":  "C",
+        "old":  "",
+        "new":  "1",
+        "when":  {
+                     "col":  "F",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient secondaries.xlsx",
+        "sheet":  "admins",
+        "a":  "admin-aca",
+        "row":  2,
+        "cell":  "E",
+        "old":  "",
+        "new":  "-229.5",
+        "when":  {
+                     "col":  "F",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient secondaries.xlsx",
+        "sheet":  "admins",
+        "a":  "admin-ach",
+        "row":  42,
+        "cell":  "B",
+        "old":  "Achaean League - ",
+        "new":  "Achaean League - Naval expedition",
+        "when":  {
+                     "col":  "A",
+                     "value":  "Achaea"
+                 }
+    }
+]
