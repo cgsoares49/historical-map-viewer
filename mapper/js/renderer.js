@@ -76,7 +76,7 @@ const SENTINEL_FROM = -2500;
 const HATCH_STRIPE_COLOR        = '#7f7f7f';
 const HATCH_PERIOD_PX           = 8;    // cross-hatch repeat spacing (was 4 for the single diagonal; doubled so two diagonals keep the same line density)
 const HATCH_MIN_BBOX_PX         = 8;    // below this on-screen size (narrower dimension), skip hatching entirely
-const HATCH_COLOR_DIST_THRESHOLD = 40;  // max Euclidean RGB distance still counted as "nearly the same color"
+const HATCH_COLOR_DIST_THRESHOLD = 20;  // max Euclidean RGB distance still counted as "nearly the same color"
                                          // (real offset-only pairs measured ~12-15; different entities / water are 100+)
 
 // SAFETY SWITCH: keep this false in any build going through deploy.ps1/MAPPER
@@ -364,7 +364,7 @@ class MapRenderer {
         // OTHER'S color instead of the actual (often unfriendly / very
         // different) territory underneath both (reported 2026-08-10).
         for (const p of prepared) {
-            if (!p.isTransient) continue;
+            if (!p.isTransient || !this.showOverlayHatch) continue;   // "Overlay hatch" box also controls army hatch
             const bbox = this._pixelBBox(projection, p.combined);
             if (Math.min(bbox.w, bbox.h) < HATCH_MIN_BBOX_PX) continue;
             const rgb = this._colors.resolve(p.dateMatch);
