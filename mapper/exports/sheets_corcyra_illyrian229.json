@@ -1,0 +1,80 @@
+[
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13207,
+  "row": 13208,
+  "cell": "A",
+  "old": "",
+  "new": "13207",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13207,
+  "row": 13208,
+  "cell": "B",
+  "old": "",
+  "new": "12/28/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13207,
+  "row": 13208,
+  "cell": "C",
+  "old": "",
+  "new": "-229.4",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13207,
+  "row": 13208,
+  "cell": "E",
+  "old": "",
+  "new": "Corcyra capitulates and takes an Illyrian garrison under Demetrius of Pharos; the island passes to the Illyrian Kingdom",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13207,
+  "row": 13208,
+  "cell": "G",
+  "old": "",
+  "new": "125/15",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13207,
+  "row": 13208,
+  "cell": "H",
+  "old": "",
+  "new": "125/20",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ }
+]

@@ -1,0 +1,28 @@
+﻿[
+ {
+  "book": "ancient secondaries.xlsx",
+  "sheet": "admins",
+  "a": "admin-cor",
+  "row": 3101,
+  "cell": "B",
+  "old": "Illyrian Kingdom -  (see islands)",
+  "new": "Illyrian Kingdom - Corcyra",
+  "when": {
+   "col": "C",
+   "value": "13"
+  }
+ },
+ {
+  "book": "ancient secondaries.xlsx",
+  "sheet": "admins",
+  "a": "admin-cor",
+  "row": 3101,
+  "cell": "E",
+  "old": "",
+  "new": "-229.4",
+  "when": {
+   "col": "C",
+   "value": "13"
+  }
+ }
+]
