@@ -1,0 +1,112 @@
+﻿[
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13222,
+        "cell":  "A",
+        "address":  "A13223",
+        "old":  null,
+        "new":  "13222",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13222,
+        "cell":  "B",
+        "address":  "B13223",
+        "old":  null,
+        "new":  "12/28/2026",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13222,
+        "cell":  "C",
+        "address":  "C13223",
+        "old":  null,
+        "new":  "-229.5",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13222,
+        "cell":  "E",
+        "address":  "E13223",
+        "old":  null,
+        "new":  "Argos and Phlius join the Achaean League after their tyrants abdicate (date a guess; Hermione already a member)",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13222,
+        "cell":  "G",
+        "address":  "G13223",
+        "old":  null,
+        "new":  "125/20",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13223,
+        "cell":  "A",
+        "address":  "A13224",
+        "old":  null,
+        "new":  "13223",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13223,
+        "cell":  "B",
+        "address":  "B13224",
+        "old":  null,
+        "new":  "12/28/2026",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13223,
+        "cell":  "C",
+        "address":  "C13224",
+        "old":  null,
+        "new":  "-228.7",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13223,
+        "cell":  "E",
+        "address":  "E13224",
+        "old":  null,
+        "new":  "Aegina joins the Achaean League (spring 228, CAH)",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13223,
+        "cell":  "G",
+        "address":  "G13224",
+        "old":  null,
+        "new":  "125/20",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13222,
+  "row": 13223,
+  "cell": "A",
+  "old": "",
+  "new": "13222",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13222,
+  "row": 13223,
+  "cell": "B",
+  "old": "",
+  "new": "12/28/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13222,
+  "row": 13223,
+  "cell": "C",
+  "old": "",
+  "new": "-229.5",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13222,
+  "row": 13223,
+  "cell": "E",
+  "old": "",
+  "new": "Argos and Phlius join the Achaean League after their tyrants abdicate (date a guess; Hermione already a member)",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13222,
+  "row": 13223,
+  "cell": "G",
+  "old": "",
+  "new": "125/20",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13223,
+  "row": 13224,
+  "cell": "A",
+  "old": "",
+  "new": "13223",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13223,
+  "row": 13224,
+  "cell": "B",
+  "old": "",
+  "new": "12/28/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13223,
+  "row": 13224,
+  "cell": "C",
+  "old": "",
+  "new": "-228.7",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13223,
+  "row": 13224,
+  "cell": "E",
+  "old": "",
+  "new": "Aegina joins the Achaean League (spring 228, CAH)",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13223,
+  "row": 13224,
+  "cell": "G",
+  "old": "",
+  "new": "125/20",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ }
+]

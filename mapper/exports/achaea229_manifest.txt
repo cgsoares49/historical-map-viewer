@@ -1,0 +1,13 @@
+EVENT PACKAGE: achaea229   (built 2026-12-28)
+
+1) RUN (copies the draft files into canonical, with backups + verification):
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_achaea229.ps1" -DryRun      (look first)
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_achaea229.ps1"
+
+FILES THE SCRIPT COPIES:
+  PAR020_125_achaea229_draft.ASC               -> C:\My stuff\mapper\polareas\125\PAR020.ASC
+      125/020: PAR changed [85, 86, 176, 663, 1134]
+
+2) PASTE BY HAND (workbooks cannot be scripted):
+
+3) Then tell Claude 'saved, check files' (I verify files byte-for-byte and the workbook rows).
