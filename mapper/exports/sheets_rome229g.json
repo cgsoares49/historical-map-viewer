@@ -1,0 +1,340 @@
+[
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6224,
+  "row": 6225,
+  "cell": "A",
+  "old": "",
+  "new": "6224",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6224,
+  "row": 6225,
+  "cell": "B",
+  "old": "",
+  "new": "12/28/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6224,
+  "row": 6225,
+  "cell": "C",
+  "old": "",
+  "new": "taulanti0314",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6224,
+  "row": 6225,
+  "cell": "D",
+  "old": "",
+  "new": "-229.1",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6224,
+  "row": 6225,
+  "cell": "E",
+  "old": "",
+  "new": "-228.7",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6224,
+  "row": 6225,
+  "cell": "F",
+  "old": "",
+  "new": "Roman army winters in Illyria near Epidamnus until Teuta submits (place a guess; reuses the Glaucias army shape)",
+  "when": {
+   "col": "F",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6224,
+  "row": 6225,
+  "cell": "G",
+  "old": "",
+  "new": "130/18",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6224,
+  "row": 6225,
+  "cell": "H",
+  "old": "",
+  "new": "302",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6224,
+  "row": 6225,
+  "cell": "I",
+  "old": "",
+  "new": "332",
+  "when": {
+   "col": "I",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13219,
+  "row": 13220,
+  "cell": "A",
+  "old": "",
+  "new": "13219",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13219,
+  "row": 13220,
+  "cell": "B",
+  "old": "",
+  "new": "12/28/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13219,
+  "row": 13220,
+  "cell": "C",
+  "old": "",
+  "new": "-229.3",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13219,
+  "row": 13220,
+  "cell": "E",
+  "old": "",
+  "new": "the Parthini and neighbors submit to the Romans; the area round Epidamnus passes from the Illyrian Kingdom to the Parthini, and Atintania to the Atintanes",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13219,
+  "row": 13220,
+  "cell": "G",
+  "old": "",
+  "new": "130/18",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13220,
+  "row": 13221,
+  "cell": "A",
+  "old": "",
+  "new": "13220",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13220,
+  "row": 13221,
+  "cell": "B",
+  "old": "",
+  "new": "12/28/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13220,
+  "row": 13221,
+  "cell": "C",
+  "old": "",
+  "new": "-229.1",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13220,
+  "row": 13221,
+  "cell": "E",
+  "old": "",
+  "new": "the Romans take Pharos and Corcyra Nigra; shown as Greek city states (guess)",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13220,
+  "row": 13221,
+  "cell": "G",
+  "old": "",
+  "new": "130/12",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13221,
+  "row": 13222,
+  "cell": "A",
+  "old": "",
+  "new": "13221",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13221,
+  "row": 13222,
+  "cell": "B",
+  "old": "",
+  "new": "12/28/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13221,
+  "row": 13222,
+  "cell": "C",
+  "old": "",
+  "new": "-229.1",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13221,
+  "row": 13222,
+  "cell": "D",
+  "old": "",
+  "new": "taulanti0314",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13221,
+  "row": 13222,
+  "cell": "E",
+  "old": "",
+  "new": "Roman army winters in Illyria near Epidamnus until Teuta submits (place a guess; reuses the Glaucias army shape)",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13221,
+  "row": 13222,
+  "cell": "F",
+  "old": "",
+  "new": "-228.7",
+  "when": {
+   "col": "F",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13221,
+  "row": 13222,
+  "cell": "G",
+  "old": "",
+  "new": "130/18",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ }
+]
