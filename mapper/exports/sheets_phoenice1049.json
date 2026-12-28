@@ -1,0 +1,301 @@
+[
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": 1157,
+  "row": 1052,
+  "cell": "A",
+  "old": "",
+  "new": "1157",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": 1157,
+  "row": 1052,
+  "cell": "B",
+  "old": "",
+  "new": "=CONCATENATE(5*ROUNDDOWN( (90+G1052)/5,0),\"/0\",5*ROUNDDOWN(F1052/5,0))",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": 1157,
+  "row": 1052,
+  "cell": "C",
+  "old": "",
+  "new": "125/020",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": 1157,
+  "row": 1052,
+  "cell": "D",
+  "old": "",
+  "new": "Phoenice (battle)",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": 1157,
+  "row": 1052,
+  "cell": "F",
+  "old": "",
+  "new": "=K1052",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": 1157,
+  "row": 1052,
+  "cell": "G",
+  "old": "",
+  "new": "=L1052",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": 1157,
+  "row": 1052,
+  "cell": "K",
+  "old": "",
+  "new": "20.1955",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": 1157,
+  "row": 1052,
+  "cell": "L",
+  "old": "",
+  "new": "39.9117",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": 1157,
+  "row": 1052,
+  "cell": "N",
+  "old": "",
+  "new": "-230.5",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": 1157,
+  "row": 1052,
+  "cell": "O",
+  "old": "",
+  "new": "-210.5",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": 1157,
+  "row": 1052,
+  "cell": "P",
+  "old": "",
+  "new": "12/28/26",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": 1157,
+  "row": 1052,
+  "cell": "Q",
+  "old": "",
+  "new": "Battle of Phoenice: Teuta's Illyrian lembi take Phoenice (the chief city of Epirus) with the help of Gaulish mercenaries, and Scerdilaidas' 5,000 men arrive overland through the pass of Antigoneia (Jerme); the Epirote army sent to relieve it is routed, late 231/early 230 (date guessed -230.5; Polybius 2.5-6) (NCAH VII_1.12 pp 452-3) (CAH VII.26 p 830); exact site unknown, point = centre of the Epirote mass drawn east of Phoenice; stop = start + 20 yrs",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "card122",
+  "row": 550,
+  "cell": "A",
+  "old": "",
+  "new": "125/020",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "card122",
+  "row": 550,
+  "cell": "B",
+  "old": "",
+  "new": "122",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "card122",
+  "row": 550,
+  "cell": "C",
+  "old": "",
+  "new": "20.1955",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "card122",
+  "row": 550,
+  "cell": "D",
+  "old": "",
+  "new": "39.9117",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "card122",
+  "row": 550,
+  "cell": "E",
+  "old": "",
+  "new": "1",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "card122",
+  "row": 550,
+  "cell": "F",
+  "old": "",
+  "new": "-230.5",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "card122",
+  "row": 550,
+  "cell": "G",
+  "old": "",
+  "new": "-210.5",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "card122",
+  "row": 550,
+  "cell": "H",
+  "old": "",
+  "new": "Phoenice (battle)",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "card122",
+  "row": 550,
+  "cell": "I",
+  "old": "",
+  "new": "1049",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "card122",
+  "row": 550,
+  "cell": "J",
+  "old": "",
+  "new": "-1",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "card122",
+  "row": 550,
+  "cell": "K",
+  "old": "",
+  "new": "7",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ }
+]
