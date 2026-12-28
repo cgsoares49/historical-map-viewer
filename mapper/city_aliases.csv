@@ -1051,6 +1051,7 @@ Medion,21.125024,38.782497,Medion,-450,-25,1
 Phoenice,20.058806,39.913439,Phoinike,-400,-167,0
 Phoenice,20.058806,39.913439,Phoenice,-167,700,1
 Medion (battle),21.125,38.7825,Medion (battle),-231,-211,1
+Phoenice (battle),20.1955,39.9117,Phoenice (battle),-230,-210,1
 Marmara,25.489,35.3001,Malia,-2000,-1225,0
 Marmara,25.489,35.3001,Marmara,100,550,1
 Zakros,26.2614,35.0981,Zakros,-2000,-1450,1
@@ -1621,6 +1622,11 @@ Alicante,-0.4388,38.364618,Akra Leuke,-232,-30,0
 Alicante,-0.4388,38.364618,Lucentum,-30,713,0
 Alicante,-0.4388,38.364618,Laqant,713,1247,0
 Alicante,-0.4388,38.364618,Alicante,1247,,1
+Sagunto,-0.277247,39.678125,Arse,-550,-212,0
+Sagunto,-0.277247,39.678125,Saguntum,-212,713,0
+Sagunto,-0.277247,39.678125,Morbitar,713,1238,0
+Sagunto,-0.277247,39.678125,Sagunto,1238,,1
+Helike (battle),-0.735,38.095,Helike (battle),-229,-209,1
 Marseille,5.3825,43.29685,Massalia,-600,-49,0
 Marseille,5.3825,43.29685,Massilia,-49,650,0
 Marseille,5.3825,43.29685,Marseille,650,,1
