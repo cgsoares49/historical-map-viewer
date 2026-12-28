@@ -1,0 +1,470 @@
+[
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6208,
+  "row": 6209,
+  "cell": "A",
+  "old": "",
+  "new": "6208",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6208,
+  "row": 6209,
+  "cell": "B",
+  "old": "",
+  "new": "12/28/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6208,
+  "row": 6209,
+  "cell": "C",
+  "old": "",
+  "new": "illyria0229_1a&b",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6208,
+  "row": 6209,
+  "cell": "D",
+  "old": "",
+  "new": "-229.7",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6208,
+  "row": 6209,
+  "cell": "E",
+  "old": "",
+  "new": "-229.6",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6208,
+  "row": 6209,
+  "cell": "F",
+  "old": "",
+  "new": "naval exp of Illyrian lembi (Teuta) from Rhizon south past Epidamnus to off Corcyra (guess route)",
+  "when": {
+   "col": "F",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6208,
+  "row": 6209,
+  "cell": "G",
+  "old": "",
+  "new": "130/18",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6208,
+  "row": 6209,
+  "cell": "H",
+  "old": "",
+  "new": "377",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6208,
+  "row": 6209,
+  "cell": "I",
+  "old": "",
+  "new": "327",
+  "when": {
+   "col": "I",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6208,
+  "row": 6209,
+  "cell": "J",
+  "old": "",
+  "new": "125/15",
+  "when": {
+   "col": "J",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6208,
+  "row": 6209,
+  "cell": "K",
+  "old": "",
+  "new": "293",
+  "when": {
+   "col": "K",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6208,
+  "row": 6209,
+  "cell": "L",
+  "old": "",
+  "new": "328",
+  "when": {
+   "col": "L",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6209,
+  "row": 6210,
+  "cell": "A",
+  "old": "",
+  "new": "6209",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6209,
+  "row": 6210,
+  "cell": "B",
+  "old": "",
+  "new": "12/28/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6209,
+  "row": 6210,
+  "cell": "C",
+  "old": "",
+  "new": "illyria0229_2",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6209,
+  "row": 6210,
+  "cell": "D",
+  "old": "",
+  "new": "-229.7",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6209,
+  "row": 6210,
+  "cell": "E",
+  "old": "",
+  "new": "-229.5",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6209,
+  "row": 6210,
+  "cell": "F",
+  "old": "",
+  "new": "Illyrians besiege Corcyra (siege shape; dates a guess; Corcyra capitulates after the battle off Paxos)",
+  "when": {
+   "col": "F",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6209,
+  "row": 6210,
+  "cell": "G",
+  "old": "",
+  "new": "125/15",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6209,
+  "row": 6210,
+  "cell": "H",
+  "old": "",
+  "new": "294",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6209,
+  "row": 6210,
+  "cell": "I",
+  "old": "",
+  "new": "329",
+  "when": {
+   "col": "I",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13201,
+  "row": 13202,
+  "cell": "A",
+  "old": "",
+  "new": "13201",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13201,
+  "row": 13202,
+  "cell": "B",
+  "old": "",
+  "new": "12/28/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13201,
+  "row": 13202,
+  "cell": "C",
+  "old": "",
+  "new": "-229.7",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13201,
+  "row": 13202,
+  "cell": "D",
+  "old": "",
+  "new": "illyria0229_1a&b",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13201,
+  "row": 13202,
+  "cell": "E",
+  "old": "",
+  "new": "naval exp of Illyrian lembi (Teuta) from Rhizon south past Epidamnus to off Corcyra (guess route)",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13201,
+  "row": 13202,
+  "cell": "F",
+  "old": "",
+  "new": "-229.6",
+  "when": {
+   "col": "F",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13201,
+  "row": 13202,
+  "cell": "G",
+  "old": "",
+  "new": "130/18",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13201,
+  "row": 13202,
+  "cell": "H",
+  "old": "",
+  "new": "125/15",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13202,
+  "row": 13203,
+  "cell": "A",
+  "old": "",
+  "new": "13202",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13202,
+  "row": 13203,
+  "cell": "B",
+  "old": "",
+  "new": "12/28/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13202,
+  "row": 13203,
+  "cell": "C",
+  "old": "",
+  "new": "-229.7",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13202,
+  "row": 13203,
+  "cell": "D",
+  "old": "",
+  "new": "illyria0229_2",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13202,
+  "row": 13203,
+  "cell": "E",
+  "old": "",
+  "new": "Illyrians besiege Corcyra (siege shape; dates a guess; Corcyra capitulates after the battle off Paxos)",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13202,
+  "row": 13203,
+  "cell": "F",
+  "old": "",
+  "new": "-229.5",
+  "when": {
+   "col": "F",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13202,
+  "row": 13203,
+  "cell": "G",
+  "old": "",
+  "new": "125/15",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ }
+]
