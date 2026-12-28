@@ -1,0 +1,236 @@
+[
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6214,
+  "row": 6215,
+  "cell": "D",
+  "old": "-229.4",
+  "new": "-229.3",
+  "when": {
+   "col": "A",
+   "value": "6214"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6214,
+  "row": 6215,
+  "cell": "E",
+  "old": "-229.3",
+  "new": "-229.2",
+  "when": {
+   "col": "A",
+   "value": "6214"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6215,
+  "row": 6216,
+  "cell": "D",
+  "old": "-229.4",
+  "new": "-229.3",
+  "when": {
+   "col": "A",
+   "value": "6215"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6215,
+  "row": 6216,
+  "cell": "E",
+  "old": "-229.3",
+  "new": "-229.2",
+  "when": {
+   "col": "A",
+   "value": "6215"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6216,
+  "row": 6217,
+  "cell": "D",
+  "old": "-229.3",
+  "new": "-229.2",
+  "when": {
+   "col": "A",
+   "value": "6216"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6216,
+  "row": 6217,
+  "cell": "E",
+  "old": "-229.2",
+  "new": "-229.1",
+  "when": {
+   "col": "A",
+   "value": "6216"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6217,
+  "row": 6218,
+  "cell": "D",
+  "old": "-229.3",
+  "new": "-229.2",
+  "when": {
+   "col": "A",
+   "value": "6217"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6217,
+  "row": 6218,
+  "cell": "E",
+  "old": "-229.2",
+  "new": "-229.1",
+  "when": {
+   "col": "A",
+   "value": "6217"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6213,
+  "row": 6214,
+  "cell": "E",
+  "old": "-229.2",
+  "new": "-229.1",
+  "when": {
+   "col": "A",
+   "value": "6213"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13209,
+  "row": 13210,
+  "cell": "C",
+  "old": "-229.4",
+  "new": "-229.3",
+  "when": {
+   "col": "A",
+   "value": "13209"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13209,
+  "row": 13210,
+  "cell": "F",
+  "old": "-229.3",
+  "new": "-229.2",
+  "when": {
+   "col": "A",
+   "value": "13209"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13210,
+  "row": 13211,
+  "cell": "C",
+  "old": "-229.3",
+  "new": "-229.2",
+  "when": {
+   "col": "A",
+   "value": "13210"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13211,
+  "row": 13212,
+  "cell": "C",
+  "old": "-229.3",
+  "new": "-229.2",
+  "when": {
+   "col": "A",
+   "value": "13211"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13211,
+  "row": 13212,
+  "cell": "F",
+  "old": "-229.2",
+  "new": "-229.1",
+  "when": {
+   "col": "A",
+   "value": "13211"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13212,
+  "row": 13213,
+  "cell": "C",
+  "old": "-229.3",
+  "new": "-229.2",
+  "when": {
+   "col": "A",
+   "value": "13212"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13212,
+  "row": 13213,
+  "cell": "F",
+  "old": "-229.2",
+  "new": "-229.1",
+  "when": {
+   "col": "A",
+   "value": "13212"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13208,
+  "row": 13209,
+  "cell": "F",
+  "old": "-229.2",
+  "new": "-229.1",
+  "when": {
+   "col": "A",
+   "value": "13208"
+  }
+ },
+ {
+  "book": "ancient secondaries.xlsx",
+  "sheet": "admins",
+  "a": "admin-gcs",
+  "row": 2942,
+  "cell": "E",
+  "old": "-229.3",
+  "new": "-229.2",
+  "when": {
+   "col": "A",
+   "value": "Greeks"
+  }
+ }
+]

@@ -1,0 +1,1081 @@
+﻿[
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6214,
+  "row": 6215,
+  "cell": "A",
+  "old": "",
+  "new": "6214",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6214,
+  "row": 6215,
+  "cell": "B",
+  "old": "",
+  "new": "12/28/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6214,
+  "row": 6215,
+  "cell": "C",
+  "old": "",
+  "new": "rome0282_3",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6214,
+  "row": 6215,
+  "cell": "D",
+  "old": "",
+  "new": "-229.4",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6214,
+  "row": 6215,
+  "cell": "E",
+  "old": "",
+  "new": "-229.3",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6214,
+  "row": 6215,
+  "cell": "F",
+  "old": "",
+  "new": "rerun (naval exp) of consul Cn. Fulvius Centumalus with 200 ships from Ostia down the coast and round the toe of Italy (route a guess)",
+  "when": {
+   "col": "F",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6214,
+  "row": 6215,
+  "cell": "G",
+  "old": "",
+  "new": "130/12",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6214,
+  "row": 6215,
+  "cell": "H",
+  "old": "",
+  "new": "439",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6214,
+  "row": 6215,
+  "cell": "I",
+  "old": "",
+  "new": "510",
+  "when": {
+   "col": "I",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6214,
+  "row": 6215,
+  "cell": "J",
+  "old": "",
+  "new": "125/15",
+  "when": {
+   "col": "J",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6214,
+  "row": 6215,
+  "cell": "K",
+  "old": "",
+  "new": "195",
+  "when": {
+   "col": "K",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6214,
+  "row": 6215,
+  "cell": "L",
+  "old": "",
+  "new": "222",
+  "when": {
+   "col": "L",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6215,
+  "row": 6216,
+  "cell": "A",
+  "old": "",
+  "new": "6215",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6215,
+  "row": 6216,
+  "cell": "B",
+  "old": "",
+  "new": "12/28/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6215,
+  "row": 6216,
+  "cell": "C",
+  "old": "",
+  "new": "rome0229_1a&b&c",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6215,
+  "row": 6216,
+  "cell": "D",
+  "old": "",
+  "new": "-229.4",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6215,
+  "row": 6216,
+  "cell": "E",
+  "old": "",
+  "new": "-229.3",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6215,
+  "row": 6216,
+  "cell": "F",
+  "old": "",
+  "new": "naval exp of consul Fulvius across the Ionian Sea to Corcyra (route a guess)",
+  "when": {
+   "col": "F",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6215,
+  "row": 6216,
+  "cell": "G",
+  "old": "",
+  "new": "125/15",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6215,
+  "row": 6216,
+  "cell": "H",
+  "old": "",
+  "new": "296",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6215,
+  "row": 6216,
+  "cell": "I",
+  "old": "",
+  "new": "331",
+  "when": {
+   "col": "I",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6215,
+  "row": 6216,
+  "cell": "J",
+  "old": "",
+  "new": "125/20",
+  "when": {
+   "col": "J",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6215,
+  "row": 6216,
+  "cell": "K",
+  "old": "",
+  "new": "1107",
+  "when": {
+   "col": "K",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6215,
+  "row": 6216,
+  "cell": "L",
+  "old": "",
+  "new": "1152",
+  "when": {
+   "col": "L",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6215,
+  "row": 6216,
+  "cell": "M",
+  "old": "",
+  "new": "125/15",
+  "when": {
+   "col": "M",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6215,
+  "row": 6216,
+  "cell": "N",
+  "old": "",
+  "new": "297",
+  "when": {
+   "col": "N",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6215,
+  "row": 6216,
+  "cell": "O",
+  "old": "",
+  "new": "332",
+  "when": {
+   "col": "O",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6216,
+  "row": 6217,
+  "cell": "A",
+  "old": "",
+  "new": "6216",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6216,
+  "row": 6217,
+  "cell": "B",
+  "old": "",
+  "new": "12/28/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6216,
+  "row": 6217,
+  "cell": "C",
+  "old": "",
+  "new": "rome0229_2",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6216,
+  "row": 6217,
+  "cell": "D",
+  "old": "",
+  "new": "-229.3",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6216,
+  "row": 6217,
+  "cell": "E",
+  "old": "",
+  "new": "-229.2",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6216,
+  "row": 6217,
+  "cell": "F",
+  "old": "",
+  "new": "naval exp of consul L. Postumius Albinus with 20,000 foot and 2,000 horse from Brundisium to Apollonia",
+  "when": {
+   "col": "F",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6216,
+  "row": 6217,
+  "cell": "G",
+  "old": "",
+  "new": "130/18",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6216,
+  "row": 6217,
+  "cell": "H",
+  "old": "",
+  "new": "379",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6216,
+  "row": 6217,
+  "cell": "I",
+  "old": "",
+  "new": "330",
+  "when": {
+   "col": "I",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6217,
+  "row": 6218,
+  "cell": "A",
+  "old": "",
+  "new": "6217",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6217,
+  "row": 6218,
+  "cell": "B",
+  "old": "",
+  "new": "12/28/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6217,
+  "row": 6218,
+  "cell": "C",
+  "old": "",
+  "new": "corcyra0313",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6217,
+  "row": 6218,
+  "cell": "D",
+  "old": "",
+  "new": "-229.3",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6217,
+  "row": 6218,
+  "cell": "E",
+  "old": "",
+  "new": "-229.2",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6217,
+  "row": 6218,
+  "cell": "F",
+  "old": "",
+  "new": "rerun (naval exp) of consul Fulvius from Corcyra to off Apollonia",
+  "when": {
+   "col": "F",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6217,
+  "row": 6218,
+  "cell": "G",
+  "old": "",
+  "new": "125/15",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6217,
+  "row": 6218,
+  "cell": "H",
+  "old": "",
+  "new": "48",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6217,
+  "row": 6218,
+  "cell": "I",
+  "old": "",
+  "new": "333",
+  "when": {
+   "col": "I",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6217,
+  "row": 6218,
+  "cell": "J",
+  "old": "",
+  "new": "130/18",
+  "when": {
+   "col": "J",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6217,
+  "row": 6218,
+  "cell": "K",
+  "old": "",
+  "new": "306",
+  "when": {
+   "col": "K",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6217,
+  "row": 6218,
+  "cell": "L",
+  "old": "",
+  "new": "329",
+  "when": {
+   "col": "L",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13209,
+  "row": 13210,
+  "cell": "A",
+  "old": "",
+  "new": "13209",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13209,
+  "row": 13210,
+  "cell": "B",
+  "old": "",
+  "new": "12/28/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13209,
+  "row": 13210,
+  "cell": "C",
+  "old": "",
+  "new": "-229.4",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13209,
+  "row": 13210,
+  "cell": "D",
+  "old": "",
+  "new": "rome0282_3 + rome0229_1a&b&c",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13209,
+  "row": 13210,
+  "cell": "E",
+  "old": "",
+  "new": "naval exp of consul Cn. Fulvius Centumalus with 200 ships from Ostia down the coast and round the toe of Italy and across the Ionian Sea to Corcyra (route a guess)",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13209,
+  "row": 13210,
+  "cell": "F",
+  "old": "",
+  "new": "-229.3",
+  "when": {
+   "col": "F",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13209,
+  "row": 13210,
+  "cell": "G",
+  "old": "",
+  "new": "130/12",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13209,
+  "row": 13210,
+  "cell": "H",
+  "old": "",
+  "new": "125/15",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13209,
+  "row": 13210,
+  "cell": "I",
+  "old": "",
+  "new": "125/20",
+  "when": {
+   "col": "I",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13210,
+  "row": 13211,
+  "cell": "A",
+  "old": "",
+  "new": "13210",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13210,
+  "row": 13211,
+  "cell": "B",
+  "old": "",
+  "new": "12/28/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13210,
+  "row": 13211,
+  "cell": "C",
+  "old": "",
+  "new": "-229.3",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13210,
+  "row": 13211,
+  "cell": "E",
+  "old": "",
+  "new": "Demetrius of Pharos hands Corcyra to the Romans; it becomes a free Greek city under Roman friendship",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13210,
+  "row": 13211,
+  "cell": "G",
+  "old": "",
+  "new": "125/15",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13210,
+  "row": 13211,
+  "cell": "H",
+  "old": "",
+  "new": "125/20",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13211,
+  "row": 13212,
+  "cell": "A",
+  "old": "",
+  "new": "13211",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13211,
+  "row": 13212,
+  "cell": "B",
+  "old": "",
+  "new": "12/28/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13211,
+  "row": 13212,
+  "cell": "C",
+  "old": "",
+  "new": "-229.3",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13211,
+  "row": 13212,
+  "cell": "D",
+  "old": "",
+  "new": "rome0229_2",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13211,
+  "row": 13212,
+  "cell": "E",
+  "old": "",
+  "new": "naval exp of consul L. Postumius Albinus with 20,000 foot and 2,000 horse from Brundisium to Apollonia",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13211,
+  "row": 13212,
+  "cell": "F",
+  "old": "",
+  "new": "-229.2",
+  "when": {
+   "col": "F",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13211,
+  "row": 13212,
+  "cell": "G",
+  "old": "",
+  "new": "130/18",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13212,
+  "row": 13213,
+  "cell": "A",
+  "old": "",
+  "new": "13212",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13212,
+  "row": 13213,
+  "cell": "B",
+  "old": "",
+  "new": "12/28/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13212,
+  "row": 13213,
+  "cell": "C",
+  "old": "",
+  "new": "-229.3",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13212,
+  "row": 13213,
+  "cell": "D",
+  "old": "",
+  "new": "corcyra0313",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13212,
+  "row": 13213,
+  "cell": "E",
+  "old": "",
+  "new": "rerun (naval exp) of consul Fulvius from Corcyra to off Apollonia",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13212,
+  "row": 13213,
+  "cell": "F",
+  "old": "",
+  "new": "-229.2",
+  "when": {
+   "col": "F",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13212,
+  "row": 13213,
+  "cell": "G",
+  "old": "",
+  "new": "125/15",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13212,
+  "row": 13213,
+  "cell": "H",
+  "old": "",
+  "new": "130/18",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient secondaries.xlsx",
+  "sheet": "admins",
+  "a": "admin-gcs",
+  "row": 2942,
+  "cell": "B",
+  "old": "Greek City State - ",
+  "new": "Greek City State - Corcyra",
+  "when": {
+   "col": "A",
+   "value": "Greeks"
+  }
+ },
+ {
+  "book": "ancient secondaries.xlsx",
+  "sheet": "admins",
+  "a": "admin-gcs",
+  "row": 2942,
+  "cell": "C",
+  "old": "",
+  "new": "3",
+  "when": {
+   "col": "A",
+   "value": "Greeks"
+  }
+ },
+ {
+  "book": "ancient secondaries.xlsx",
+  "sheet": "admins",
+  "a": "admin-gcs",
+  "row": 2942,
+  "cell": "E",
+  "old": "",
+  "new": "-229.3",
+  "when": {
+   "col": "A",
+   "value": "Greeks"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6213,
+  "row": 6214,
+  "cell": "E",
+  "old": "-229.3",
+  "new": "-229.2",
+  "when": {
+   "col": "A",
+   "value": "6213"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13208,
+  "row": 13209,
+  "cell": "F",
+  "old": "-229.3",
+  "new": "-229.2",
+  "when": {
+   "col": "A",
+   "value": "13208"
+  }
+ }
+]

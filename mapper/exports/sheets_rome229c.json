@@ -1,0 +1,704 @@
+﻿[
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6205,
+  "row": 6206,
+  "cell": "E",
+  "old": "-229.2",
+  "new": "-229.3",
+  "when": {
+   "col": "A",
+   "value": "6205"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6208,
+  "row": 6209,
+  "cell": "D",
+  "old": "-229.7",
+  "new": "-229.9",
+  "when": {
+   "col": "A",
+   "value": "6208"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6208,
+  "row": 6209,
+  "cell": "E",
+  "old": "-229.6",
+  "new": "-229.8",
+  "when": {
+   "col": "A",
+   "value": "6208"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6209,
+  "row": 6210,
+  "cell": "D",
+  "old": "-229.7",
+  "new": "-229.9",
+  "when": {
+   "col": "A",
+   "value": "6209"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6209,
+  "row": 6210,
+  "cell": "E",
+  "old": "-229.4",
+  "new": "-229.6",
+  "when": {
+   "col": "A",
+   "value": "6209"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6210,
+  "row": 6211,
+  "cell": "D",
+  "old": "-229.6",
+  "new": "-229.8",
+  "when": {
+   "col": "A",
+   "value": "6210"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6210,
+  "row": 6211,
+  "cell": "E",
+  "old": "-229.4",
+  "new": "-229.6",
+  "when": {
+   "col": "A",
+   "value": "6210"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6211,
+  "row": 6212,
+  "cell": "D",
+  "old": "-229.5",
+  "new": "-229.7",
+  "when": {
+   "col": "A",
+   "value": "6211"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6211,
+  "row": 6212,
+  "cell": "E",
+  "old": "-229.3",
+  "new": "-229.5",
+  "when": {
+   "col": "A",
+   "value": "6211"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6212,
+  "row": 6213,
+  "cell": "D",
+  "old": "-229.5",
+  "new": "-229.7",
+  "when": {
+   "col": "A",
+   "value": "6212"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6212,
+  "row": 6213,
+  "cell": "E",
+  "old": "-229.3",
+  "new": "-229.5",
+  "when": {
+   "col": "A",
+   "value": "6212"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6213,
+  "row": 6214,
+  "cell": "D",
+  "old": "-229.4",
+  "new": "-229.6",
+  "when": {
+   "col": "A",
+   "value": "6213"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6213,
+  "row": 6214,
+  "cell": "E",
+  "old": "-229.1",
+  "new": "-229.4",
+  "when": {
+   "col": "A",
+   "value": "6213"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6214,
+  "row": 6215,
+  "cell": "D",
+  "old": "-229.3",
+  "new": "-229.6",
+  "when": {
+   "col": "A",
+   "value": "6214"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6214,
+  "row": 6215,
+  "cell": "E",
+  "old": "-229.2",
+  "new": "-229.5",
+  "when": {
+   "col": "A",
+   "value": "6214"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6215,
+  "row": 6216,
+  "cell": "D",
+  "old": "-229.3",
+  "new": "-229.6",
+  "when": {
+   "col": "A",
+   "value": "6215"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6215,
+  "row": 6216,
+  "cell": "E",
+  "old": "-229.2",
+  "new": "-229.5",
+  "when": {
+   "col": "A",
+   "value": "6215"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6216,
+  "row": 6217,
+  "cell": "D",
+  "old": "-229.2",
+  "new": "-229.5",
+  "when": {
+   "col": "A",
+   "value": "6216"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6216,
+  "row": 6217,
+  "cell": "E",
+  "old": "-229.1",
+  "new": "-229.4",
+  "when": {
+   "col": "A",
+   "value": "6216"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6217,
+  "row": 6218,
+  "cell": "D",
+  "old": "-229.2",
+  "new": "-229.5",
+  "when": {
+   "col": "A",
+   "value": "6217"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6217,
+  "row": 6218,
+  "cell": "E",
+  "old": "-229.1",
+  "new": "-229.4",
+  "when": {
+   "col": "A",
+   "value": "6217"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13192,
+  "row": 13193,
+  "cell": "F",
+  "old": "-229.2",
+  "new": "-229.3",
+  "when": {
+   "col": "A",
+   "value": "13192"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13201,
+  "row": 13202,
+  "cell": "C",
+  "old": "-229.7",
+  "new": "-229.9",
+  "when": {
+   "col": "A",
+   "value": "13201"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13201,
+  "row": 13202,
+  "cell": "F",
+  "old": "-229.6",
+  "new": "-229.8",
+  "when": {
+   "col": "A",
+   "value": "13201"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13202,
+  "row": 13203,
+  "cell": "C",
+  "old": "-229.7",
+  "new": "-229.9",
+  "when": {
+   "col": "A",
+   "value": "13202"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13202,
+  "row": 13203,
+  "cell": "F",
+  "old": "-229.4",
+  "new": "-229.6",
+  "when": {
+   "col": "A",
+   "value": "13202"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13203,
+  "row": 13204,
+  "cell": "C",
+  "old": "-229.6",
+  "new": "-229.8",
+  "when": {
+   "col": "A",
+   "value": "13203"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13203,
+  "row": 13204,
+  "cell": "F",
+  "old": "-229.4",
+  "new": "-229.6",
+  "when": {
+   "col": "A",
+   "value": "13203"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13204,
+  "row": 13205,
+  "cell": "C",
+  "old": "-229.5",
+  "new": "-229.7",
+  "when": {
+   "col": "A",
+   "value": "13204"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13204,
+  "row": 13205,
+  "cell": "F",
+  "old": "-229.3",
+  "new": "-229.5",
+  "when": {
+   "col": "A",
+   "value": "13204"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13205,
+  "row": 13206,
+  "cell": "C",
+  "old": "-229.5",
+  "new": "-229.7",
+  "when": {
+   "col": "A",
+   "value": "13205"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13205,
+  "row": 13206,
+  "cell": "F",
+  "old": "-229.3",
+  "new": "-229.5",
+  "when": {
+   "col": "A",
+   "value": "13205"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13206,
+  "row": 13207,
+  "cell": "C",
+  "old": "-229.5",
+  "new": "-229.7",
+  "when": {
+   "col": "A",
+   "value": "13206"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13206,
+  "row": 13207,
+  "cell": "F",
+  "old": "-209.5",
+  "new": "-209.7",
+  "when": {
+   "col": "A",
+   "value": "13206"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13208,
+  "row": 13209,
+  "cell": "C",
+  "old": "-229.4",
+  "new": "-229.6",
+  "when": {
+   "col": "A",
+   "value": "13208"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13208,
+  "row": 13209,
+  "cell": "F",
+  "old": "-229.1",
+  "new": "-229.4",
+  "when": {
+   "col": "A",
+   "value": "13208"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13209,
+  "row": 13210,
+  "cell": "C",
+  "old": "-229.3",
+  "new": "-229.6",
+  "when": {
+   "col": "A",
+   "value": "13209"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13209,
+  "row": 13210,
+  "cell": "F",
+  "old": "-229.2",
+  "new": "-229.5",
+  "when": {
+   "col": "A",
+   "value": "13209"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13211,
+  "row": 13212,
+  "cell": "C",
+  "old": "-229.2",
+  "new": "-229.5",
+  "when": {
+   "col": "A",
+   "value": "13211"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13211,
+  "row": 13212,
+  "cell": "F",
+  "old": "-229.1",
+  "new": "-229.4",
+  "when": {
+   "col": "A",
+   "value": "13211"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13212,
+  "row": 13213,
+  "cell": "C",
+  "old": "-229.2",
+  "new": "-229.5",
+  "when": {
+   "col": "A",
+   "value": "13212"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13212,
+  "row": 13213,
+  "cell": "F",
+  "old": "-229.1",
+  "new": "-229.4",
+  "when": {
+   "col": "A",
+   "value": "13212"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13207,
+  "row": 13208,
+  "cell": "C",
+  "old": "-229.4",
+  "new": "-229.6",
+  "when": {
+   "col": "A",
+   "value": "13207"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13210,
+  "row": 13211,
+  "cell": "C",
+  "old": "-229.2",
+  "new": "-229.5",
+  "when": {
+   "col": "A",
+   "value": "13210"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6205,
+  "row": 6206,
+  "cell": "F",
+  "old": "Illyrians besiege Issa (siege shape; start a guess; lifted by the Roman arrival c. -229.2)",
+  "new": "Illyrians besiege Issa (siege shape; start a guess; lifted by the Roman arrival c. -229.3)",
+  "when": {
+   "col": "A",
+   "value": "6205"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13192,
+  "row": 13193,
+  "cell": "E",
+  "old": "Illyrians besiege Issa (siege shape; start a guess; lifted by the Roman arrival c. -229.2)",
+  "new": "Illyrians besiege Issa (siege shape; start a guess; lifted by the Roman arrival c. -229.3)",
+  "when": {
+   "col": "A",
+   "value": "13192"
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": 1156,
+  "row": 1051,
+  "cell": "N",
+  "old": "-229.5",
+  "new": "-229.7",
+  "when": {
+   "col": "A",
+   "value": "1156"
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": 1156,
+  "row": 1051,
+  "cell": "O",
+  "old": "-209.5",
+  "new": "-209.7",
+  "when": {
+   "col": "A",
+   "value": "1156"
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "card-paxos",
+  "row": 551,
+  "cell": "F",
+  "old": "-229.5",
+  "new": "-229.7",
+  "when": {
+   "col": "A",
+   "value": "125/020"
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "card-paxos",
+  "row": 551,
+  "cell": "G",
+  "old": "-209.5",
+  "new": "-209.7",
+  "when": {
+   "col": "A",
+   "value": "125/020"
+  }
+ },
+ {
+  "book": "ancient secondaries.xlsx",
+  "sheet": "admins",
+  "a": "admin-2",
+  "row": 2,
+  "cell": "E",
+  "old": "-229.5",
+  "new": "-229.7",
+  "when": {
+   "col": "A",
+   "value": "Acarnania"
+  }
+ },
+ {
+  "book": "ancient secondaries.xlsx",
+  "sheet": "admins",
+  "a": "admin-42",
+  "row": 42,
+  "cell": "E",
+  "old": "-229.6",
+  "new": "-229.8",
+  "when": {
+   "col": "A",
+   "value": "Achaea"
+  }
+ },
+ {
+  "book": "ancient secondaries.xlsx",
+  "sheet": "admins",
+  "a": "admin-2942",
+  "row": 2942,
+  "cell": "E",
+  "old": "-229.2",
+  "new": "-229.5",
+  "when": {
+   "col": "A",
+   "value": "Greeks"
+  }
+ },
+ {
+  "book": "ancient secondaries.xlsx",
+  "sheet": "admins",
+  "a": "admin-3102",
+  "row": 3102,
+  "cell": "E",
+  "old": "-229.4",
+  "new": "-229.6",
+  "when": {
+   "col": "A",
+   "value": "Illyria "
+  }
+ }
+]

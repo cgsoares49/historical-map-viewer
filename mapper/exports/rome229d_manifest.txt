@@ -1,0 +1,19 @@
+EVENT PACKAGE: rome229d   (built 2026-12-28)
+
+1) RUN (copies the draft files into canonical, with backups + verification):
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_rome229d.ps1" -DryRun      (look first)
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_rome229d.ps1"
+
+FILES THE SCRIPT COPIES:
+  PAR015_125_rome229d_draft.ASC                -> C:\My stuff\mapper\polareas\125\PAR015.ASC
+      125/015: dates on [8, 69, 222, 329, 331, 332, 333]
+  PAR020_125_rome229d_draft.ASC                -> C:\My stuff\mapper\polareas\125\PAR020.ASC
+      125/020: dates on [5, 1152]
+  PAR012_130_rome229d_draft.ASC                -> C:\My stuff\mapper\polareas\130\PAR012.ASC
+      130/012: dates on [510, 872]
+  PAR018_130_rome229d_draft.ASC                -> C:\My stuff\mapper\polareas\130\PAR018.ASC
+      130/018: dates on [328, 329, 330]
+
+2) PASTE BY HAND (workbooks cannot be scripted):
+
+3) Then tell Claude 'saved, check files' (I verify files byte-for-byte and the workbook rows).
