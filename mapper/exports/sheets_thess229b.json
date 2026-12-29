@@ -1,0 +1,275 @@
+[
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6229,
+  "row": 6230,
+  "cell": "A",
+  "old": "",
+  "new": "6229",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6229,
+  "row": 6230,
+  "cell": "B",
+  "old": "",
+  "new": "12/29/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6229,
+  "row": 6230,
+  "cell": "C",
+  "old": "",
+  "new": "aetolia0229_1",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6229,
+  "row": 6230,
+  "cell": "D",
+  "old": "",
+  "new": "-229.6",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6229,
+  "row": 6230,
+  "cell": "E",
+  "old": "",
+  "new": "-229.4",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6229,
+  "row": 6230,
+  "cell": "F",
+  "old": "",
+  "new": "Aetolians march from Lamia into Thessaly in revolt from Macedonia (route and date a guess)",
+  "when": {
+   "col": "F",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6229,
+  "row": 6230,
+  "cell": "G",
+  "old": "",
+  "new": "125/20",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6229,
+  "row": 6230,
+  "cell": "H",
+  "old": "",
+  "new": "1108",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6229,
+  "row": 6230,
+  "cell": "I",
+  "old": "",
+  "new": "1153",
+  "when": {
+   "col": "I",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13231,
+  "row": 13232,
+  "cell": "A",
+  "old": "",
+  "new": "13231",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13231,
+  "row": 13232,
+  "cell": "B",
+  "old": "",
+  "new": "12/29/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13231,
+  "row": 13232,
+  "cell": "C",
+  "old": "",
+  "new": "-229.6",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13231,
+  "row": 13232,
+  "cell": "D",
+  "old": "",
+  "new": "aetolia0229_1",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13231,
+  "row": 13232,
+  "cell": "E",
+  "old": "",
+  "new": "Aetolians march from Lamia into Thessaly in revolt from Macedonia (route and date a guess)",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13231,
+  "row": 13232,
+  "cell": "F",
+  "old": "",
+  "new": "-229.4",
+  "when": {
+   "col": "F",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13231,
+  "row": 13232,
+  "cell": "G",
+  "old": "",
+  "new": "125/20",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13232,
+  "row": 13233,
+  "cell": "A",
+  "old": "",
+  "new": "13232",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13232,
+  "row": 13233,
+  "cell": "B",
+  "old": "",
+  "new": "12/29/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13232,
+  "row": 13233,
+  "cell": "C",
+  "old": "",
+  "new": "-229.4",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13232,
+  "row": 13233,
+  "cell": "E",
+  "old": "",
+  "new": "Thessaly, Perrhaebia and Achaea Phthiotis pass from Macedonia to the Aetolian League; Magnesia and Demetrias stay Macedonian (a guess)",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13232,
+  "row": 13233,
+  "cell": "G",
+  "old": "",
+  "new": "125/20",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ }
+]
