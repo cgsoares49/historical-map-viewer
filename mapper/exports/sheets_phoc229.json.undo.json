@@ -1,0 +1,57 @@
+﻿[
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13235,
+        "cell":  "A",
+        "address":  "A13236",
+        "old":  null,
+        "new":  "13235",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13235,
+        "cell":  "B",
+        "address":  "B13236",
+        "old":  null,
+        "new":  "12/29/2026",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13235,
+        "cell":  "C",
+        "address":  "C13236",
+        "old":  null,
+        "new":  "-229.5",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13235,
+        "cell":  "E",
+        "address":  "E13236",
+        "old":  null,
+        "new":  "Northern Phocis shakes off Aetolian control and allies with Achaea (date a guess)",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13235,
+        "cell":  "G",
+        "address":  "G13236",
+        "old":  null,
+        "new":  "125/20",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    }
+]

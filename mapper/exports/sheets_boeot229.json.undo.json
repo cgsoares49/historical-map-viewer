@@ -1,0 +1,112 @@
+﻿[
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13233,
+        "cell":  "A",
+        "address":  "A13234",
+        "old":  null,
+        "new":  "13233",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13233,
+        "cell":  "B",
+        "address":  "B13234",
+        "old":  null,
+        "new":  "12/29/2026",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13233,
+        "cell":  "C",
+        "address":  "C13234",
+        "old":  null,
+        "new":  "-229.5",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13233,
+        "cell":  "E",
+        "address":  "E13234",
+        "old":  null,
+        "new":  "Boeotia breaks from Macedonia and keeps Opuntian Locris (date a guess)",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13233,
+        "cell":  "G",
+        "address":  "G13234",
+        "old":  null,
+        "new":  "125/20",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13234,
+        "cell":  "A",
+        "address":  "A13235",
+        "old":  null,
+        "new":  "13234",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13234,
+        "cell":  "B",
+        "address":  "B13235",
+        "old":  null,
+        "new":  "12/29/2026",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13234,
+        "cell":  "C",
+        "address":  "C13235",
+        "old":  null,
+        "new":  "-228.5",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13234,
+        "cell":  "E",
+        "address":  "E13235",
+        "old":  null,
+        "new":  "Antigonus III gains Opuntian Locris from Boeotia (date a guess)",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13234,
+        "cell":  "G",
+        "address":  "G13235",
+        "old":  null,
+        "new":  "125/20",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    }
+]

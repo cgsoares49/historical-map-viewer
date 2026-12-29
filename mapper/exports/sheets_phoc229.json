@@ -1,0 +1,67 @@
+﻿[
+    {
+        "book":  "animation actions.xlsx",
+        "old":  "",
+        "new":  "13235",
+        "row":  13236,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 },
+        "a":  13235,
+        "cell":  "A",
+        "sheet":  "data"
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "old":  "",
+        "new":  "12/29/2026",
+        "row":  13236,
+        "when":  {
+                     "col":  "B",
+                     "value":  ""
+                 },
+        "a":  13235,
+        "cell":  "B",
+        "sheet":  "data"
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "old":  "",
+        "new":  "-229.5",
+        "row":  13236,
+        "when":  {
+                     "col":  "C",
+                     "value":  ""
+                 },
+        "a":  13235,
+        "cell":  "C",
+        "sheet":  "data"
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "old":  "",
+        "new":  "Northern Phocis shakes off Aetolian control and allies with Achaea (date a guess)",
+        "row":  13236,
+        "when":  {
+                     "col":  "E",
+                     "value":  ""
+                 },
+        "a":  13235,
+        "cell":  "E",
+        "sheet":  "data"
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "old":  "",
+        "new":  "125/20",
+        "row":  13236,
+        "when":  {
+                     "col":  "G",
+                     "value":  ""
+                 },
+        "a":  13235,
+        "cell":  "G",
+        "sheet":  "data"
+    }
+]

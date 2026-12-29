@@ -1,0 +1,132 @@
+﻿[
+    {
+        "book":  "animation actions.xlsx",
+        "old":  "",
+        "new":  "13233",
+        "row":  13234,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 },
+        "a":  13233,
+        "cell":  "A",
+        "sheet":  "data"
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "old":  "",
+        "new":  "12/29/2026",
+        "row":  13234,
+        "when":  {
+                     "col":  "B",
+                     "value":  ""
+                 },
+        "a":  13233,
+        "cell":  "B",
+        "sheet":  "data"
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "old":  "",
+        "new":  "-229.5",
+        "row":  13234,
+        "when":  {
+                     "col":  "C",
+                     "value":  ""
+                 },
+        "a":  13233,
+        "cell":  "C",
+        "sheet":  "data"
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "old":  "",
+        "new":  "Boeotia breaks from Macedonia and keeps Opuntian Locris (date a guess)",
+        "row":  13234,
+        "when":  {
+                     "col":  "E",
+                     "value":  ""
+                 },
+        "a":  13233,
+        "cell":  "E",
+        "sheet":  "data"
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "old":  "",
+        "new":  "125/20",
+        "row":  13234,
+        "when":  {
+                     "col":  "G",
+                     "value":  ""
+                 },
+        "a":  13233,
+        "cell":  "G",
+        "sheet":  "data"
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "old":  "",
+        "new":  "13234",
+        "row":  13235,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 },
+        "a":  13234,
+        "cell":  "A",
+        "sheet":  "data"
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "old":  "",
+        "new":  "12/29/2026",
+        "row":  13235,
+        "when":  {
+                     "col":  "B",
+                     "value":  ""
+                 },
+        "a":  13234,
+        "cell":  "B",
+        "sheet":  "data"
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "old":  "",
+        "new":  "-228.5",
+        "row":  13235,
+        "when":  {
+                     "col":  "C",
+                     "value":  ""
+                 },
+        "a":  13234,
+        "cell":  "C",
+        "sheet":  "data"
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "old":  "",
+        "new":  "Antigonus III gains Opuntian Locris from Boeotia (date a guess)",
+        "row":  13235,
+        "when":  {
+                     "col":  "E",
+                     "value":  ""
+                 },
+        "a":  13234,
+        "cell":  "E",
+        "sheet":  "data"
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "old":  "",
+        "new":  "125/20",
+        "row":  13235,
+        "when":  {
+                     "col":  "G",
+                     "value":  ""
+                 },
+        "a":  13234,
+        "cell":  "G",
+        "sheet":  "data"
+    }
+]
