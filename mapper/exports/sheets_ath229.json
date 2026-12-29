@@ -1,0 +1,275 @@
+﻿[
+    {
+        "book":  "ancient index.xlsx",
+        "old":  "",
+        "new":  "6230",
+        "row":  6231,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 },
+        "a":  6230,
+        "cell":  "A",
+        "sheet":  "transients"
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "old":  "",
+        "new":  "12/29/2026",
+        "row":  6231,
+        "when":  {
+                     "col":  "B",
+                     "value":  ""
+                 },
+        "a":  6230,
+        "cell":  "B",
+        "sheet":  "transients"
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "old":  "",
+        "new":  "sunium",
+        "row":  6231,
+        "when":  {
+                     "col":  "C",
+                     "value":  ""
+                 },
+        "a":  6230,
+        "cell":  "C",
+        "sheet":  "transients"
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "old":  "",
+        "new":  "-229.5",
+        "row":  6231,
+        "when":  {
+                     "col":  "D",
+                     "value":  ""
+                 },
+        "a":  6230,
+        "cell":  "D",
+        "sheet":  "transients"
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "old":  "",
+        "new":  "-228.5",
+        "row":  6231,
+        "when":  {
+                     "col":  "E",
+                     "value":  ""
+                 },
+        "a":  6230,
+        "cell":  "E",
+        "sheet":  "transients"
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "old":  "",
+        "new":  "Macedonian garrison at Sunium until Athens buys it out (start date a guess)",
+        "row":  6231,
+        "when":  {
+                     "col":  "F",
+                     "value":  ""
+                 },
+        "a":  6230,
+        "cell":  "F",
+        "sheet":  "transients"
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "old":  "",
+        "new":  "125/20",
+        "row":  6231,
+        "when":  {
+                     "col":  "G",
+                     "value":  ""
+                 },
+        "a":  6230,
+        "cell":  "G",
+        "sheet":  "transients"
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "old":  "",
+        "new":  "1109",
+        "row":  6231,
+        "when":  {
+                     "col":  "H",
+                     "value":  ""
+                 },
+        "a":  6230,
+        "cell":  "H",
+        "sheet":  "transients"
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "old":  "",
+        "new":  "1154",
+        "row":  6231,
+        "when":  {
+                     "col":  "I",
+                     "value":  ""
+                 },
+        "a":  6230,
+        "cell":  "I",
+        "sheet":  "transients"
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "old":  "",
+        "new":  "13236",
+        "row":  13237,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 },
+        "a":  13236,
+        "cell":  "A",
+        "sheet":  "data"
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "old":  "",
+        "new":  "12/29/2026",
+        "row":  13237,
+        "when":  {
+                     "col":  "B",
+                     "value":  ""
+                 },
+        "a":  13236,
+        "cell":  "B",
+        "sheet":  "data"
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "old":  "",
+        "new":  "-229.5",
+        "row":  13237,
+        "when":  {
+                     "col":  "C",
+                     "value":  ""
+                 },
+        "a":  13236,
+        "cell":  "C",
+        "sheet":  "data"
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "old":  "",
+        "new":  "sunium",
+        "row":  13237,
+        "when":  {
+                     "col":  "D",
+                     "value":  ""
+                 },
+        "a":  13236,
+        "cell":  "D",
+        "sheet":  "data"
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "old":  "",
+        "new":  "Athens declares independence; Macedonian garrisons stay at Piraeus, Sunium and on Salamis (date a guess)",
+        "row":  13237,
+        "when":  {
+                     "col":  "E",
+                     "value":  ""
+                 },
+        "a":  13236,
+        "cell":  "E",
+        "sheet":  "data"
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "old":  "",
+        "new":  "-228.5",
+        "row":  13237,
+        "when":  {
+                     "col":  "F",
+                     "value":  ""
+                 },
+        "a":  13236,
+        "cell":  "F",
+        "sheet":  "data"
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "old":  "",
+        "new":  "125/20",
+        "row":  13237,
+        "when":  {
+                     "col":  "G",
+                     "value":  ""
+                 },
+        "a":  13236,
+        "cell":  "G",
+        "sheet":  "data"
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "old":  "",
+        "new":  "13237",
+        "row":  13238,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 },
+        "a":  13237,
+        "cell":  "A",
+        "sheet":  "data"
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "old":  "",
+        "new":  "12/29/2026",
+        "row":  13238,
+        "when":  {
+                     "col":  "B",
+                     "value":  ""
+                 },
+        "a":  13237,
+        "cell":  "B",
+        "sheet":  "data"
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "old":  "",
+        "new":  "-228.5",
+        "row":  13238,
+        "when":  {
+                     "col":  "C",
+                     "value":  ""
+                 },
+        "a":  13237,
+        "cell":  "C",
+        "sheet":  "data"
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "old":  "",
+        "new":  "Athens buys out the Macedonian garrisons; Piraeus and Sunium are freed and Salamis returns to Athens",
+        "row":  13238,
+        "when":  {
+                     "col":  "E",
+                     "value":  ""
+                 },
+        "a":  13237,
+        "cell":  "E",
+        "sheet":  "data"
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "old":  "",
+        "new":  "125/20",
+        "row":  13238,
+        "when":  {
+                     "col":  "G",
+                     "value":  ""
+                 },
+        "a":  13237,
+        "cell":  "G",
+        "sheet":  "data"
+    }
+]

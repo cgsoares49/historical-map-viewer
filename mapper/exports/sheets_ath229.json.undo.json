@@ -1,0 +1,233 @@
+﻿[
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6230,
+        "cell":  "A",
+        "address":  "A6231",
+        "old":  null,
+        "new":  "6230",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6230,
+        "cell":  "B",
+        "address":  "B6231",
+        "old":  null,
+        "new":  "12/29/2026",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6230,
+        "cell":  "C",
+        "address":  "C6231",
+        "old":  null,
+        "new":  "sunium",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6230,
+        "cell":  "D",
+        "address":  "D6231",
+        "old":  null,
+        "new":  "-229.5",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6230,
+        "cell":  "E",
+        "address":  "E6231",
+        "old":  null,
+        "new":  "-228.5",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6230,
+        "cell":  "F",
+        "address":  "F6231",
+        "old":  null,
+        "new":  "Macedonian garrison at Sunium until Athens buys it out (start date a guess)",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6230,
+        "cell":  "G",
+        "address":  "G6231",
+        "old":  null,
+        "new":  "125/20",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6230,
+        "cell":  "H",
+        "address":  "H6231",
+        "old":  null,
+        "new":  "1109",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  6230,
+        "cell":  "I",
+        "address":  "I6231",
+        "old":  null,
+        "new":  "1154",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13236,
+        "cell":  "A",
+        "address":  "A13237",
+        "old":  null,
+        "new":  "13236",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13236,
+        "cell":  "B",
+        "address":  "B13237",
+        "old":  null,
+        "new":  "12/29/2026",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13236,
+        "cell":  "C",
+        "address":  "C13237",
+        "old":  null,
+        "new":  "-229.5",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13236,
+        "cell":  "D",
+        "address":  "D13237",
+        "old":  null,
+        "new":  "sunium",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13236,
+        "cell":  "E",
+        "address":  "E13237",
+        "old":  null,
+        "new":  "Athens declares independence; Macedonian garrisons stay at Piraeus, Sunium and on Salamis (date a guess)",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13236,
+        "cell":  "F",
+        "address":  "F13237",
+        "old":  null,
+        "new":  "-228.5",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13236,
+        "cell":  "G",
+        "address":  "G13237",
+        "old":  null,
+        "new":  "125/20",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13237,
+        "cell":  "A",
+        "address":  "A13238",
+        "old":  null,
+        "new":  "13237",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13237,
+        "cell":  "B",
+        "address":  "B13238",
+        "old":  null,
+        "new":  "12/29/2026",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13237,
+        "cell":  "C",
+        "address":  "C13238",
+        "old":  null,
+        "new":  "-228.5",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13237,
+        "cell":  "E",
+        "address":  "E13238",
+        "old":  null,
+        "new":  "Athens buys out the Macedonian garrisons; Piraeus and Sunium are freed and Salamis returns to Athens",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  13237,
+        "cell":  "G",
+        "address":  "G13238",
+        "old":  null,
+        "new":  "125/20",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    }
+]
