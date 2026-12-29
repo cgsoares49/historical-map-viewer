@@ -1,0 +1,15 @@
+EVENT PACKAGE: dard229r   (built 2026-12-29)
+
+1) RUN (copies the draft files into canonical, with backups + verification):
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_dard229r.ps1" -DryRun      (look first)
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_dard229r.ps1"
+
+FILES THE SCRIPT COPIES:
+  PAR018_130_dard229r_draft.ASC                -> C:\My stuff\mapper\polareas\130\PAR018.ASC
+      130/018: retimed [284, 333, 334, 337, 338, 339], new #340 Antigonus III
+  POL018_130_dard229r_draft.PRN                -> C:\My stuff\mapper\pols\130\POL018.PRN
+      130/018: border dates -229.7 -> -229.6
+
+2) PASTE BY HAND (workbooks cannot be scripted):
+
+3) Then tell Claude 'saved, check files' (I verify files byte-for-byte and the workbook rows).

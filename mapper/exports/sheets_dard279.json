@@ -1,0 +1,197 @@
+[
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13227,
+  "row": 13228,
+  "cell": "A",
+  "old": "",
+  "new": "13227",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13227,
+  "row": 13228,
+  "cell": "B",
+  "old": "",
+  "new": "12/29/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13227,
+  "row": 13228,
+  "cell": "C",
+  "old": "",
+  "new": "-279.2",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13227,
+  "row": 13228,
+  "cell": "E",
+  "old": "",
+  "new": "Kingdom of Dardania shown N of Paeonia (start date a guess, matched to the Scordisci; extent after Wiki late 3rd century map); Celtic and Dardani tribal dots there end",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13227,
+  "row": 13228,
+  "cell": "G",
+  "old": "",
+  "new": "130/18",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13228,
+  "row": 13229,
+  "cell": "A",
+  "old": "",
+  "new": "13228",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13228,
+  "row": 13229,
+  "cell": "B",
+  "old": "",
+  "new": "12/29/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13228,
+  "row": 13229,
+  "cell": "C",
+  "old": "",
+  "new": "-229.7",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13228,
+  "row": 13229,
+  "cell": "E",
+  "old": "",
+  "new": "the Dardanians occupy Paeonia and the Axius valley; Paeonia passes from Macedonia to the Kingdom of Dardania",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13228,
+  "row": 13229,
+  "cell": "G",
+  "old": "",
+  "new": "130/18",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13229,
+  "row": 13230,
+  "cell": "A",
+  "old": "",
+  "new": "13229",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13229,
+  "row": 13230,
+  "cell": "B",
+  "old": "",
+  "new": "12/29/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13229,
+  "row": 13230,
+  "cell": "C",
+  "old": "",
+  "new": "-229.3",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13229,
+  "row": 13230,
+  "cell": "E",
+  "old": "",
+  "new": "Antigonus III recovers the Axius valley as far N as the Demir Kapu pass; N Paeonia stays Dardanian",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13229,
+  "row": 13230,
+  "cell": "G",
+  "old": "",
+  "new": "130/18",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ }
+]

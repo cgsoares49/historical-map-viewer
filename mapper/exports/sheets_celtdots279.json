@@ -1,0 +1,15 @@
+[
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13227,
+  "row": 13228,
+  "cell": "E",
+  "old": "Kingdom of Dardania shown N of Paeonia (start date a guess, matched to the Scordisci; extent after Wiki late 3rd century map); Celtic and Dardani tribal dots there end",
+  "new": "Kingdom of Dardania shown N of Paeonia (start date a guess, matched to the Scordisci; extent after Wiki late 3rd century map); Celtic and Dardani tribal dots there end, as do the Celtic dots inside the Scordisci area",
+  "when": {
+   "col": "A",
+   "value": "13227"
+  }
+ }
+]

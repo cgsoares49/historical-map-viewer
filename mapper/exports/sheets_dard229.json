@@ -1,0 +1,626 @@
+[
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6225,
+  "row": 6226,
+  "cell": "A",
+  "old": "",
+  "new": "6225",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6225,
+  "row": 6226,
+  "cell": "B",
+  "old": "",
+  "new": "12/29/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6225,
+  "row": 6226,
+  "cell": "C",
+  "old": "",
+  "new": "lysimakhos0284_1",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6225,
+  "row": 6226,
+  "cell": "D",
+  "old": "",
+  "new": "-229.9",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6225,
+  "row": 6226,
+  "cell": "E",
+  "old": "",
+  "new": "-229.8",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6225,
+  "row": 6226,
+  "cell": "F",
+  "old": "",
+  "new": "rerun march of Demetrius II north against the Dardanians to near Stobi, where he is severely defeated (route, site and date a guess)",
+  "when": {
+   "col": "F",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6225,
+  "row": 6226,
+  "cell": "G",
+  "old": "",
+  "new": "130/18",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6225,
+  "row": 6226,
+  "cell": "H",
+  "old": "",
+  "new": "323",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6225,
+  "row": 6226,
+  "cell": "I",
+  "old": "",
+  "new": "334",
+  "when": {
+   "col": "I",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13224,
+  "row": 13225,
+  "cell": "A",
+  "old": "",
+  "new": "13224",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13224,
+  "row": 13225,
+  "cell": "B",
+  "old": "",
+  "new": "12/29/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13224,
+  "row": 13225,
+  "cell": "C",
+  "old": "",
+  "new": "-229.9",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13224,
+  "row": 13225,
+  "cell": "D",
+  "old": "",
+  "new": "lysimakhos0284_1",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13224,
+  "row": 13225,
+  "cell": "E",
+  "old": "",
+  "new": "rerun march of Demetrius II north against the Dardanians to near Stobi, where he is severely defeated (route, site and date a guess)",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13224,
+  "row": 13225,
+  "cell": "F",
+  "old": "",
+  "new": "-229.8",
+  "when": {
+   "col": "F",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13224,
+  "row": 13225,
+  "cell": "G",
+  "old": "",
+  "new": "130/18",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6226,
+  "row": 6227,
+  "cell": "A",
+  "old": "",
+  "new": "6226",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6226,
+  "row": 6227,
+  "cell": "B",
+  "old": "",
+  "new": "12/29/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6226,
+  "row": 6227,
+  "cell": "C",
+  "old": "",
+  "new": "dardani0229_1",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6226,
+  "row": 6227,
+  "cell": "D",
+  "old": "",
+  "new": "-229.9",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6226,
+  "row": 6227,
+  "cell": "E",
+  "old": "",
+  "new": "-229.8",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6226,
+  "row": 6227,
+  "cell": "F",
+  "old": "",
+  "new": "Dardanian column comes down the Axius and meets Demetrius II near Stobi (guess; cut from the Brennus route)",
+  "when": {
+   "col": "F",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6226,
+  "row": 6227,
+  "cell": "G",
+  "old": "",
+  "new": "130/18",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6226,
+  "row": 6227,
+  "cell": "H",
+  "old": "",
+  "new": "380",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6226,
+  "row": 6227,
+  "cell": "I",
+  "old": "",
+  "new": "333",
+  "when": {
+   "col": "I",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13225,
+  "row": 13226,
+  "cell": "A",
+  "old": "",
+  "new": "13225",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13225,
+  "row": 13226,
+  "cell": "B",
+  "old": "",
+  "new": "12/29/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13225,
+  "row": 13226,
+  "cell": "C",
+  "old": "",
+  "new": "-229.9",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13225,
+  "row": 13226,
+  "cell": "D",
+  "old": "",
+  "new": "dardani0229_1",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13225,
+  "row": 13226,
+  "cell": "E",
+  "old": "",
+  "new": "Dardanian column comes down the Axius and meets Demetrius II near Stobi (guess; cut from the Brennus route)",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13225,
+  "row": 13226,
+  "cell": "F",
+  "old": "",
+  "new": "-229.8",
+  "when": {
+   "col": "F",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13225,
+  "row": 13226,
+  "cell": "G",
+  "old": "",
+  "new": "130/18",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6227,
+  "row": 6228,
+  "cell": "A",
+  "old": "",
+  "new": "6227",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6227,
+  "row": 6228,
+  "cell": "B",
+  "old": "",
+  "new": "12/29/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6227,
+  "row": 6228,
+  "cell": "C",
+  "old": "",
+  "new": "celts0280_1",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6227,
+  "row": 6228,
+  "cell": "D",
+  "old": "",
+  "new": "-229.8",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6227,
+  "row": 6228,
+  "cell": "E",
+  "old": "",
+  "new": "-229.6",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6227,
+  "row": 6228,
+  "cell": "F",
+  "old": "",
+  "new": "rerun Dardanians push on down the Axius past Demir Kapu after the defeat of Demetrius II (guess; reuses the Brennus route)",
+  "when": {
+   "col": "F",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6227,
+  "row": 6228,
+  "cell": "G",
+  "old": "",
+  "new": "130/18",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6227,
+  "row": 6228,
+  "cell": "H",
+  "old": "",
+  "new": "326",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6227,
+  "row": 6228,
+  "cell": "I",
+  "old": "",
+  "new": "284",
+  "when": {
+   "col": "I",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13226,
+  "row": 13227,
+  "cell": "A",
+  "old": "",
+  "new": "13226",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13226,
+  "row": 13227,
+  "cell": "B",
+  "old": "",
+  "new": "12/29/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13226,
+  "row": 13227,
+  "cell": "C",
+  "old": "",
+  "new": "-229.8",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13226,
+  "row": 13227,
+  "cell": "D",
+  "old": "",
+  "new": "celts0280_1",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13226,
+  "row": 13227,
+  "cell": "E",
+  "old": "",
+  "new": "rerun Dardanians push on down the Axius past Demir Kapu after the defeat of Demetrius II (guess; reuses the Brennus route)",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13226,
+  "row": 13227,
+  "cell": "F",
+  "old": "",
+  "new": "-229.6",
+  "when": {
+   "col": "F",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13226,
+  "row": 13227,
+  "cell": "G",
+  "old": "",
+  "new": "130/18",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ }
+]

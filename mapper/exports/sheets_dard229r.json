@@ -1,0 +1,249 @@
+[
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6225,
+  "row": 6226,
+  "cell": "D",
+  "old": "-229.9",
+  "new": "-229.8",
+  "when": {
+   "col": "A",
+   "value": "6225"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6225,
+  "row": 6226,
+  "cell": "E",
+  "old": "-229.8",
+  "new": "-229.7",
+  "when": {
+   "col": "A",
+   "value": "6225"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6226,
+  "row": 6227,
+  "cell": "E",
+  "old": "-229.8",
+  "new": "-229.5",
+  "when": {
+   "col": "A",
+   "value": "6226"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6227,
+  "row": 6228,
+  "cell": "D",
+  "old": "-229.8",
+  "new": "-229.7",
+  "when": {
+   "col": "A",
+   "value": "6227"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6227,
+  "row": 6228,
+  "cell": "E",
+  "old": "-229.6",
+  "new": "-229.5",
+  "when": {
+   "col": "A",
+   "value": "6227"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6228,
+  "row": 6229,
+  "cell": "A",
+  "old": "",
+  "new": "6228",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6228,
+  "row": 6229,
+  "cell": "B",
+  "old": "",
+  "new": "12/29/2026",
+  "when": {
+   "col": "B",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6228,
+  "row": 6229,
+  "cell": "C",
+  "old": "",
+  "new": "lysimakhos0284_1",
+  "when": {
+   "col": "C",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6228,
+  "row": 6229,
+  "cell": "D",
+  "old": "",
+  "new": "-229.5",
+  "when": {
+   "col": "D",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6228,
+  "row": 6229,
+  "cell": "E",
+  "old": "",
+  "new": "-229.3",
+  "when": {
+   "col": "E",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6228,
+  "row": 6229,
+  "cell": "F",
+  "old": "",
+  "new": "exp of Antigonus III into occupied Paeonia",
+  "when": {
+   "col": "F",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6228,
+  "row": 6229,
+  "cell": "G",
+  "old": "",
+  "new": "130/18",
+  "when": {
+   "col": "G",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6228,
+  "row": 6229,
+  "cell": "H",
+  "old": "",
+  "new": "323",
+  "when": {
+   "col": "H",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": 6228,
+  "row": 6229,
+  "cell": "I",
+  "old": "",
+  "new": "340",
+  "when": {
+   "col": "I",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13229,
+  "row": 13230,
+  "cell": "B",
+  "old": "",
+  "new": "12/29/2026",
+  "when": {
+   "col": "A",
+   "value": "13229"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13229,
+  "row": 13230,
+  "cell": "C",
+  "old": "",
+  "new": "-229.5",
+  "when": {
+   "col": "A",
+   "value": "13229"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13229,
+  "row": 13230,
+  "cell": "D",
+  "old": "",
+  "new": "lysimakhos0284_1",
+  "when": {
+   "col": "A",
+   "value": "13229"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13229,
+  "row": 13230,
+  "cell": "F",
+  "old": "",
+  "new": "-229.3",
+  "when": {
+   "col": "A",
+   "value": "13229"
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": 13229,
+  "row": 13230,
+  "cell": "G",
+  "old": "",
+  "new": "130/18",
+  "when": {
+   "col": "A",
+   "value": "13229"
+  }
+ }
+]
