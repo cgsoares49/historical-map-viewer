@@ -94,9 +94,9 @@ anti macedon alliance,-339,-262,37.5,23.3
 anti roman alliance,-341,-338,42.5,15.0
 anti spartan alliance,-395,-386,38.5,25.3
 antigonid ally,-313,-290,37.6,23.5
-antigonid kingdom,-306,-278,38.1,26.7
+antigonid kingdom,-306,-278,38.2,26.7
 antigua and barbuda,1990,,17.5,-62.5
-antipatrid ally,-310,-306,41.0,27.0
+antipatrid ally,-310,-306,41.1,26.4
 anupa,-610,-348,22.5,77.5
 anuradhapura,-326,-1,7.5,78.7
 aparytae,-610,-544,32.5,72.5
@@ -126,7 +126,8 @@ assyrian revolt,-1196,-1056,36.2,42.5
 asvaka,-610,-516,34.1,72.5
 athamania,-431,-1,37.5,22.5
 athenian ally,-384,-379,37.5,27.5
-athens,-900,-268,38.6,24.4
+athens,-900,-1,38.5,24.3
+atintanes,-229,-1,42.5,21.0
 atropatene,-320,-1,39.3,47.1
 atuna,-827,-680,37.5,33.8
 audumbaras,-600,-323,32.5,75.8
@@ -174,7 +175,7 @@ bithynia,-323,-1,42.0,29.7
 bithynians,-696,-552,42.5,29.6
 biyang,-770,-564,32.5,117.5
 bo,-770,-640,32.5,112.5
-boeotia,-730,-288,37.5,22.5
+boeotia,-730,-1,37.5,22.5
 bolivia,1990,,-15.0,-62.5
 bosnia and herzegovina,1990,,45.0,18.0
 bosporan kingdom,-480,-1,46.8,37.4
@@ -248,7 +249,7 @@ comoros,1990,,-12.5,45.0
 cong,-770,-600,32.5,107.5
 congo,1990,,-2.5,15.0
 corcyra,-666,-300,38.8,20.0
-corinthia,-748,-339,38.4,20.3
+corinthia,-748,-339,38.3,20.3
 coronea,-386,-379,37.5,22.5
 cossaeans,-330,-324,32.5,47.5
 costa rica,1990,,10.0,-85.0
@@ -272,7 +273,7 @@ dao,-770,-638,32.5,112.5
 daoi,-330,-1,41.0,54.4
 dapeng,-1350,-1208,32.5,117.5
 daradas,-610,-1,37.5,72.5
-dardani,-800,-1,42.5,21.0
+dardani,-800,-230,42.5,21.0
 dasarnas,-610,-350,22.5,77.5
 dassaretis,-500,-400,42.5,21.0
 daunians,-800,-324,42.5,15.0
@@ -362,7 +363,7 @@ enzite,-931,-802,37.5,40.0
 eordaia,-540,-476,42.5,21.0
 epicnemidian locris,-696,-264,38.6,22.2
 epidauria,-780,-670,37.5,22.5
-epirote ally,-278,-277,39.6,16.5
+epirote ally,-278,-277,39.8,16.8
 epirus,-232,-1,38.8,20.6
 equatorial guinea,1990,,0.0,10.0
 er,-770,-700,32.5,112.5
@@ -416,7 +417,7 @@ great chiefs of the meshwesh,-746,-726,32.5,32.5
 greco-bactrian kingdom,-256,-1,36.4,65.2
 greece,1990,,37.5,22.5
 greek alliance,-481,-478,37.6,25.5
-greek city state,-316,-1,42.5,15.0
+greek city state,-316,-1,41.0,17.6
 greek mercenaries,-333,-332,36.0,31.8
 greeks,-631,-630,38.9,33.5
 grenada,1990,,12.5,-62.5
@@ -478,7 +479,7 @@ iberians,-1725,-1,41.1,1.5
 iceland,1990,,65.0,-23.0
 idamaraz,-1742,-1616,35.4,42.5
 ikshvakus,-364,-362,27.5,82.5
-illyrian kingdom,-279,-1,41.2,19.1
+illyrian kingdom,-279,-1,40.9,19.1
 illyrian tributary,-372,-370,42.5,21.0
 illyrians,-2400,-1,42.7,18.6
 illyrioi,-500,-1,42.5,15.0
@@ -555,7 +556,7 @@ kingdom of adanaya,-1850,-1518,37.5,35.0
 kingdom of akshak,-2372,-2284,33.3,43.0
 kingdom of alakhtum,-2400,-2200,37.5,37.5
 kingdom of andarig,-1826,-1726,37.5,42.5
-kingdom of antiochus hierax,-238,-1,38.4,28.4
+kingdom of antiochus hierax,-238,-229,38.3,28.4
 kingdom of argos,-780,-494,37.5,22.5
 kingdom of armenia,-323,-1,39.0,40.7
 kingdom of arrapha,-1726,-760,37.5,44.5
@@ -564,6 +565,7 @@ kingdom of awan,-2400,-1170,31.1,50.6
 kingdom of babylon,-1898,-482,32.8,44.8
 kingdom of carchemish,-1190,-606,37.5,37.5
 kingdom of cyrene,-632,-247,33.1,20.7
+kingdom of dardania,-279,-1,42.5,21.0
 kingdom of der,-2075,-1228,32.5,46.1
 kingdom of ebla,-2400,-2000,35.6,38.6
 kingdom of epirus,-330,-232,39.4,19.5
@@ -583,9 +585,9 @@ kingdom of kush,-1776,-1,29.0,32.3
 kingdom of kussara,-1800,-1676,38.3,36.1
 kingdom of lagash,-2340,-1920,32.5,48.2
 kingdom of larsa,-2270,-1736,32.5,46.4
-kingdom of lysimakhos,-306,-281,40.0,26.3
-kingdom of macedon,-650,-301,36.1,34.4
-kingdom of macedonia,-277,-1,39.4,22.7
+kingdom of lysimakhos,-306,-281,40.0,26.2
+kingdom of macedon,-650,-301,36.1,34.3
+kingdom of macedonia,-277,-1,39.5,22.7
 kingdom of malgium,-1936,-1846,32.5,45.0
 kingdom of mari,-2400,-2190,34.3,41.7
 kingdom of melid,-1190,-626,37.5,37.5
@@ -690,9 +692,9 @@ lycians,-1000,-362,37.5,29.4
 lydia,-850,-547,38.7,29.2
 lydians,-1000,-850,37.5,27.5
 lynkestis,-540,-392,42.5,21.0
-macedon,-281,-277,39.9,23.0
+macedon,-281,-277,40.0,22.9
 macedonia,1990,,42.5,21.0
-macedonian ally,-338,-322,37.9,26.3
+macedonian ally,-338,-322,37.9,26.2
 madagascar,1990,,-20.0,47.5
 madra,-950,-326,32.5,75.0
 maeotians,-380,-326,44.9,39.0
@@ -843,6 +845,7 @@ parauaea,-431,-350,42.5,21.0
 pardabathra,-338,-325,22.9,67.5
 parsua,-860,-744,34.9,45.0
 parthia,-522,-1,35.8,57.1
+parthini,-229,-1,42.5,21.0
 pashime,-2400,-1346,28.2,52.1
 patagonian peoples,-2400,-1,-49.5,-72.0
 patin (unqi),-1190,-605,37.5,37.5
@@ -852,7 +855,7 @@ pelasgians,-2400,-1506,37.5,23.2
 peloponnesian league,-426,-366,38.3,24.3
 peng,-770,-650,32.5,115.0
 pengzhi,-771,-698,32.5,110.0
-pergamon,-262,-1,37.5,27.5
+pergamon,-262,-1,38.2,27.6
 persia,-653,-550,29.2,53.0
 persian empire,-550,-1,35.3,36.4
 persian revolt,-522,-521,29.4,54.0
@@ -865,7 +868,7 @@ philippines,1990,,12.5,122.5
 philistia,-1020,-604,32.5,34.6
 philistines,-1180,-1020,32.5,36.7
 phlius,-656,-338,37.5,22.5
-phocis,-696,-232,37.5,21.7
+phocis,-696,-1,37.5,21.7
 phoenicians,-1146,-602,34.5,21.0
 phrygian kingdom,-1120,-654,39.8,31.4
 phrygians,-1224,-586,40.4,31.4
@@ -909,7 +912,7 @@ qi,-770,-1,36.7,117.0
 qi(2),-770,-446,37.5,117.5
 qi(3),-770,-706,37.5,117.5
 qiang,-771,-1,37.5,100.0
-qin,-772,-1,34.5,110.8
+qin,-772,-1,34.5,110.9
 qiuyou,-770,-458,37.5,112.5
 qu,-770,-678,37.5,112.5
 quaman,-770,-612,32.5,111.2
@@ -927,7 +930,7 @@ ren,-770,-336,37.5,117.5
 revolt,-553,-238,37.2,31.9
 revolt of antigonus,-322,-321,37.5,30.0
 revolt of antiochus hierax,-240,-238,38.2,28.5
-revolt of antipater,-322,-321,41.3,22.8
+revolt of antipater,-322,-321,41.4,22.6
 revolt of ariobarzanes,-367,-362,40.7,27.5
 revolt of artabazus,-356,-353,40.5,27.5
 revolt of autophradates,-364,-360,37.5,27.9
@@ -950,7 +953,7 @@ rhegion,-622,-1,38.3,17.1
 rhodos,-320,-1,37.5,27.5
 roman ally,-308,-1,41.4,14.3
 roman latin colony,-264,-1,42.5,14.8
-roman republic,-509,-1,41.4,14.3
+roman republic,-509,-1,41.4,14.4
 romania,1990,,45.0,24.0
 rong,-770,-594,34.4,115.5
 rui,-772,-642,33.7,110.0
@@ -1222,7 +1225,7 @@ zeng,-772,-678,32.5,112.5
 zeng(2),-770,-568,34.9,117.5
 zhang,-770,-664,37.5,117.5
 zhangzhung,-500,-1,33.2,81.7
-zhao,-453,-1,38.2,114.1
+zhao,-453,-1,38.2,114.0
 zhao clan,-500,-453,37.5,112.5
 zhen,-770,-700,32.5,112.5
 zheng,-770,-376,33.1,112.9
