@@ -1,0 +1,340 @@
+﻿[
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cities",
+        "a":  "header",
+        "row":  1,
+        "cell":  "A",
+        "old":  "1157",
+        "new":  1158,
+        "when":  {
+                     "col":  "E",
+                     "value":  "1049"
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cities",
+        "a":  "header",
+        "row":  1,
+        "cell":  "E",
+        "old":  "1049",
+        "new":  1050,
+        "when":  {
+                     "col":  "A",
+                     "value":  "1157"
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cities",
+        "a":  "1158",
+        "row":  1053,
+        "cell":  "A",
+        "old":  "",
+        "new":  1158,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cities",
+        "a":  "1158",
+        "row":  1053,
+        "cell":  "B",
+        "old":  "",
+        "new":  "125/025",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cities",
+        "a":  "1158",
+        "row":  1053,
+        "cell":  "C",
+        "old":  "",
+        "new":  "125/025",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cities",
+        "a":  "1158",
+        "row":  1053,
+        "cell":  "D",
+        "old":  "",
+        "new":  "Koloe (battle)",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cities",
+        "a":  "1158",
+        "row":  1053,
+        "cell":  "E",
+        "old":  "",
+        "new":  1050,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cities",
+        "a":  "1158",
+        "row":  1053,
+        "cell":  "F",
+        "old":  "",
+        "new":  27.9,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cities",
+        "a":  "1158",
+        "row":  1053,
+        "cell":  "G",
+        "old":  "",
+        "new":  38.66,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cities",
+        "a":  "1158",
+        "row":  1053,
+        "cell":  "K",
+        "old":  "",
+        "new":  27.9,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cities",
+        "a":  "1158",
+        "row":  1053,
+        "cell":  "L",
+        "old":  "",
+        "new":  38.66,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cities",
+        "a":  "1158",
+        "row":  1053,
+        "cell":  "N",
+        "old":  "",
+        "new":  -229.2,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cities",
+        "a":  "1158",
+        "row":  1053,
+        "cell":  "O",
+        "old":  "",
+        "new":  "-209.2",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cities",
+        "a":  "1158",
+        "row":  1053,
+        "cell":  "P",
+        "old":  "",
+        "new":  46386,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cities",
+        "a":  "1158",
+        "row":  1053,
+        "cell":  "Q",
+        "old":  "",
+        "new":  "Battle of Koloe: Attalus I defeats Antiochus Hierax by Lake Koloe in Lydia (date uncertain: 229, CAH VII.22 p 721; 228 in the NCAH VII.1 Chronological Table); exact site unknown, point = where the two army heads meet, W of the lake; stop = start + 20 yrs",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cards",
+        "a":  "card 67",
+        "row":  618,
+        "cell":  "A",
+        "old":  "",
+        "new":  "125/025",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cards",
+        "a":  "card 67",
+        "row":  618,
+        "cell":  "B",
+        "old":  "",
+        "new":  67,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cards",
+        "a":  "card 67",
+        "row":  618,
+        "cell":  "C",
+        "old":  "",
+        "new":  27.9,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cards",
+        "a":  "card 67",
+        "row":  618,
+        "cell":  "D",
+        "old":  "",
+        "new":  38.66,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cards",
+        "a":  "card 67",
+        "row":  618,
+        "cell":  "E",
+        "old":  "",
+        "new":  1,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cards",
+        "a":  "card 67",
+        "row":  618,
+        "cell":  "F",
+        "old":  "",
+        "new":  -229.2,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cards",
+        "a":  "card 67",
+        "row":  618,
+        "cell":  "G",
+        "old":  "",
+        "new":  -209.2,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cards",
+        "a":  "card 67",
+        "row":  618,
+        "cell":  "H",
+        "old":  "",
+        "new":  "Koloe (battle)",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cards",
+        "a":  "card 67",
+        "row":  618,
+        "cell":  "I",
+        "old":  "",
+        "new":  1050,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cards",
+        "a":  "card 67",
+        "row":  618,
+        "cell":  "J",
+        "old":  "",
+        "new":  -1,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "cities.xlsx",
+        "sheet":  "cards",
+        "a":  "card 67",
+        "row":  618,
+        "cell":  "K",
+        "old":  "",
+        "new":  7,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    }
+]

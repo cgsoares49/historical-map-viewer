@@ -1,0 +1,977 @@
+﻿[
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13240",
+        "row":  13241,
+        "cell":  "A",
+        "old":  "",
+        "new":  13240,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13240",
+        "row":  13241,
+        "cell":  "B",
+        "old":  "",
+        "new":  46386,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13240",
+        "row":  13241,
+        "cell":  "C",
+        "old":  "",
+        "new":  -229.7,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13240",
+        "row":  13241,
+        "cell":  "D",
+        "old":  "",
+        "new":  "pergamon0229_1",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13240",
+        "row":  13241,
+        "cell":  "E",
+        "old":  "",
+        "new":  "Attalus marches from Pergamum into Hellespontine Phrygia against Hierax (route, site and date a guess)",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13240",
+        "row":  13241,
+        "cell":  "F",
+        "old":  "",
+        "new":  -229.5,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13240",
+        "row":  13241,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/25",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13241",
+        "row":  13242,
+        "cell":  "A",
+        "old":  "",
+        "new":  13241,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13241",
+        "row":  13242,
+        "cell":  "B",
+        "old":  "",
+        "new":  46386,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13241",
+        "row":  13242,
+        "cell":  "C",
+        "old":  "",
+        "new":  -229.6,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13241",
+        "row":  13242,
+        "cell":  "D",
+        "old":  "",
+        "new":  "hierax0229_1",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13241",
+        "row":  13242,
+        "cell":  "E",
+        "old":  "",
+        "new":  "Hierax marches from Sardis to meet Attalus in Hellespontine Phrygia, and is defeated (route, site and date a guess)",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13241",
+        "row":  13242,
+        "cell":  "F",
+        "old":  "",
+        "new":  -229.5,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13241",
+        "row":  13242,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/25",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13242",
+        "row":  13243,
+        "cell":  "A",
+        "old":  "",
+        "new":  13242,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13242",
+        "row":  13243,
+        "cell":  "B",
+        "old":  "",
+        "new":  46386,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13242",
+        "row":  13243,
+        "cell":  "C",
+        "old":  "",
+        "new":  -229.5,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13242",
+        "row":  13243,
+        "cell":  "E",
+        "old":  "",
+        "new":  "Hellespontine Phrygia with Tenedos passes from Antiochus Hierax to Pergamon (date a guess)",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13242",
+        "row":  13243,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/25",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13243",
+        "row":  13244,
+        "cell":  "A",
+        "old":  "",
+        "new":  13243,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13243",
+        "row":  13244,
+        "cell":  "B",
+        "old":  "",
+        "new":  46386,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13243",
+        "row":  13244,
+        "cell":  "C",
+        "old":  "",
+        "new":  -229.4,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13243",
+        "row":  13244,
+        "cell":  "D",
+        "old":  "",
+        "new":  "pergamon0229_2",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13243",
+        "row":  13244,
+        "cell":  "E",
+        "old":  "",
+        "new":  "Attalus marches from Pergamum to Lake Koloe in Lydia (route and date a guess)",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13243",
+        "row":  13244,
+        "cell":  "F",
+        "old":  "",
+        "new":  -229.2,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13243",
+        "row":  13244,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/25",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13244",
+        "row":  13245,
+        "cell":  "A",
+        "old":  "",
+        "new":  13244,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13244",
+        "row":  13245,
+        "cell":  "B",
+        "old":  "",
+        "new":  46386,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13244",
+        "row":  13245,
+        "cell":  "C",
+        "old":  "",
+        "new":  -229.3,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13244",
+        "row":  13245,
+        "cell":  "D",
+        "old":  "",
+        "new":  "hierax0229_2",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13244",
+        "row":  13245,
+        "cell":  "E",
+        "old":  "",
+        "new":  "Hierax marches from Sardis to Lake Koloe, and is defeated by Attalus (route and date a guess)",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13244",
+        "row":  13245,
+        "cell":  "F",
+        "old":  "",
+        "new":  -229.2,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13244",
+        "row":  13245,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/25",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13245",
+        "row":  13246,
+        "cell":  "A",
+        "old":  "",
+        "new":  13245,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13245",
+        "row":  13246,
+        "cell":  "B",
+        "old":  "",
+        "new":  46386,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13245",
+        "row":  13246,
+        "cell":  "C",
+        "old":  "",
+        "new":  -229.2,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13245",
+        "row":  13246,
+        "cell":  "E",
+        "old":  "",
+        "new":  "Lydia passes from Antiochus Hierax to Pergamon (date a guess)",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13245",
+        "row":  13246,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/25",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6232",
+        "row":  6233,
+        "cell":  "A",
+        "old":  "",
+        "new":  6232,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6232",
+        "row":  6233,
+        "cell":  "B",
+        "old":  "",
+        "new":  46386,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6232",
+        "row":  6233,
+        "cell":  "C",
+        "old":  "",
+        "new":  "pergamon0229_1",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6232",
+        "row":  6233,
+        "cell":  "D",
+        "old":  "",
+        "new":  -229.7,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6232",
+        "row":  6233,
+        "cell":  "E",
+        "old":  "",
+        "new":  -229.5,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6232",
+        "row":  6233,
+        "cell":  "F",
+        "old":  "",
+        "new":  "Attalus marches from Pergamum into Hellespontine Phrygia against Hierax (route, site and date a guess)",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6232",
+        "row":  6233,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/25",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6232",
+        "row":  6233,
+        "cell":  "H",
+        "old":  "",
+        "new":  679,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6232",
+        "row":  6233,
+        "cell":  "I",
+        "old":  "",
+        "new":  809,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6233",
+        "row":  6234,
+        "cell":  "A",
+        "old":  "",
+        "new":  6233,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6233",
+        "row":  6234,
+        "cell":  "B",
+        "old":  "",
+        "new":  46386,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6233",
+        "row":  6234,
+        "cell":  "C",
+        "old":  "",
+        "new":  "hierax0229_1",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6233",
+        "row":  6234,
+        "cell":  "D",
+        "old":  "",
+        "new":  -229.6,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6233",
+        "row":  6234,
+        "cell":  "E",
+        "old":  "",
+        "new":  -229.5,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6233",
+        "row":  6234,
+        "cell":  "F",
+        "old":  "",
+        "new":  "Hierax marches from Sardis to meet Attalus in Hellespontine Phrygia, and is defeated (route, site and date a guess)",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6233",
+        "row":  6234,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/25",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6233",
+        "row":  6234,
+        "cell":  "H",
+        "old":  "",
+        "new":  680,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6233",
+        "row":  6234,
+        "cell":  "I",
+        "old":  "",
+        "new":  810,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6234",
+        "row":  6235,
+        "cell":  "A",
+        "old":  "",
+        "new":  6234,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6234",
+        "row":  6235,
+        "cell":  "B",
+        "old":  "",
+        "new":  46386,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6234",
+        "row":  6235,
+        "cell":  "C",
+        "old":  "",
+        "new":  "pergamon0229_2",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6234",
+        "row":  6235,
+        "cell":  "D",
+        "old":  "",
+        "new":  -229.4,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6234",
+        "row":  6235,
+        "cell":  "E",
+        "old":  "",
+        "new":  -229.2,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6234",
+        "row":  6235,
+        "cell":  "F",
+        "old":  "",
+        "new":  "Attalus marches from Pergamum to Lake Koloe in Lydia (route and date a guess)",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6234",
+        "row":  6235,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/25",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6234",
+        "row":  6235,
+        "cell":  "H",
+        "old":  "",
+        "new":  681,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6234",
+        "row":  6235,
+        "cell":  "I",
+        "old":  "",
+        "new":  811,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6235",
+        "row":  6236,
+        "cell":  "A",
+        "old":  "",
+        "new":  6235,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6235",
+        "row":  6236,
+        "cell":  "B",
+        "old":  "",
+        "new":  46386,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6235",
+        "row":  6236,
+        "cell":  "C",
+        "old":  "",
+        "new":  "hierax0229_2",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6235",
+        "row":  6236,
+        "cell":  "D",
+        "old":  "",
+        "new":  -229.3,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6235",
+        "row":  6236,
+        "cell":  "E",
+        "old":  "",
+        "new":  -229.2,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6235",
+        "row":  6236,
+        "cell":  "F",
+        "old":  "",
+        "new":  "Hierax marches from Sardis to Lake Koloe, and is defeated by Attalus (route and date a guess)",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6235",
+        "row":  6236,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/25",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6235",
+        "row":  6236,
+        "cell":  "H",
+        "old":  "",
+        "new":  682,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6235",
+        "row":  6236,
+        "cell":  "I",
+        "old":  "",
+        "new":  812,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient secondaries.xlsx",
+        "sheet":  "admins",
+        "a":  "Hierax army",
+        "row":  2981,
+        "cell":  "E",
+        "old":  "",
+        "new":  -229.6,
+        "when":  {
+                     "col":  "B",
+                     "value":  "Kingdom of Antiochus Hierax - Army of Antiochus Hierax"
+                 }
+    }
+]

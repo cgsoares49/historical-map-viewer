@@ -1,0 +1,17 @@
+EVENT PACKAGE: attal229c   (built 2026-12-30)
+
+1) RUN (copies the draft files into canonical, with backups + verification):
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_attal229c.ps1" -DryRun      (look first)
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_attal229c.ps1"
+
+FILES THE SCRIPT COPIES:
+  PAR025_125_attal229c_draft.ASC               -> C:\My stuff\mapper\polareas\125\PAR025.ASC
+      125/025: handover to Pergamon 0.1 later
+  PAR030_125_attal229c_draft.ASC               -> C:\My stuff\mapper\polareas\125\PAR030.ASC
+      125/030: handover to Pergamon 0.1 later
+  PAR024_130_attal229c_draft.ASC               -> C:\My stuff\mapper\polareas\130\PAR024.ASC
+      130/024: handover to Pergamon 0.1 later
+
+2) PASTE BY HAND (workbooks cannot be scripted):
+
+3) Then tell Claude 'saved, check files' (I verify files byte-for-byte and the workbook rows).
