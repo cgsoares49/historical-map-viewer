@@ -1,0 +1,535 @@
+﻿[
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13238",
+        "row":  13239,
+        "cell":  "A",
+        "old":  "",
+        "new":  13238,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13238",
+        "row":  13239,
+        "cell":  "B",
+        "old":  "",
+        "new":  46386,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13238",
+        "row":  13239,
+        "cell":  "C",
+        "old":  "",
+        "new":  -229.5,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13238",
+        "row":  13239,
+        "cell":  "E",
+        "old":  "",
+        "new":  "Tegea, Mantineia and Orchomenus (with Caphyae) pass from the Aetolian League to Sparta (date a guess)",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13238",
+        "row":  13239,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/20",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13239",
+        "row":  13240,
+        "cell":  "A",
+        "old":  "",
+        "new":  13239,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13239",
+        "row":  13240,
+        "cell":  "B",
+        "old":  "",
+        "new":  46386,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13239",
+        "row":  13240,
+        "cell":  "C",
+        "old":  "",
+        "new":  -229.4,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13239",
+        "row":  13240,
+        "cell":  "D",
+        "old":  "",
+        "new":  "athenaeum",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13239",
+        "row":  13240,
+        "cell":  "E",
+        "old":  "",
+        "new":  "Cleomenes III occupies and garrisons the Athenaeum in Belbinatis (location approximate; date a guess)",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13239",
+        "row":  13240,
+        "cell":  "F",
+        "old":  "",
+        "new":  -224.3,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13239",
+        "row":  13240,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/20",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6231",
+        "row":  6232,
+        "cell":  "A",
+        "old":  "",
+        "new":  6231,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6231",
+        "row":  6232,
+        "cell":  "B",
+        "old":  "",
+        "new":  46386,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6231",
+        "row":  6232,
+        "cell":  "C",
+        "old":  "",
+        "new":  "athenaeum",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6231",
+        "row":  6232,
+        "cell":  "D",
+        "old":  "",
+        "new":  -229.4,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6231",
+        "row":  6232,
+        "cell":  "E",
+        "old":  "",
+        "new":  -224.3,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6231",
+        "row":  6232,
+        "cell":  "F",
+        "old":  "",
+        "new":  "Spartan garrison at the Athenaeum until Antigonus III takes it (location and start date a guess)",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6231",
+        "row":  6232,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/20",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6231",
+        "row":  6232,
+        "cell":  "H",
+        "old":  "",
+        "new":  1110,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6231",
+        "row":  6232,
+        "cell":  "I",
+        "old":  "",
+        "new":  1155,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "tribal dots",
+        "a":  "7441",
+        "row":  4070,
+        "cell":  "A",
+        "old":  "",
+        "new":  7441,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "tribal dots",
+        "a":  "7441",
+        "row":  4070,
+        "cell":  "B",
+        "old":  "",
+        "new":  46386,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "tribal dots",
+        "a":  "7441",
+        "row":  4070,
+        "cell":  "C",
+        "old":  "",
+        "new":  22.22,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "tribal dots",
+        "a":  "7441",
+        "row":  4070,
+        "cell":  "D",
+        "old":  "",
+        "new":  37.27,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "tribal dots",
+        "a":  "7441",
+        "row":  4070,
+        "cell":  "E",
+        "old":  "",
+        "new":  "Spartan garrison",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "tribal dots",
+        "a":  "7441",
+        "row":  4070,
+        "cell":  "F",
+        "old":  "",
+        "new":  "125/020",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "tribal dots",
+        "a":  "7441",
+        "row":  4070,
+        "cell":  "G",
+        "old":  "",
+        "new":  1110,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "tribal dots",
+        "a":  "7441",
+        "row":  4070,
+        "cell":  "H",
+        "old":  "",
+        "new":  1155,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "tribal dots",
+        "a":  "7441",
+        "row":  4070,
+        "cell":  "I",
+        "old":  "",
+        "new":  -229.4,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "tribal dots",
+        "a":  "7441",
+        "row":  4070,
+        "cell":  "J",
+        "old":  "",
+        "new":  -224.3,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "tribal dots",
+        "a":  "7441",
+        "row":  4070,
+        "cell":  "M",
+        "old":  "",
+        "new":  "athenaeum",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "tribal dots",
+        "a":  "7441",
+        "row":  4070,
+        "cell":  "P",
+        "old":  "",
+        "new":  "0.04 radius",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient secondaries.xlsx",
+        "sheet":  "admins",
+        "a":  "Tegea",
+        "row":  4994,
+        "cell":  "A",
+        "old":  "",
+        "new":  "Sparta",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient secondaries.xlsx",
+        "sheet":  "admins",
+        "a":  "Tegea",
+        "row":  4994,
+        "cell":  "B",
+        "old":  "",
+        "new":  "Kingdom of Sparta - Tegea",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient secondaries.xlsx",
+        "sheet":  "admins",
+        "a":  "Tegea",
+        "row":  4994,
+        "cell":  "C",
+        "old":  "",
+        "new":  27,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient secondaries.xlsx",
+        "sheet":  "admins",
+        "a":  "Tegea",
+        "row":  4994,
+        "cell":  "E",
+        "old":  "",
+        "new":  -229.5,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient secondaries.xlsx",
+        "sheet":  "admins",
+        "a":  "Mantineia",
+        "row":  4995,
+        "cell":  "A",
+        "old":  "",
+        "new":  "Sparta",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient secondaries.xlsx",
+        "sheet":  "admins",
+        "a":  "Mantineia",
+        "row":  4995,
+        "cell":  "B",
+        "old":  "",
+        "new":  "Kingdom of Sparta - Mantineia",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient secondaries.xlsx",
+        "sheet":  "admins",
+        "a":  "Mantineia",
+        "row":  4995,
+        "cell":  "C",
+        "old":  "",
+        "new":  28,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient secondaries.xlsx",
+        "sheet":  "admins",
+        "a":  "Mantineia",
+        "row":  4995,
+        "cell":  "E",
+        "old":  "",
+        "new":  -229.5,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    }
+]
