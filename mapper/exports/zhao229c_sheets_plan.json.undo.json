@@ -1,0 +1,156 @@
+﻿[
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13250",
+        "cell":  "A",
+        "address":  "A13251",
+        "old":  null,
+        "new":  13250,
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13250",
+        "cell":  "B",
+        "address":  "B13251",
+        "old":  null,
+        "new":  46386,
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13250",
+        "cell":  "C",
+        "address":  "C13251",
+        "old":  null,
+        "new":  -229.4,
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13250",
+        "cell":  "D",
+        "address":  "D13251",
+        "old":  null,
+        "new":  "qin0229_4",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13250",
+        "cell":  "E",
+        "address":  "E13251",
+        "old":  null,
+        "new":  "Yang Duanhe besieges Handan (date a guess)",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13250",
+        "cell":  "G",
+        "address":  "G13251",
+        "old":  null,
+        "new":  "125/110",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6240",
+        "cell":  "A",
+        "address":  "A6241",
+        "old":  null,
+        "new":  6240,
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6240",
+        "cell":  "B",
+        "address":  "B6241",
+        "old":  null,
+        "new":  46386,
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6240",
+        "cell":  "C",
+        "address":  "C6241",
+        "old":  null,
+        "new":  "qin0229_4",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6240",
+        "cell":  "D",
+        "address":  "D6241",
+        "old":  null,
+        "new":  -229.4,
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6240",
+        "cell":  "F",
+        "address":  "F6241",
+        "old":  null,
+        "new":  "Yang Duanhe besieges Handan (date a guess)",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6240",
+        "cell":  "G",
+        "address":  "G6241",
+        "old":  null,
+        "new":  "125/110",
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6240",
+        "cell":  "H",
+        "address":  "H6241",
+        "old":  null,
+        "new":  673,
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6240",
+        "cell":  "I",
+        "address":  "I6241",
+        "old":  null,
+        "new":  468,
+        "fillIndex":  -4142,
+        "fillColor":  16777215
+    }
+]

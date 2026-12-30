@@ -1,0 +1,184 @@
+﻿[
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13250",
+        "row":  13251,
+        "cell":  "A",
+        "old":  "",
+        "new":  13250,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13250",
+        "row":  13251,
+        "cell":  "B",
+        "old":  "",
+        "new":  46386,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13250",
+        "row":  13251,
+        "cell":  "C",
+        "old":  "",
+        "new":  -229.4,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13250",
+        "row":  13251,
+        "cell":  "D",
+        "old":  "",
+        "new":  "qin0229_4",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13250",
+        "row":  13251,
+        "cell":  "E",
+        "old":  "",
+        "new":  "Yang Duanhe besieges Handan (date a guess)",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13250",
+        "row":  13251,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/110",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6240",
+        "row":  6241,
+        "cell":  "A",
+        "old":  "",
+        "new":  6240,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6240",
+        "row":  6241,
+        "cell":  "B",
+        "old":  "",
+        "new":  46386,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6240",
+        "row":  6241,
+        "cell":  "C",
+        "old":  "",
+        "new":  "qin0229_4",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6240",
+        "row":  6241,
+        "cell":  "D",
+        "old":  "",
+        "new":  -229.4,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6240",
+        "row":  6241,
+        "cell":  "F",
+        "old":  "",
+        "new":  "Yang Duanhe besieges Handan (date a guess)",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6240",
+        "row":  6241,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/110",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6240",
+        "row":  6241,
+        "cell":  "H",
+        "old":  "",
+        "new":  673,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6240",
+        "row":  6241,
+        "cell":  "I",
+        "old":  "",
+        "new":  468,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    }
+]

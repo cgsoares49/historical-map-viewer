@@ -1,0 +1,29 @@
+EVENT PACKAGE: zhao229   (built 2026-12-30)
+
+1) RUN (copies the draft files into canonical, with backups + verification):
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_zhao229.ps1" -DryRun      (look first)
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_zhao229.ps1"
+
+FILES THE SCRIPT COPIES:
+  POL110_125_zhao229_draft.PRN                 -> C:\My stuff\mapper\pols\125\POL110.PRN
+      125/110: 4 new army shapes
+  PAR110_125_zhao229_draft.ASC                 -> C:\My stuff\mapper\polareas\125\PAR110.ASC
+      125/110: 4 new army entries
+  POL115_125_zhao229_draft.PRN                 -> C:\My stuff\mapper\pols\125\POL115.PRN
+      125/115: 1 new army shapes
+  PAR115_125_zhao229_draft.ASC                 -> C:\My stuff\mapper\polareas\125\PAR115.ASC
+      125/115: 1 new army entries
+  qin0229_1.txt                                -> C:\My stuff\mapper\digin files\qin0229_1.txt
+      digin backup   [new file]
+  qin0229_2.txt                                -> C:\My stuff\mapper\digin files\qin0229_2.txt
+      digin backup   [new file]
+  qin0229_3a.txt                               -> C:\My stuff\mapper\digin files\qin0229_3a.txt
+      digin backup   [new file]
+  zhao0229_1.txt                               -> C:\My stuff\mapper\digin files\zhao0229_1.txt
+      digin backup   [new file]
+  qin0229_3b.txt                               -> C:\My stuff\mapper\digin files\qin0229_3b.txt
+      digin backup   [new file]
+
+2) PASTE BY HAND (workbooks cannot be scripted):
+
+3) Then tell Claude 'saved, check files' (I verify files byte-for-byte and the workbook rows).

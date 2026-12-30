@@ -1,0 +1,873 @@
+﻿[
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13246",
+        "row":  13247,
+        "cell":  "A",
+        "old":  "",
+        "new":  13246,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13246",
+        "row":  13247,
+        "cell":  "B",
+        "old":  "",
+        "new":  46386,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13246",
+        "row":  13247,
+        "cell":  "C",
+        "old":  "",
+        "new":  -229.6,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13246",
+        "row":  13247,
+        "cell":  "D",
+        "old":  "",
+        "new":  "qin0229_1",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13246",
+        "row":  13247,
+        "cell":  "E",
+        "old":  "",
+        "new":  "Wang Jian leads a Qin column from Shangdi through the Jingxing pass into Zhao (route and date approximate)",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13246",
+        "row":  13247,
+        "cell":  "F",
+        "old":  "",
+        "new":  -229,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13246",
+        "row":  13247,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/110",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13247",
+        "row":  13248,
+        "cell":  "A",
+        "old":  "",
+        "new":  13247,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13247",
+        "row":  13248,
+        "cell":  "B",
+        "old":  "",
+        "new":  46386,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13247",
+        "row":  13248,
+        "cell":  "C",
+        "old":  "",
+        "new":  -229.6,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13247",
+        "row":  13248,
+        "cell":  "D",
+        "old":  "",
+        "new":  "qin0229_2",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13247",
+        "row":  13248,
+        "cell":  "E",
+        "old":  "",
+        "new":  "Yang Duanhe leads a Qin column from Henei north to besiege Handan (route and date approximate)",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13247",
+        "row":  13248,
+        "cell":  "F",
+        "old":  "",
+        "new":  -229,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13247",
+        "row":  13248,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/110",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13248",
+        "row":  13249,
+        "cell":  "A",
+        "old":  "",
+        "new":  13248,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13248",
+        "row":  13249,
+        "cell":  "B",
+        "old":  "",
+        "new":  46386,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13248",
+        "row":  13249,
+        "cell":  "C",
+        "old":  "",
+        "new":  -229.6,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13248",
+        "row":  13249,
+        "cell":  "D",
+        "old":  "",
+        "new":  "qin0229_3",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13248",
+        "row":  13249,
+        "cell":  "E",
+        "old":  "",
+        "new":  "Qiang Hui leads a third Qin column into Zhao from the southeast (route a guess)",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13248",
+        "row":  13249,
+        "cell":  "F",
+        "old":  "",
+        "new":  -229,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13248",
+        "row":  13249,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/110",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13249",
+        "row":  13250,
+        "cell":  "A",
+        "old":  "",
+        "new":  13249,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13249",
+        "row":  13250,
+        "cell":  "B",
+        "old":  "",
+        "new":  46386,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13249",
+        "row":  13250,
+        "cell":  "C",
+        "old":  "",
+        "new":  -229.5,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13249",
+        "row":  13250,
+        "cell":  "D",
+        "old":  "",
+        "new":  "zhao0229_1",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13249",
+        "row":  13250,
+        "cell":  "E",
+        "old":  "",
+        "new":  "Li Mu leads the Zhao army against Wang Jian near Jingxing until he is put to death (route, meeting point and date guesses)",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13249",
+        "row":  13250,
+        "cell":  "F",
+        "old":  "",
+        "new":  -229.1,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "animation actions.xlsx",
+        "sheet":  "data",
+        "a":  "13249",
+        "row":  13250,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/110",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6236",
+        "row":  6237,
+        "cell":  "A",
+        "old":  "",
+        "new":  6236,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6236",
+        "row":  6237,
+        "cell":  "B",
+        "old":  "",
+        "new":  46386,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6236",
+        "row":  6237,
+        "cell":  "C",
+        "old":  "",
+        "new":  "qin0229_1",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6236",
+        "row":  6237,
+        "cell":  "D",
+        "old":  "",
+        "new":  -229.6,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6236",
+        "row":  6237,
+        "cell":  "E",
+        "old":  "",
+        "new":  -229,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6236",
+        "row":  6237,
+        "cell":  "F",
+        "old":  "",
+        "new":  "Wang Jian leads a Qin column from Shangdi through the Jingxing pass into Zhao (route and date approximate)",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6236",
+        "row":  6237,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/110",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6236",
+        "row":  6237,
+        "cell":  "H",
+        "old":  "",
+        "new":  669,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6236",
+        "row":  6237,
+        "cell":  "I",
+        "old":  "",
+        "new":  464,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6237",
+        "row":  6238,
+        "cell":  "A",
+        "old":  "",
+        "new":  6237,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6237",
+        "row":  6238,
+        "cell":  "B",
+        "old":  "",
+        "new":  46386,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6237",
+        "row":  6238,
+        "cell":  "C",
+        "old":  "",
+        "new":  "qin0229_2",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6237",
+        "row":  6238,
+        "cell":  "D",
+        "old":  "",
+        "new":  -229.6,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6237",
+        "row":  6238,
+        "cell":  "E",
+        "old":  "",
+        "new":  -229,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6237",
+        "row":  6238,
+        "cell":  "F",
+        "old":  "",
+        "new":  "Yang Duanhe leads a Qin column from Henei north to besiege Handan (route and date approximate)",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6237",
+        "row":  6238,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/110",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6237",
+        "row":  6238,
+        "cell":  "H",
+        "old":  "",
+        "new":  670,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6237",
+        "row":  6238,
+        "cell":  "I",
+        "old":  "",
+        "new":  465,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6238",
+        "row":  6239,
+        "cell":  "A",
+        "old":  "",
+        "new":  6238,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6238",
+        "row":  6239,
+        "cell":  "B",
+        "old":  "",
+        "new":  46386,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6238",
+        "row":  6239,
+        "cell":  "C",
+        "old":  "",
+        "new":  "qin0229_3",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6238",
+        "row":  6239,
+        "cell":  "D",
+        "old":  "",
+        "new":  -229.6,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6238",
+        "row":  6239,
+        "cell":  "E",
+        "old":  "",
+        "new":  -229,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6238",
+        "row":  6239,
+        "cell":  "F",
+        "old":  "",
+        "new":  "Qiang Hui leads a third Qin column into Zhao from the southeast (route a guess)",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6238",
+        "row":  6239,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/110",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6238",
+        "row":  6239,
+        "cell":  "H",
+        "old":  "",
+        "new":  671,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6238",
+        "row":  6239,
+        "cell":  "I",
+        "old":  "",
+        "new":  466,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6238",
+        "row":  6239,
+        "cell":  "J",
+        "old":  "",
+        "new":  "125/115",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6238",
+        "row":  6239,
+        "cell":  "K",
+        "old":  "",
+        "new":  542,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6238",
+        "row":  6239,
+        "cell":  "L",
+        "old":  "",
+        "new":  459,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6239",
+        "row":  6240,
+        "cell":  "A",
+        "old":  "",
+        "new":  6239,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6239",
+        "row":  6240,
+        "cell":  "B",
+        "old":  "",
+        "new":  46386,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6239",
+        "row":  6240,
+        "cell":  "C",
+        "old":  "",
+        "new":  "zhao0229_1",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6239",
+        "row":  6240,
+        "cell":  "D",
+        "old":  "",
+        "new":  -229.5,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6239",
+        "row":  6240,
+        "cell":  "E",
+        "old":  "",
+        "new":  -229.1,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6239",
+        "row":  6240,
+        "cell":  "F",
+        "old":  "",
+        "new":  "Li Mu leads the Zhao army against Wang Jian near Jingxing until he is put to death (route, meeting point and date guesses)",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6239",
+        "row":  6240,
+        "cell":  "G",
+        "old":  "",
+        "new":  "125/110",
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6239",
+        "row":  6240,
+        "cell":  "H",
+        "old":  "",
+        "new":  672,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    },
+    {
+        "book":  "ancient index.xlsx",
+        "sheet":  "transients",
+        "a":  "6239",
+        "row":  6240,
+        "cell":  "I",
+        "old":  "",
+        "new":  467,
+        "when":  {
+                     "col":  "A",
+                     "value":  ""
+                 }
+    }
+]

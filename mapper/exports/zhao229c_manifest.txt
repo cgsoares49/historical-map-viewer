@@ -1,0 +1,15 @@
+EVENT PACKAGE: zhao229c   (built 2026-12-30)
+
+1) RUN (copies the draft files into canonical, with backups + verification):
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_zhao229c.ps1" -DryRun      (look first)
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_zhao229c.ps1"
+
+FILES THE SCRIPT COPIES:
+  POL110_125_zhao229c_draft.PRN                -> C:\My stuff\mapper\pols\125\POL110.PRN
+      125/110: new POL 673 (Handan siege)
+  PAR110_125_zhao229c_draft.ASC                -> C:\My stuff\mapper\polareas\125\PAR110.ASC
+      125/110: new entry 468, Qin - Army from -229.4
+
+2) PASTE BY HAND (workbooks cannot be scripted):
+
+3) Then tell Claude 'saved, check files' (I verify files byte-for-byte and the workbook rows).
