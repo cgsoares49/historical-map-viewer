@@ -1,0 +1,1510 @@
+[
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13251",
+  "row": 13252,
+  "cell": "B",
+  "old": "",
+  "new": 46387,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13251",
+  "row": 13252,
+  "cell": "C",
+  "old": "",
+  "new": -228.7,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13251",
+  "row": 13252,
+  "cell": "D",
+  "old": "",
+  "new": "carthage0228_1",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13251",
+  "row": 13252,
+  "cell": "E",
+  "old": "",
+  "new": "(guess) Hasdrubal marches from Castulo against the Oretani to the upper Guadiana",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13251",
+  "row": 13252,
+  "cell": "F",
+  "old": "",
+  "new": -228.5,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13251",
+  "row": 13252,
+  "cell": "G",
+  "old": "",
+  "new": "125/355",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13251",
+  "row": 13252,
+  "cell": "A",
+  "old": "",
+  "new": 13251,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13252",
+  "row": 13253,
+  "cell": "B",
+  "old": "",
+  "new": 46387,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13252",
+  "row": 13253,
+  "cell": "C",
+  "old": "",
+  "new": -228.5,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13252",
+  "row": 13253,
+  "cell": "D",
+  "old": "",
+  "new": "exp carthage_oretani",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13252",
+  "row": 13253,
+  "cell": "E",
+  "old": "",
+  "new": "(guess) Hasdrubal avenges Hamilcar: the Oretani (upper Guadiana) pass to Carthage",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13252",
+  "row": 13253,
+  "cell": "G",
+  "old": "",
+  "new": "125/355",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13252",
+  "row": 13253,
+  "cell": "A",
+  "old": "",
+  "new": 13252,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6241",
+  "row": 6242,
+  "cell": "B",
+  "old": "",
+  "new": 46387,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6241",
+  "row": 6242,
+  "cell": "C",
+  "old": "",
+  "new": "carthage0228_1",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6241",
+  "row": 6242,
+  "cell": "D",
+  "old": "",
+  "new": -228.7,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6241",
+  "row": 6242,
+  "cell": "E",
+  "old": "",
+  "new": -228.5,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6241",
+  "row": 6242,
+  "cell": "F",
+  "old": "",
+  "new": "(guess) Hasdrubal marches from Castulo against the Oretani to the upper Guadiana",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6241",
+  "row": 6242,
+  "cell": "G",
+  "old": "",
+  "new": "125/355",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6241",
+  "row": 6242,
+  "cell": "H",
+  "old": "",
+  "new": 40,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6241",
+  "row": 6242,
+  "cell": "I",
+  "old": "",
+  "new": 51,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6241",
+  "row": 6242,
+  "cell": "A",
+  "old": "",
+  "new": 6241,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "borders",
+  "a": "1",
+  "row": 1,
+  "cell": "A",
+  "old": "6339",
+  "new": 6340,
+  "when": {
+   "col": "D",
+   "value": "Tile"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "borders",
+  "a": "6340",
+  "row": 5201,
+  "cell": "B",
+  "old": "",
+  "new": 46387,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "borders",
+  "a": "6340",
+  "row": 5201,
+  "cell": "C",
+  "old": "",
+  "new": "POLBND",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "borders",
+  "a": "6340",
+  "row": 5201,
+  "cell": "D",
+  "old": "",
+  "new": "125/355",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "borders",
+  "a": "6340",
+  "row": 5201,
+  "cell": "E",
+  "old": "",
+  "new": 39,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "borders",
+  "a": "6340",
+  "row": 5201,
+  "cell": "F",
+  "old": "",
+  "new": 50,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "borders",
+  "a": "6340",
+  "row": 5201,
+  "cell": "G",
+  "old": "",
+  "new": -4.3051,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "borders",
+  "a": "6340",
+  "row": 5201,
+  "cell": "H",
+  "old": "",
+  "new": 38.614,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "borders",
+  "a": "6340",
+  "row": 5201,
+  "cell": "I",
+  "old": "",
+  "new": -3.5108,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "borders",
+  "a": "6340",
+  "row": 5201,
+  "cell": "J",
+  "old": "",
+  "new": 37.7709,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "borders",
+  "a": "6340",
+  "row": 5201,
+  "cell": "K",
+  "old": "",
+  "new": -228.5,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "borders",
+  "a": "6340",
+  "row": 5201,
+  "cell": "O",
+  "old": "",
+  "new": "exp carthage_oretani",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "borders",
+  "a": "6340",
+  "row": 5201,
+  "cell": "P",
+  "old": "",
+  "new": "traced from Tartessos_500_BCE.jpg (Oretani limits)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "borders",
+  "a": "6340",
+  "row": 5201,
+  "cell": "A",
+  "old": "",
+  "new": 6340,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "borders",
+  "a": "6270",
+  "row": 5195,
+  "cell": "L",
+  "old": "",
+  "new": -228.5,
+  "when": {
+   "col": "A",
+   "value": "6270"
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "tribal dots",
+  "a": "2326",
+  "row": 4623,
+  "cell": "J",
+  "old": "",
+  "new": -228.5,
+  "when": {
+   "col": "A",
+   "value": "2326"
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "header",
+  "row": 1,
+  "cell": "A",
+  "old": "1158",
+  "new": 1160,
+  "when": {
+   "col": "E",
+   "value": "1050"
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "header",
+  "row": 1,
+  "cell": "E",
+  "old": "1050",
+  "new": 1052,
+  "when": {
+   "col": "A",
+   "value": "1158"
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1159",
+  "row": 1054,
+  "cell": "B",
+  "old": "",
+  "new": "125/355",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1159",
+  "row": 1054,
+  "cell": "C",
+  "old": "",
+  "new": "125/355",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1159",
+  "row": 1054,
+  "cell": "D",
+  "old": "",
+  "new": "Castulo/Cazlona",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1159",
+  "row": 1054,
+  "cell": "E",
+  "old": "",
+  "new": 1051,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1159",
+  "row": 1054,
+  "cell": "F",
+  "old": "",
+  "new": -3.6235,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1159",
+  "row": 1054,
+  "cell": "G",
+  "old": "",
+  "new": 38.0359,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1159",
+  "row": 1054,
+  "cell": "K",
+  "old": "",
+  "new": -3.6235,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1159",
+  "row": 1054,
+  "cell": "L",
+  "old": "",
+  "new": 38.0359,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1159",
+  "row": 1054,
+  "cell": "N",
+  "old": "",
+  "new": -550.5,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1159",
+  "row": 1054,
+  "cell": "O",
+  "old": "",
+  "new": 1227.5,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1159",
+  "row": 1054,
+  "cell": "P",
+  "old": "",
+  "new": 46387,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1159",
+  "row": 1054,
+  "cell": "Q",
+  "old": "",
+  "new": "Oretani capital from the 6th century BC; depopulated soon after its walls were destroyed in 1227 (Wiki 12/31/26)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1159",
+  "row": 1054,
+  "cell": "A",
+  "old": "",
+  "new": 1159,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1160",
+  "row": 1055,
+  "cell": "B",
+  "old": "",
+  "new": "125/355",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1160",
+  "row": 1055,
+  "cell": "C",
+  "old": "",
+  "new": "125/355",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1160",
+  "row": 1055,
+  "cell": "D",
+  "old": "",
+  "new": "Corduba/Qurtuba/Cordoba",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1160",
+  "row": 1055,
+  "cell": "E",
+  "old": "",
+  "new": 1052,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1160",
+  "row": 1055,
+  "cell": "F",
+  "old": "",
+  "new": -4.779,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1160",
+  "row": 1055,
+  "cell": "G",
+  "old": "",
+  "new": 37.885,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1160",
+  "row": 1055,
+  "cell": "K",
+  "old": "",
+  "new": -4.779,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1160",
+  "row": 1055,
+  "cell": "L",
+  "old": "",
+  "new": 37.885,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1160",
+  "row": 1055,
+  "cell": "N",
+  "old": "",
+  "new": -750.5,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1160",
+  "row": 1055,
+  "cell": "O",
+  "old": "",
+  "new": 9999,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1160",
+  "row": 1055,
+  "cell": "P",
+  "old": "",
+  "new": 46387,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1160",
+  "row": 1055,
+  "cell": "Q",
+  "old": "",
+  "new": "settlements from the 8th century BC; Roman town mid 2nd century BC (Wiki 12/31/26); coords from memory",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1160",
+  "row": 1055,
+  "cell": "A",
+  "old": "",
+  "new": 1160,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1132",
+  "row": 1027,
+  "cell": "D",
+  "old": "Mastia/Cartagena-Mazarron",
+  "new": "Mastia/Carthago Nova/Cartagena-Mazarron",
+  "when": {
+   "col": "A",
+   "value": "1132"
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1132",
+  "row": 1027,
+  "cell": "O",
+  "old": "-227",
+  "new": 9999,
+  "when": {
+   "col": "A",
+   "value": "1132"
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 827,
+  "cell": "E",
+  "old": "1",
+  "new": 3,
+  "when": {
+   "col": "H",
+   "value": "Mastia"
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 827,
+  "cell": "G",
+  "old": "-227",
+  "new": -228.5,
+  "when": {
+   "col": "H",
+   "value": "Mastia"
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 827,
+  "cell": "L",
+  "old": "",
+  "new": -228.5,
+  "when": {
+   "col": "H",
+   "value": "Mastia"
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 827,
+  "cell": "M",
+  "old": "",
+  "new": 713,
+  "when": {
+   "col": "H",
+   "value": "Mastia"
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 827,
+  "cell": "N",
+  "old": "",
+  "new": "Carthago Nova",
+  "when": {
+   "col": "H",
+   "value": "Mastia"
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 827,
+  "cell": "O",
+  "old": "",
+  "new": 1024,
+  "when": {
+   "col": "H",
+   "value": "Mastia"
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 827,
+  "cell": "P",
+  "old": "",
+  "new": 1,
+  "when": {
+   "col": "H",
+   "value": "Mastia"
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 827,
+  "cell": "Q",
+  "old": "",
+  "new": 7,
+  "when": {
+   "col": "H",
+   "value": "Mastia"
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 827,
+  "cell": "R",
+  "old": "",
+  "new": 713,
+  "when": {
+   "col": "H",
+   "value": "Mastia"
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 827,
+  "cell": "S",
+  "old": "",
+  "new": 9999,
+  "when": {
+   "col": "H",
+   "value": "Mastia"
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 827,
+  "cell": "T",
+  "old": "",
+  "new": "Cartagena",
+  "when": {
+   "col": "H",
+   "value": "Mastia"
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 827,
+  "cell": "U",
+  "old": "",
+  "new": 1024,
+  "when": {
+   "col": "H",
+   "value": "Mastia"
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 827,
+  "cell": "V",
+  "old": "",
+  "new": 1,
+  "when": {
+   "col": "H",
+   "value": "Mastia"
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 827,
+  "cell": "W",
+  "old": "",
+  "new": 7,
+  "when": {
+   "col": "H",
+   "value": "Mastia"
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 832,
+  "cell": "B",
+  "old": "",
+  "new": 16,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 832,
+  "cell": "C",
+  "old": "",
+  "new": -3.6235,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 832,
+  "cell": "D",
+  "old": "",
+  "new": 38.0359,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 832,
+  "cell": "E",
+  "old": "",
+  "new": 1,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 832,
+  "cell": "F",
+  "old": "",
+  "new": -550.5,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 832,
+  "cell": "G",
+  "old": "",
+  "new": 1227.5,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 832,
+  "cell": "H",
+  "old": "",
+  "new": "Castulo",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 832,
+  "cell": "I",
+  "old": "",
+  "new": 1051,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 832,
+  "cell": "J",
+  "old": "",
+  "new": 1,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 832,
+  "cell": "K",
+  "old": "",
+  "new": 7,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 832,
+  "cell": "A",
+  "old": "",
+  "new": "125/355",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 833,
+  "cell": "B",
+  "old": "",
+  "new": 17,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 833,
+  "cell": "C",
+  "old": "",
+  "new": -4.779,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 833,
+  "cell": "D",
+  "old": "",
+  "new": 37.885,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 833,
+  "cell": "E",
+  "old": "",
+  "new": 3,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 833,
+  "cell": "F",
+  "old": "",
+  "new": -750.5,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 833,
+  "cell": "G",
+  "old": "",
+  "new": 713,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 833,
+  "cell": "H",
+  "old": "",
+  "new": "Corduba",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 833,
+  "cell": "I",
+  "old": "",
+  "new": 1052,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 833,
+  "cell": "J",
+  "old": "",
+  "new": 1,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 833,
+  "cell": "K",
+  "old": "",
+  "new": 7,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 833,
+  "cell": "L",
+  "old": "",
+  "new": 713,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 833,
+  "cell": "M",
+  "old": "",
+  "new": 1236,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 833,
+  "cell": "N",
+  "old": "",
+  "new": "Qurtuba",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 833,
+  "cell": "O",
+  "old": "",
+  "new": 1052,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 833,
+  "cell": "P",
+  "old": "",
+  "new": 1,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 833,
+  "cell": "Q",
+  "old": "",
+  "new": 7,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 833,
+  "cell": "R",
+  "old": "",
+  "new": 1236,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 833,
+  "cell": "S",
+  "old": "",
+  "new": 9999,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 833,
+  "cell": "T",
+  "old": "",
+  "new": "Cordoba",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 833,
+  "cell": "U",
+  "old": "",
+  "new": 1052,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 833,
+  "cell": "V",
+  "old": "",
+  "new": 1,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 833,
+  "cell": "W",
+  "old": "",
+  "new": 7,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "125/355",
+  "row": 833,
+  "cell": "A",
+  "old": "",
+  "new": "125/355",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ }
+]
