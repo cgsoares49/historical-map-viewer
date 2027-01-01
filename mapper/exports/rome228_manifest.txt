@@ -1,0 +1,13 @@
+EVENT PACKAGE: rome228   (built 2027-01-01)
+
+1) RUN (copies the draft files into canonical, with backups + verification):
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_rome228.ps1" -DryRun      (look first)
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_rome228.ps1"
+
+FILES THE SCRIPT COPIES:
+  PAR018_130_rome228_draft.ASC                 -> C:\My stuff\mapper\polareas\130\PAR018.ASC
+      130/018: PAR #330 new date range -228.7..-228.6 (Postumius sails home)
+
+2) PASTE BY HAND (workbooks cannot be scripted):
+
+3) Then tell Claude 'saved, check files' (I verify files byte-for-byte and the workbook rows).
