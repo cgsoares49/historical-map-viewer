@@ -1,0 +1,1770 @@
+[
+ {
+  "book": "ancient secondaries.xlsx",
+  "sheet": "admins",
+  "a": "Garrison",
+  "row": 46,
+  "cell": "B",
+  "old": "",
+  "new": "Achaean League - Garrison",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient secondaries.xlsx",
+  "sheet": "admins",
+  "a": "Garrison",
+  "row": 46,
+  "cell": "C",
+  "old": "",
+  "new": 27,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient secondaries.xlsx",
+  "sheet": "admins",
+  "a": "Garrison",
+  "row": 46,
+  "cell": "E",
+  "old": "",
+  "new": -228.7,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient secondaries.xlsx",
+  "sheet": "admins",
+  "a": "Garrison",
+  "row": 46,
+  "cell": "A",
+  "old": "",
+  "new": "Achaea",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient secondaries.xlsx",
+  "sheet": "admins",
+  "a": "Aristomachus",
+  "row": 47,
+  "cell": "B",
+  "old": "",
+  "new": "Achaean League - Army of Aristomachus",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient secondaries.xlsx",
+  "sheet": "admins",
+  "a": "Aristomachus",
+  "row": 47,
+  "cell": "C",
+  "old": "",
+  "new": 28,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient secondaries.xlsx",
+  "sheet": "admins",
+  "a": "Aristomachus",
+  "row": 47,
+  "cell": "E",
+  "old": "",
+  "new": -228.5,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient secondaries.xlsx",
+  "sheet": "admins",
+  "a": "Aristomachus",
+  "row": 47,
+  "cell": "A",
+  "old": "",
+  "new": "Achaea",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient secondaries.xlsx",
+  "sheet": "admins",
+  "a": "Cleomenes III",
+  "row": 4999,
+  "cell": "B",
+  "old": "",
+  "new": "Kingdom of Sparta - Army of Cleomenes III",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient secondaries.xlsx",
+  "sheet": "admins",
+  "a": "Cleomenes III",
+  "row": 4999,
+  "cell": "C",
+  "old": "",
+  "new": 29,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient secondaries.xlsx",
+  "sheet": "admins",
+  "a": "Cleomenes III",
+  "row": 4999,
+  "cell": "E",
+  "old": "",
+  "new": -228.9,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient secondaries.xlsx",
+  "sheet": "admins",
+  "a": "Cleomenes III",
+  "row": 4999,
+  "cell": "A",
+  "old": "",
+  "new": "Sparta",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13258",
+  "row": 13259,
+  "cell": "B",
+  "old": "",
+  "new": 46389,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13258",
+  "row": 13259,
+  "cell": "C",
+  "old": "",
+  "new": -228.9,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13258",
+  "row": 13259,
+  "cell": "D",
+  "old": "",
+  "new": "sparta0228_1",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13258",
+  "row": 13259,
+  "cell": "E",
+  "old": "",
+  "new": "Cleomenes III's expedition into Arcadia, from which the ephors recall him (route and date a guess)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13258",
+  "row": 13259,
+  "cell": "F",
+  "old": "",
+  "new": -228.8,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13258",
+  "row": 13259,
+  "cell": "G",
+  "old": "",
+  "new": "125/20",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13258",
+  "row": 13259,
+  "cell": "A",
+  "old": "",
+  "new": 13258,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6245",
+  "row": 6246,
+  "cell": "B",
+  "old": "",
+  "new": 46389,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6245",
+  "row": 6246,
+  "cell": "C",
+  "old": "",
+  "new": "sparta0228_1",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6245",
+  "row": 6246,
+  "cell": "D",
+  "old": "",
+  "new": -228.9,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6245",
+  "row": 6246,
+  "cell": "E",
+  "old": "",
+  "new": -228.8,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6245",
+  "row": 6246,
+  "cell": "F",
+  "old": "",
+  "new": "Cleomenes III's expedition into Arcadia, from which the ephors recall him (route and date a guess)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6245",
+  "row": 6246,
+  "cell": "G",
+  "old": "",
+  "new": "125/20",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6245",
+  "row": 6246,
+  "cell": "H",
+  "old": "",
+  "new": 1116,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6245",
+  "row": 6246,
+  "cell": "I",
+  "old": "",
+  "new": 1159,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6245",
+  "row": 6246,
+  "cell": "A",
+  "old": "",
+  "new": 6245,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13259",
+  "row": 13260,
+  "cell": "B",
+  "old": "",
+  "new": 46389,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13259",
+  "row": 13260,
+  "cell": "C",
+  "old": "",
+  "new": -228.8,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13259",
+  "row": 13260,
+  "cell": "D",
+  "old": "",
+  "new": "achaea0228_1",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13259",
+  "row": 13260,
+  "cell": "E",
+  "old": "",
+  "new": "Aratus marches on Caphyae and takes it (route and date a guess)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13259",
+  "row": 13260,
+  "cell": "F",
+  "old": "",
+  "new": -228.7,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13259",
+  "row": 13260,
+  "cell": "G",
+  "old": "",
+  "new": "125/20",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13259",
+  "row": 13260,
+  "cell": "A",
+  "old": "",
+  "new": 13259,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6246",
+  "row": 6247,
+  "cell": "B",
+  "old": "",
+  "new": 46389,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6246",
+  "row": 6247,
+  "cell": "C",
+  "old": "",
+  "new": "achaea0228_1",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6246",
+  "row": 6247,
+  "cell": "D",
+  "old": "",
+  "new": -228.8,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6246",
+  "row": 6247,
+  "cell": "E",
+  "old": "",
+  "new": -228.7,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6246",
+  "row": 6247,
+  "cell": "F",
+  "old": "",
+  "new": "Aratus marches on Caphyae and takes it (route and date a guess)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6246",
+  "row": 6247,
+  "cell": "G",
+  "old": "",
+  "new": "125/20",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6246",
+  "row": 6247,
+  "cell": "H",
+  "old": "",
+  "new": 1114,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6246",
+  "row": 6247,
+  "cell": "I",
+  "old": "",
+  "new": 1157,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6246",
+  "row": 6247,
+  "cell": "A",
+  "old": "",
+  "new": 6246,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13260",
+  "row": 13261,
+  "cell": "B",
+  "old": "",
+  "new": 46389,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13260",
+  "row": 13261,
+  "cell": "C",
+  "old": "",
+  "new": -228.7,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13260",
+  "row": 13261,
+  "cell": "D",
+  "old": "",
+  "new": "caphyae",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13260",
+  "row": 13261,
+  "cell": "E",
+  "old": "",
+  "new": "Achaean garrison at Caphyae until Cleomenes III takes it (dates a guess)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13260",
+  "row": 13261,
+  "cell": "F",
+  "old": "",
+  "new": -225.5,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13260",
+  "row": 13261,
+  "cell": "G",
+  "old": "",
+  "new": "125/20",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13260",
+  "row": 13261,
+  "cell": "A",
+  "old": "",
+  "new": 13260,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6247",
+  "row": 6248,
+  "cell": "B",
+  "old": "",
+  "new": 46389,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6247",
+  "row": 6248,
+  "cell": "C",
+  "old": "",
+  "new": "caphyae",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6247",
+  "row": 6248,
+  "cell": "D",
+  "old": "",
+  "new": -228.7,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6247",
+  "row": 6248,
+  "cell": "E",
+  "old": "",
+  "new": -225.5,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6247",
+  "row": 6248,
+  "cell": "F",
+  "old": "",
+  "new": "Achaean garrison at Caphyae until Cleomenes III takes it (dates a guess)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6247",
+  "row": 6248,
+  "cell": "G",
+  "old": "",
+  "new": "125/20",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6247",
+  "row": 6248,
+  "cell": "H",
+  "old": "",
+  "new": 1115,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6247",
+  "row": 6248,
+  "cell": "I",
+  "old": "",
+  "new": 1158,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6247",
+  "row": 6248,
+  "cell": "A",
+  "old": "",
+  "new": 6247,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13261",
+  "row": 13262,
+  "cell": "B",
+  "old": "",
+  "new": 46389,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13261",
+  "row": 13262,
+  "cell": "C",
+  "old": "",
+  "new": -228.7,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13261",
+  "row": 13262,
+  "cell": "D",
+  "old": "",
+  "new": "sparta0228_2",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13261",
+  "row": 13262,
+  "cell": "E",
+  "old": "",
+  "new": "Cleomenes III is sent back into the heart of Arcadia (route and date a guess)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13261",
+  "row": 13262,
+  "cell": "F",
+  "old": "",
+  "new": -228.6,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13261",
+  "row": 13262,
+  "cell": "G",
+  "old": "",
+  "new": "125/20",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13261",
+  "row": 13262,
+  "cell": "A",
+  "old": "",
+  "new": 13261,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6248",
+  "row": 6249,
+  "cell": "B",
+  "old": "",
+  "new": 46389,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6248",
+  "row": 6249,
+  "cell": "C",
+  "old": "",
+  "new": "sparta0228_2",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6248",
+  "row": 6249,
+  "cell": "D",
+  "old": "",
+  "new": -228.7,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6248",
+  "row": 6249,
+  "cell": "E",
+  "old": "",
+  "new": -228.6,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6248",
+  "row": 6249,
+  "cell": "F",
+  "old": "",
+  "new": "Cleomenes III is sent back into the heart of Arcadia (route and date a guess)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6248",
+  "row": 6249,
+  "cell": "G",
+  "old": "",
+  "new": "125/20",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6248",
+  "row": 6249,
+  "cell": "H",
+  "old": "",
+  "new": 1117,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6248",
+  "row": 6249,
+  "cell": "I",
+  "old": "",
+  "new": 1160,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6248",
+  "row": 6249,
+  "cell": "A",
+  "old": "",
+  "new": 6248,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13262",
+  "row": 13263,
+  "cell": "B",
+  "old": "",
+  "new": 46389,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13262",
+  "row": 13263,
+  "cell": "C",
+  "old": "",
+  "new": -228.6,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13262",
+  "row": 13263,
+  "cell": "D",
+  "old": "",
+  "new": "sparta0228_3",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13262",
+  "row": 13263,
+  "cell": "E",
+  "old": "",
+  "new": "Cleomenes III seizes Methydrium and ravages the Argolid (route and date a guess)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13262",
+  "row": 13263,
+  "cell": "F",
+  "old": "",
+  "new": -228.5,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13262",
+  "row": 13263,
+  "cell": "G",
+  "old": "",
+  "new": "125/20",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13262",
+  "row": 13263,
+  "cell": "A",
+  "old": "",
+  "new": 13262,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6249",
+  "row": 6250,
+  "cell": "B",
+  "old": "",
+  "new": 46389,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6249",
+  "row": 6250,
+  "cell": "C",
+  "old": "",
+  "new": "sparta0228_3",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6249",
+  "row": 6250,
+  "cell": "D",
+  "old": "",
+  "new": -228.6,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6249",
+  "row": 6250,
+  "cell": "E",
+  "old": "",
+  "new": -228.5,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6249",
+  "row": 6250,
+  "cell": "F",
+  "old": "",
+  "new": "Cleomenes III seizes Methydrium and ravages the Argolid (route and date a guess)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6249",
+  "row": 6250,
+  "cell": "G",
+  "old": "",
+  "new": "125/20",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6249",
+  "row": 6250,
+  "cell": "H",
+  "old": "",
+  "new": 1118,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6249",
+  "row": 6250,
+  "cell": "I",
+  "old": "",
+  "new": 1161,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6249",
+  "row": 6250,
+  "cell": "A",
+  "old": "",
+  "new": 6249,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13263",
+  "row": 13264,
+  "cell": "B",
+  "old": "",
+  "new": 46389,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13263",
+  "row": 13264,
+  "cell": "C",
+  "old": "",
+  "new": -228.5,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13263",
+  "row": 13264,
+  "cell": "D",
+  "old": "",
+  "new": "sparta0228_4",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13263",
+  "row": 13264,
+  "cell": "E",
+  "old": "",
+  "new": "Cleomenes III moves from the Argolid to face the Achaeans near Pallantium (route and date a guess)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13263",
+  "row": 13264,
+  "cell": "F",
+  "old": "",
+  "new": -228.4,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13263",
+  "row": 13264,
+  "cell": "G",
+  "old": "",
+  "new": "125/20",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13263",
+  "row": 13264,
+  "cell": "A",
+  "old": "",
+  "new": 13263,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6250",
+  "row": 6251,
+  "cell": "B",
+  "old": "",
+  "new": 46389,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6250",
+  "row": 6251,
+  "cell": "C",
+  "old": "",
+  "new": "sparta0228_4",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6250",
+  "row": 6251,
+  "cell": "D",
+  "old": "",
+  "new": -228.5,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6250",
+  "row": 6251,
+  "cell": "E",
+  "old": "",
+  "new": -228.4,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6250",
+  "row": 6251,
+  "cell": "F",
+  "old": "",
+  "new": "Cleomenes III moves from the Argolid to face the Achaeans near Pallantium (route and date a guess)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6250",
+  "row": 6251,
+  "cell": "G",
+  "old": "",
+  "new": "125/20",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6250",
+  "row": 6251,
+  "cell": "H",
+  "old": "",
+  "new": 1119,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6250",
+  "row": 6251,
+  "cell": "I",
+  "old": "",
+  "new": 1162,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6250",
+  "row": 6251,
+  "cell": "A",
+  "old": "",
+  "new": 6250,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13264",
+  "row": 13265,
+  "cell": "B",
+  "old": "",
+  "new": 46389,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13264",
+  "row": 13265,
+  "cell": "C",
+  "old": "",
+  "new": -228.5,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13264",
+  "row": 13265,
+  "cell": "D",
+  "old": "",
+  "new": "achaea0228_2",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13264",
+  "row": 13265,
+  "cell": "E",
+  "old": "",
+  "new": "Aristomachus brings the Achaean army to Pallantium but declines battle (route and date a guess)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13264",
+  "row": 13265,
+  "cell": "F",
+  "old": "",
+  "new": -228.4,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13264",
+  "row": 13265,
+  "cell": "G",
+  "old": "",
+  "new": "125/20",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13264",
+  "row": 13265,
+  "cell": "A",
+  "old": "",
+  "new": 13264,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6251",
+  "row": 6252,
+  "cell": "B",
+  "old": "",
+  "new": 46389,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6251",
+  "row": 6252,
+  "cell": "C",
+  "old": "",
+  "new": "achaea0228_2",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6251",
+  "row": 6252,
+  "cell": "D",
+  "old": "",
+  "new": -228.5,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6251",
+  "row": 6252,
+  "cell": "E",
+  "old": "",
+  "new": -228.4,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6251",
+  "row": 6252,
+  "cell": "F",
+  "old": "",
+  "new": "Aristomachus brings the Achaean army to Pallantium but declines battle (route and date a guess)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6251",
+  "row": 6252,
+  "cell": "G",
+  "old": "",
+  "new": "125/20",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6251",
+  "row": 6252,
+  "cell": "H",
+  "old": "",
+  "new": 1120,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6251",
+  "row": 6252,
+  "cell": "I",
+  "old": "",
+  "new": 1163,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6251",
+  "row": 6252,
+  "cell": "A",
+  "old": "",
+  "new": 6251,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "tribal dots",
+  "a": "7442",
+  "row": 4071,
+  "cell": "B",
+  "old": "",
+  "new": 46389,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "tribal dots",
+  "a": "7442",
+  "row": 4071,
+  "cell": "C",
+  "old": "",
+  "new": 22.2579,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "tribal dots",
+  "a": "7442",
+  "row": 4071,
+  "cell": "D",
+  "old": "",
+  "new": 37.7644,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "tribal dots",
+  "a": "7442",
+  "row": 4071,
+  "cell": "E",
+  "old": "",
+  "new": "Achaean garrison",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "tribal dots",
+  "a": "7442",
+  "row": 4071,
+  "cell": "F",
+  "old": "",
+  "new": "125/020",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "tribal dots",
+  "a": "7442",
+  "row": 4071,
+  "cell": "G",
+  "old": "",
+  "new": 1115,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "tribal dots",
+  "a": "7442",
+  "row": 4071,
+  "cell": "H",
+  "old": "",
+  "new": 1158,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "tribal dots",
+  "a": "7442",
+  "row": 4071,
+  "cell": "I",
+  "old": "",
+  "new": -228.7,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "tribal dots",
+  "a": "7442",
+  "row": 4071,
+  "cell": "J",
+  "old": "",
+  "new": -225.5,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "tribal dots",
+  "a": "7442",
+  "row": 4071,
+  "cell": "M",
+  "old": "",
+  "new": "caphyae",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "tribal dots",
+  "a": "7442",
+  "row": 4071,
+  "cell": "P",
+  "old": "",
+  "new": "0.04 radius",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "tribal dots",
+  "a": "7442",
+  "row": 4071,
+  "cell": "A",
+  "old": "",
+  "new": 7442,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ }
+]

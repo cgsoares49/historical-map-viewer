@@ -1,0 +1,19 @@
+EVENT PACKAGE: caphyae228c   (built 2027-01-02)
+
+1) RUN (copies the draft files into canonical, with backups + verification):
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_caphyae228c.ps1" -DryRun      (look first)
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_caphyae228c.ps1"
+
+FILES THE SCRIPT COPIES:
+  POL020_125_caphyae228c_draft.PRN             -> C:\My stuff\mapper\pols\125\POL020.PRN
+      125/020: POL 1116-1118 rerouted
+  sparta0228_1.txt                             -> C:\My stuff\mapper\digin files\sparta0228_1.txt
+      digin backup
+  sparta0228_2.txt                             -> C:\My stuff\mapper\digin files\sparta0228_2.txt
+      digin backup
+  sparta0228_3.txt                             -> C:\My stuff\mapper\digin files\sparta0228_3.txt
+      digin backup
+
+2) PASTE BY HAND (workbooks cannot be scripted):
+
+3) Then tell Claude 'saved, check files' (I verify files byte-for-byte and the workbook rows).
