@@ -1,0 +1,13 @@
+EVENT PACKAGE: thess228b   (built 2027-01-02)
+
+1) RUN (copies the draft files into canonical, with backups + verification):
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_thess228b.ps1" -DryRun      (look first)
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_thess228b.ps1"
+
+FILES THE SCRIPT COPIES:
+  POL020_125_thess228b_draft.PRN               -> C:\My stuff\mapper\pols\125\POL020.PRN
+      125/020: POL 173, 776, 777 end -228.5
+
+2) PASTE BY HAND (workbooks cannot be scripted):
+
+3) Then tell Claude 'saved, check files' (I verify files byte-for-byte and the workbook rows).
