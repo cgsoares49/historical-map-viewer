@@ -1,0 +1,1328 @@
+[
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "header",
+  "row": 1,
+  "cell": "A",
+  "old": "1160",
+  "new": 1161,
+  "when": {
+   "col": "E",
+   "value": "1052"
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "header",
+  "row": 1,
+  "cell": "E",
+  "old": "1052",
+  "new": 1053,
+  "when": {
+   "col": "A",
+   "value": "1160"
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1161",
+  "row": 1056,
+  "cell": "B",
+  "old": "",
+  "new": "125/025",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1161",
+  "row": 1056,
+  "cell": "C",
+  "old": "",
+  "new": "125/025",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1161",
+  "row": 1056,
+  "cell": "D",
+  "old": "",
+  "new": "the Harpasus",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1161",
+  "row": 1056,
+  "cell": "E",
+  "old": "",
+  "new": 1053,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1161",
+  "row": 1056,
+  "cell": "F",
+  "old": "",
+  "new": 28.356151,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1161",
+  "row": 1056,
+  "cell": "G",
+  "old": "",
+  "new": 37.80069,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1161",
+  "row": 1056,
+  "cell": "K",
+  "old": "",
+  "new": 28.356151,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1161",
+  "row": 1056,
+  "cell": "L",
+  "old": "",
+  "new": 37.80069,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1161",
+  "row": 1056,
+  "cell": "N",
+  "old": "",
+  "new": -228.6,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1161",
+  "row": 1056,
+  "cell": "O",
+  "old": "",
+  "new": "-208.6",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1161",
+  "row": 1056,
+  "cell": "P",
+  "old": "",
+  "new": 46389,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1161",
+  "row": 1056,
+  "cell": "Q",
+  "old": "",
+  "new": "Battle of the Harpasus in Caria: Attalus I defeats Antiochus Hierax, who is driven east (228; CAH VII.22 p 721); guess start & stop",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cities",
+  "a": "1161",
+  "row": 1056,
+  "cell": "A",
+  "old": "",
+  "new": 1161,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "68",
+  "row": 619,
+  "cell": "B",
+  "old": "",
+  "new": 68,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "68",
+  "row": 619,
+  "cell": "C",
+  "old": "",
+  "new": 28.356151,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "68",
+  "row": 619,
+  "cell": "D",
+  "old": "",
+  "new": 37.80069,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "68",
+  "row": 619,
+  "cell": "E",
+  "old": "",
+  "new": 1,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "68",
+  "row": 619,
+  "cell": "F",
+  "old": "",
+  "new": -228.6,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "68",
+  "row": 619,
+  "cell": "G",
+  "old": "",
+  "new": -208.6,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "68",
+  "row": 619,
+  "cell": "H",
+  "old": "",
+  "new": "the Harpasus",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "68",
+  "row": 619,
+  "cell": "I",
+  "old": "",
+  "new": 1053,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "68",
+  "row": 619,
+  "cell": "J",
+  "old": "",
+  "new": -1,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "68",
+  "row": 619,
+  "cell": "K",
+  "old": "",
+  "new": 7,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "cities.xlsx",
+  "sheet": "cards",
+  "a": "68",
+  "row": 619,
+  "cell": "A",
+  "old": "",
+  "new": "125/025",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13265",
+  "row": 13266,
+  "cell": "B",
+  "old": "",
+  "new": 46389,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13265",
+  "row": 13266,
+  "cell": "C",
+  "old": "",
+  "new": -228.7,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13265",
+  "row": 13266,
+  "cell": "D",
+  "old": "",
+  "new": "pergamon0228_1",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13265",
+  "row": 13266,
+  "cell": "E",
+  "old": "",
+  "new": "Attalus marches from Sardis to the Harpasus (route and date a guess)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13265",
+  "row": 13266,
+  "cell": "F",
+  "old": "",
+  "new": -228.4,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13265",
+  "row": 13266,
+  "cell": "G",
+  "old": "",
+  "new": "125/25",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13265",
+  "row": 13266,
+  "cell": "A",
+  "old": "",
+  "new": 13265,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6252",
+  "row": 6253,
+  "cell": "B",
+  "old": "",
+  "new": 46389,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6252",
+  "row": 6253,
+  "cell": "C",
+  "old": "",
+  "new": "pergamon0228_1",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6252",
+  "row": 6253,
+  "cell": "D",
+  "old": "",
+  "new": -228.7,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6252",
+  "row": 6253,
+  "cell": "E",
+  "old": "",
+  "new": -228.4,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6252",
+  "row": 6253,
+  "cell": "F",
+  "old": "",
+  "new": "Attalus marches from Sardis to the Harpasus (route and date a guess)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6252",
+  "row": 6253,
+  "cell": "G",
+  "old": "",
+  "new": "125/25",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6252",
+  "row": 6253,
+  "cell": "H",
+  "old": "",
+  "new": 683,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6252",
+  "row": 6253,
+  "cell": "I",
+  "old": "",
+  "new": 813,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6252",
+  "row": 6253,
+  "cell": "A",
+  "old": "",
+  "new": 6252,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13266",
+  "row": 13267,
+  "cell": "B",
+  "old": "",
+  "new": 46389,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13266",
+  "row": 13267,
+  "cell": "C",
+  "old": "",
+  "new": -228.6,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13266",
+  "row": 13267,
+  "cell": "D",
+  "old": "",
+  "new": "hierax0228_1a&b",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13266",
+  "row": 13267,
+  "cell": "E",
+  "old": "",
+  "new": "Hierax marches from Apamea to meet Attalus on the Harpasus, and is defeated (route and date a guess)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13266",
+  "row": 13267,
+  "cell": "F",
+  "old": "",
+  "new": -228.5,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13266",
+  "row": 13267,
+  "cell": "G",
+  "old": "",
+  "new": "125/25",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13266",
+  "row": 13267,
+  "cell": "H",
+  "old": "",
+  "new": "125/30",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13266",
+  "row": 13267,
+  "cell": "A",
+  "old": "",
+  "new": 13266,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6253",
+  "row": 6254,
+  "cell": "B",
+  "old": "",
+  "new": 46389,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6253",
+  "row": 6254,
+  "cell": "C",
+  "old": "",
+  "new": "hierax0228_1a&b",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6253",
+  "row": 6254,
+  "cell": "D",
+  "old": "",
+  "new": -228.6,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6253",
+  "row": 6254,
+  "cell": "E",
+  "old": "",
+  "new": -228.5,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6253",
+  "row": 6254,
+  "cell": "F",
+  "old": "",
+  "new": "Hierax marches from Apamea to meet Attalus on the Harpasus, and is defeated (route and date a guess)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6253",
+  "row": 6254,
+  "cell": "G",
+  "old": "",
+  "new": "125/25",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6253",
+  "row": 6254,
+  "cell": "H",
+  "old": "",
+  "new": 684,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6253",
+  "row": 6254,
+  "cell": "I",
+  "old": "",
+  "new": 814,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6253",
+  "row": 6254,
+  "cell": "J",
+  "old": "",
+  "new": "125/30",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6253",
+  "row": 6254,
+  "cell": "K",
+  "old": "",
+  "new": 384,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6253",
+  "row": 6254,
+  "cell": "L",
+  "old": "",
+  "new": 346,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6253",
+  "row": 6254,
+  "cell": "A",
+  "old": "",
+  "new": 6253,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13267",
+  "row": 13268,
+  "cell": "B",
+  "old": "",
+  "new": 46389,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13267",
+  "row": 13268,
+  "cell": "C",
+  "old": "",
+  "new": -228.5,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13267",
+  "row": 13268,
+  "cell": "D",
+  "old": "",
+  "new": "hierax0228_2a&b&c",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13267",
+  "row": 13268,
+  "cell": "E",
+  "old": "",
+  "new": "Hierax retreats east into Kappadokia (route and date a guess)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13267",
+  "row": 13268,
+  "cell": "F",
+  "old": "",
+  "new": -228.4,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13267",
+  "row": 13268,
+  "cell": "G",
+  "old": "",
+  "new": "125/25",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13267",
+  "row": 13268,
+  "cell": "H",
+  "old": "",
+  "new": "125/30",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13267",
+  "row": 13268,
+  "cell": "I",
+  "old": "",
+  "new": "125/35",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13267",
+  "row": 13268,
+  "cell": "A",
+  "old": "",
+  "new": 13267,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6254",
+  "row": 6255,
+  "cell": "B",
+  "old": "",
+  "new": 46389,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6254",
+  "row": 6255,
+  "cell": "C",
+  "old": "",
+  "new": "hierax0228_2a&b&c",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6254",
+  "row": 6255,
+  "cell": "D",
+  "old": "",
+  "new": -228.5,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6254",
+  "row": 6255,
+  "cell": "E",
+  "old": "",
+  "new": -228.4,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6254",
+  "row": 6255,
+  "cell": "F",
+  "old": "",
+  "new": "Hierax retreats east into Kappadokia (route and date a guess)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6254",
+  "row": 6255,
+  "cell": "G",
+  "old": "",
+  "new": "125/25",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6254",
+  "row": 6255,
+  "cell": "H",
+  "old": "",
+  "new": 685,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6254",
+  "row": 6255,
+  "cell": "I",
+  "old": "",
+  "new": 815,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6254",
+  "row": 6255,
+  "cell": "J",
+  "old": "",
+  "new": "125/30",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6254",
+  "row": 6255,
+  "cell": "K",
+  "old": "",
+  "new": 385,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6254",
+  "row": 6255,
+  "cell": "L",
+  "old": "",
+  "new": 347,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6254",
+  "row": 6255,
+  "cell": "M",
+  "old": "",
+  "new": "125/35",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6254",
+  "row": 6255,
+  "cell": "N",
+  "old": "",
+  "new": 551,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6254",
+  "row": 6255,
+  "cell": "O",
+  "old": "",
+  "new": 535,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6254",
+  "row": 6255,
+  "cell": "A",
+  "old": "",
+  "new": 6254,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13268",
+  "row": 13269,
+  "cell": "B",
+  "old": "",
+  "new": 46389,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13268",
+  "row": 13269,
+  "cell": "C",
+  "old": "",
+  "new": -228.4,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13268",
+  "row": 13269,
+  "cell": "D",
+  "old": "",
+  "new": "hierax0228_3",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13268",
+  "row": 13269,
+  "cell": "E",
+  "old": "",
+  "new": "Hierax masses his army south of Mazaka before invading Mesopotamia (place and dates a guess)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13268",
+  "row": 13269,
+  "cell": "F",
+  "old": "",
+  "new": -227.5,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13268",
+  "row": 13269,
+  "cell": "G",
+  "old": "",
+  "new": "125/35",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "animation actions.xlsx",
+  "sheet": "data",
+  "a": "13268",
+  "row": 13269,
+  "cell": "A",
+  "old": "",
+  "new": 13268,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6255",
+  "row": 6256,
+  "cell": "B",
+  "old": "",
+  "new": 46389,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6255",
+  "row": 6256,
+  "cell": "C",
+  "old": "",
+  "new": "hierax0228_3",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6255",
+  "row": 6256,
+  "cell": "D",
+  "old": "",
+  "new": -228.4,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6255",
+  "row": 6256,
+  "cell": "E",
+  "old": "",
+  "new": -227.5,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6255",
+  "row": 6256,
+  "cell": "F",
+  "old": "",
+  "new": "Hierax masses his army south of Mazaka before invading Mesopotamia (place and dates a guess)",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6255",
+  "row": 6256,
+  "cell": "G",
+  "old": "",
+  "new": "125/35",
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6255",
+  "row": 6256,
+  "cell": "H",
+  "old": "",
+  "new": 552,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6255",
+  "row": 6256,
+  "cell": "I",
+  "old": "",
+  "new": 536,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ },
+ {
+  "book": "ancient index.xlsx",
+  "sheet": "transients",
+  "a": "6255",
+  "row": 6256,
+  "cell": "A",
+  "old": "",
+  "new": 6255,
+  "when": {
+   "col": "A",
+   "value": ""
+  }
+ }
+]

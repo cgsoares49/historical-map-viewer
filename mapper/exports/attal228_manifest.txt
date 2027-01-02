@@ -1,0 +1,37 @@
+EVENT PACKAGE: attal228   (built 2027-01-02)
+
+1) RUN (copies the draft files into canonical, with backups + verification):
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_attal228.ps1" -DryRun      (look first)
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_attal228.ps1"
+
+FILES THE SCRIPT COPIES:
+  POL025_125_attal228_draft.PRN                -> C:\My stuff\mapper\pols\125\POL025.PRN
+      125/025: 3 new army shapes
+  PAR025_125_attal228_draft.ASC                -> C:\My stuff\mapper\polareas\125\PAR025.ASC
+      125/025: 3 new army entries
+  POL030_125_attal228_draft.PRN                -> C:\My stuff\mapper\pols\125\POL030.PRN
+      125/030: 2 new army shapes
+  PAR030_125_attal228_draft.ASC                -> C:\My stuff\mapper\polareas\125\PAR030.ASC
+      125/030: 2 new army entries
+  POL035_125_attal228_draft.PRN                -> C:\My stuff\mapper\pols\125\POL035.PRN
+      125/035: 2 new army shapes
+  PAR035_125_attal228_draft.ASC                -> C:\My stuff\mapper\polareas\125\PAR035.ASC
+      125/035: 2 new army entries
+  pergamon0228_1.txt                           -> C:\My stuff\mapper\digin files\pergamon0228_1.txt
+      digin backup   [new file]
+  hierax0228_1a.txt                            -> C:\My stuff\mapper\digin files\hierax0228_1a.txt
+      digin backup   [new file]
+  hierax0228_2a.txt                            -> C:\My stuff\mapper\digin files\hierax0228_2a.txt
+      digin backup   [new file]
+  hierax0228_1b.txt                            -> C:\My stuff\mapper\digin files\hierax0228_1b.txt
+      digin backup   [new file]
+  hierax0228_2b.txt                            -> C:\My stuff\mapper\digin files\hierax0228_2b.txt
+      digin backup   [new file]
+  hierax0228_2c.txt                            -> C:\My stuff\mapper\digin files\hierax0228_2c.txt
+      digin backup   [new file]
+  hierax0228_3.txt                             -> C:\My stuff\mapper\digin files\hierax0228_3.txt
+      digin backup   [new file]
+
+2) PASTE BY HAND (workbooks cannot be scripted):
+
+3) Then tell Claude 'saved, check files' (I verify files byte-for-byte and the workbook rows).

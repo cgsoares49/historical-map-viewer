@@ -1,0 +1,25 @@
+EVENT PACKAGE: attal228c   (built 2027-01-02)
+
+1) RUN (copies the draft files into canonical, with backups + verification):
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_attal228c.ps1" -DryRun      (look first)
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_attal228c.ps1"
+
+FILES THE SCRIPT COPIES:
+  POL025_125_attal228c_draft.PRN               -> C:\My stuff\mapper\pols\125\POL025.PRN
+      125/025: POL [685] rerouted
+  POL030_125_attal228c_draft.PRN               -> C:\My stuff\mapper\pols\125\POL030.PRN
+      125/030: POL [385] rerouted
+  POL035_125_attal228c_draft.PRN               -> C:\My stuff\mapper\pols\125\POL035.PRN
+      125/035: POL [551, 552] rerouted
+  hierax0228_2a.txt                            -> C:\My stuff\mapper\digin files\hierax0228_2a.txt
+      digin backup
+  hierax0228_2b.txt                            -> C:\My stuff\mapper\digin files\hierax0228_2b.txt
+      digin backup
+  hierax0228_2c.txt                            -> C:\My stuff\mapper\digin files\hierax0228_2c.txt
+      digin backup
+  hierax0228_3.txt                             -> C:\My stuff\mapper\digin files\hierax0228_3.txt
+      digin backup
+
+2) PASTE BY HAND (workbooks cannot be scripted):
+
+3) Then tell Claude 'saved, check files' (I verify files byte-for-byte and the workbook rows).
