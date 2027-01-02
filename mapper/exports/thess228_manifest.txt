@@ -1,0 +1,17 @@
+EVENT PACKAGE: thess228   (built 2027-01-02)
+
+1) RUN (copies the draft files into canonical, with backups + verification):
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_thess228.ps1" -DryRun      (look first)
+     powershell -File "C:\My stuff\ClaudeTest\mapper\exports\copy_thess228.ps1"
+
+FILES THE SCRIPT COPIES:
+  POL020_125_thess228_draft.PRN                -> C:\My stuff\mapper\pols\125\POL020.PRN
+      125/020: split 777/501, new line 1113, border dates
+  PAR020_125_thess228_draft.ASC                -> C:\My stuff\mapper\polareas\125\PAR020.ASC
+      125/020: #835 split (west = 1156), refs, march on #823
+  exp aetolia_thessaly.txt                     -> C:\My stuff\mapper\digin files\exp aetolia_thessaly.txt
+      digin backup: border   [new file]
+
+2) PASTE BY HAND (workbooks cannot be scripted):
+
+3) Then tell Claude 'saved, check files' (I verify files byte-for-byte and the workbook rows).
